@@ -1,0 +1,234 @@
+{
+  "Black Frost": {
+    "category": "Story Progression",
+    "condition": "Cleared \"One Who Bullies Bullies\""
+  },
+  "Bugs": {
+    "category": "Story Progression",
+    "condition": "Cleared \"The Lovesick Cyberstalking Girl\""
+  },
+  "Chimera": {
+    "category": "Story Progression",
+    "condition": "Unlocked Third Semester"
+  },
+  "Macabre": {
+    "category": "Story Progression",
+    "condition": "Unlocked Third Semester"
+  },
+  "Loa": {
+    "category": "Story Progression",
+    "condition": "Unlocked Third Semester"
+  },
+  "Byakhee": {
+    "category": "Story Progression",
+    "condition": "Unlocked Third Semester"
+  },
+  "Hastur": {
+    "category": "Story Progression",
+    "condition": "Unlocked Third Semester"
+  },
+  "Alilat": {
+    "category": "Story Progression",
+    "condition": "Unlocked Third Semester"
+  },
+  "Fafnir": {
+    "category": "Story Progression",
+    "condition": "Unlocked Third Semester"
+  },
+  "Satanael": {
+    "category": "Story Progression",
+    "condition": "Cleared Good Ending, New Game+"
+  },
+  "Vishnu": {
+    "category": "Maxed Confidant",
+    "condition": "Fool Rank 10"
+  },
+  "Futsunushi": {
+    "category": "Maxed Confidant",
+    "condition": "Magician Rank 10"
+  },
+  "Cybele": {
+    "category": "Maxed Confidant",
+    "condition": "Priestess Rank 10"
+  },
+  "Mother Harlot": {
+    "category": "Maxed Confidant",
+    "condition": "Empress Rank 10"
+  },
+  "Odin": {
+    "category": "Maxed Confidant",
+    "condition": "Emperor Rank 10"
+  },
+  "Kohryu": {
+    "category": "Maxed Confidant",
+    "condition": "Hierophant Rank 10"
+  },
+  "Ishtar": {
+    "category": "Maxed Confidant",
+    "condition": "Lovers Rank 10"
+  },
+  "Chi You": {
+    "category": "Maxed Confidant",
+    "condition": "Chariot Rank 10"
+  },
+  "Metatron": {
+    "category": "Maxed Confidant",
+    "condition": "Justice Rank 10"
+  },
+  "Ongyo-Ki": {
+    "category": "Maxed Confidant",
+    "condition": "Hermit Rank 10"
+  },
+  "Lakshmi": {
+    "category": "Maxed Confidant",
+    "condition": "Fortune Rank 10"
+  },
+  "Zaou-Gongen": {
+    "category": "Maxed Confidant",
+    "condition": "Strength Rank 10"
+  },
+  "Attis": {
+    "category": "Maxed Confidant",
+    "condition": "Hanged Rank 10"
+  },
+  "Alice": {
+    "category": "Maxed Confidant",
+    "condition": "Death Rank 10"
+  },
+  "Ardha": {
+    "category": "Maxed Confidant",
+    "condition": "Temperance Rank 10"
+  },
+  "Beelzebub": {
+    "category": "Maxed Confidant",
+    "condition": "Devil Rank 10"
+  },
+  "Mada": {
+    "category": "Maxed Confidant",
+    "condition": "Tower Rank 10"
+  },
+  "Lucifer": {
+    "category": "Maxed Confidant",
+    "condition": "Star Rank 10"
+  },
+  "Sandalphon": {
+    "category": "Maxed Confidant",
+    "condition": "Moon Rank 10"
+  },
+  "Asura": {
+    "category": "Maxed Confidant",
+    "condition": "Sun Rank 10"
+  },
+  "Satan": {
+    "category": "Maxed Confidant",
+    "condition": "Judgement Rank 10"
+  },
+  "Maria": {
+    "category": "Maxed Confidant",
+    "condition": "Faith Rank 10"
+  },
+  "Vohu Manah": {
+    "category": "Maxed Confidant",
+    "condition": "Councillor Rank 10"
+  },
+  "Orpheus F": {
+    "category": "Downloadable Content",
+    "condition": "Orpheus F Set DLC"
+  },
+  "Orpheus F Picaro": {
+    "category": "Downloadable Content",
+    "condition": "Orpheus F Set DLC"
+  },
+  "Izanagi": {
+    "category": "Downloadable Content",
+    "condition": "Izanagi Set DLC"
+  },
+  "Izanagi Picaro": {
+    "category": "Downloadable Content",
+    "condition": "Izanagi Set DLC"
+  },
+  "Orpheus": {
+    "category": "Downloadable Content",
+    "condition": "Orpheus Set DLC"
+  },
+  "Orpheus Picaro": {
+    "category": "Downloadable Content",
+    "condition": "Orpheus Set DLC"
+  },
+  "Raoul": {
+    "category": "Downloadable Content",
+    "condition": "Raoul DLC"
+  },
+  "Athena": {
+    "category": "Downloadable Content",
+    "condition": "Athena Set DLC"
+  },
+  "Athena Picaro": {
+    "category": "Downloadable Content",
+    "condition": "Athena Set DLC"
+  },
+  "Ariadne": {
+    "category": "Downloadable Content",
+    "condition": "Ariadne Set DLC"
+  },
+  "Ariadne Picaro": {
+    "category": "Downloadable Content",
+    "condition": "Ariadne Set DLC"
+  },
+  "Asterius": {
+    "category": "Downloadable Content",
+    "condition": "Asterius Set DLC"
+  },
+  "Asterius Picaro": {
+    "category": "Downloadable Content",
+    "condition": "Asterius Set DLC"
+  },
+  "Thanatos": {
+    "category": "Downloadable Content",
+    "condition": "Thanatos Set DLC"
+  },
+  "Thanatos Picaro": {
+    "category": "Downloadable Content",
+    "condition": "Thanatos Set DLC"
+  },
+  "Magatsu-Izanagi": {
+    "category": "Downloadable Content",
+    "condition": "Magatsu-Izanagi Set DLC"
+  },
+  "Magatsu-Izanagi Picaro": {
+    "category": "Downloadable Content",
+    "condition": "Magatsu-Izanagi Set DLC"
+  },
+  "Kaguya": {
+    "category": "Downloadable Content",
+    "condition": "Kaguya Set DLC"
+  },
+  "Kaguya Picaro": {
+    "category": "Downloadable Content",
+    "condition": "Kaguya Set DLC"
+  },
+  "Tsukiyomi": {
+    "category": "Downloadable Content",
+    "condition": "Tsukiyomi Set DLC"
+  },
+  "Tsukiyomi Picaro": {
+    "category": "Downloadable Content",
+    "condition": "Tsukiyomi Set DLC"
+  },
+  "Messiah": {
+    "category": "Downloadable Content",
+    "condition": "Messiah Set DLC"
+  },
+  "Messiah Picaro": {
+    "category": "Downloadable Content",
+    "condition": "Messiah Set DLC"
+  },
+  "Izanagi-no-Okami": {
+    "category": "Downloadable Content",
+    "condition": "Izanagi-no-Okami Set DLC"
+  },
+  "Izanagi-no-Okami Picaro": {
+    "category": "Downloadable Content",
+    "condition": "Izanagi-no-Okami Set DLC"
+  }
+}

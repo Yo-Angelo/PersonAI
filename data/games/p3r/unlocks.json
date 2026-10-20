@@ -1,0 +1,242 @@
+{
+  "Mothman": {
+    "category": "Story Progression",
+    "condition": "Yabbashah I 82"
+  },
+  "Decarabia": {
+    "category": "Story Progression",
+    "condition": "Tziah I 143"
+  },
+  "Lilith": {
+    "category": "Story Progression",
+    "condition": "Harabah I 193"
+  },
+  "Houou": {
+    "category": "Story Progression",
+    "condition": "Harabah II 225"
+  },
+  "King Frost": {
+    "category": "Story Progression",
+    "condition": "Clear Elizabeth's Request #24"
+  },
+  "Nebiros": {
+    "category": "Story Progression",
+    "condition": "Clear Elizabeth's Request #49"
+  },
+  "Hua Po": {
+    "category": "Story Progression",
+    "condition": "Clear Elizabeth's Request #77"
+  },
+  "Thoth": {
+    "category": "Story Progression",
+    "condition": "Clear Elizabeth's Request #78"
+  },
+  "Lucifer": {
+    "category": "Story Progression",
+    "condition": "Clear Elizabeth's Request #81"
+  },
+  "Masakado": {
+    "category": "Story Progression",
+    "condition": "Clear Elizabeth's Request #87"
+  },
+  "Susano-o": {
+    "category": "Maxed Social Link",
+    "condition": "Fool Rank 10"
+  },
+  "Futsunushi": {
+    "category": "Maxed Social Link",
+    "condition": "Magician Rank 10"
+  },
+  "Scathach": {
+    "category": "Maxed Social Link",
+    "condition": "Priestess Rank 10"
+  },
+  "Alilat": {
+    "category": "Maxed Social Link",
+    "condition": "Empress Rank 10"
+  },
+  "Odin": {
+    "category": "Maxed Social Link",
+    "condition": "Emperor Rank 10"
+  },
+  "Kohryu": {
+    "category": "Maxed Social Link",
+    "condition": "Hierophant Rank 10"
+  },
+  "Cybele": {
+    "category": "Maxed Social Link",
+    "condition": "Lovers Rank 10"
+  },
+  "Thor": {
+    "category": "Maxed Social Link",
+    "condition": "Chariot Rank 10"
+  },
+  "Melchizedek": {
+    "category": "Maxed Social Link",
+    "condition": "Justice Rank 10"
+  },
+  "Arahabaki": {
+    "category": "Maxed Social Link",
+    "condition": "Hermit Rank 10"
+  },
+  "Lakshmi": {
+    "category": "Maxed Social Link",
+    "condition": "Fortune Rank 10"
+  },
+  "Atavaka": {
+    "category": "Maxed Social Link",
+    "condition": "Strength Rank 10"
+  },
+  "Attis": {
+    "category": "Maxed Social Link",
+    "condition": "Hanged Rank 10"
+  },
+  "Thanatos": {
+    "category": "Maxed Social Link",
+    "condition": "Death Rank 10"
+  },
+  "Yurlungur": {
+    "category": "Maxed Social Link",
+    "condition": "Temperance Rank 10"
+  },
+  "Beelzebub": {
+    "category": "Maxed Social Link",
+    "condition": "Devil Rank 10"
+  },
+  "Chi You": {
+    "category": "Maxed Social Link",
+    "condition": "Tower Rank 10"
+  },
+  "Helel": {
+    "category": "Maxed Social Link",
+    "condition": "Star Rank 10"
+  },
+  "Sandalphon": {
+    "category": "Maxed Social Link",
+    "condition": "Moon Rank 10"
+  },
+  "Asura": {
+    "category": "Maxed Social Link",
+    "condition": "Sun Rank 10"
+  },
+  "Messiah": {
+    "category": "Maxed Social Link",
+    "condition": "Judgement Rank 10"
+  },
+  "Metatron": {
+    "category": "Maxed Social Link",
+    "condition": "Aeon Rank 10"
+  },
+  "Orpheus Telos": {
+    "category": "Maxed Social Link",
+    "condition": "Max all Social Links"
+  },
+  "Surt": {
+    "category": "Maxed Teammate Link",
+    "condition": "Junpei Max Link"
+  },
+  "Horus": {
+    "category": "Maxed Teammate Link",
+    "condition": "Akihiko Max Link"
+  },
+  "Byakko": {
+    "category": "Maxed Teammate Link",
+    "condition": "Koromaru Max Link"
+  },
+  "Michael": {
+    "category": "Maxed Teammate Link",
+    "condition": "Ken Max Link"
+  },
+  "Hell Biker": {
+    "category": "Maxed Teammate Link",
+    "condition": "Shinjiro Max Link"
+  },
+  "Saturnus": {
+    "category": "Maxed Teammate Link",
+    "condition": "Ryoji Max Link"
+  },
+  "Arsene": {
+    "category": "Downloadable Content",
+    "condition": "Persona 5 Set 1"
+  },
+  "Captain Kidd": {
+    "category": "Downloadable Content",
+    "condition": "Persona 5 Set 1"
+  },
+  "Zorro": {
+    "category": "Downloadable Content",
+    "condition": "Persona 5 Set 1"
+  },
+  "Carmen": {
+    "category": "Downloadable Content",
+    "condition": "Persona 5 Set 1"
+  },
+  "Goemon": {
+    "category": "Downloadable Content",
+    "condition": "Persona 5 Set 1"
+  },
+  "Johanna": {
+    "category": "Downloadable Content",
+    "condition": "Persona 5 Set 1"
+  },
+  "Milady": {
+    "category": "Downloadable Content",
+    "condition": "Persona 5 Set 1"
+  },
+  "Robin Hood": {
+    "category": "Downloadable Content",
+    "condition": "Persona 5 Set 1"
+  },
+  "Cendrillon": {
+    "category": "Downloadable Content",
+    "condition": "Persona 5 Set 1"
+  },
+  "Satanael": {
+    "category": "Downloadable Content",
+    "condition": "Persona 5 Set 2"
+  },
+  "Seiten Taisei A": {
+    "category": "Downloadable Content",
+    "condition": "Persona 5 Set 2"
+  },
+  "Mercurius": {
+    "category": "Downloadable Content",
+    "condition": "Persona 5 Set 2"
+  },
+  "Hecate": {
+    "category": "Downloadable Content",
+    "condition": "Persona 5 Set 2"
+  },
+  "Kamu Susano-o": {
+    "category": "Downloadable Content",
+    "condition": "Persona 5 Set 2"
+  },
+  "Anat": {
+    "category": "Downloadable Content",
+    "condition": "Persona 5 Set 2"
+  },
+  "Astarte": {
+    "category": "Downloadable Content",
+    "condition": "Persona 5 Set 2"
+  },
+  "Loki A": {
+    "category": "Downloadable Content",
+    "condition": "Persona 5 Set 2"
+  },
+  "Vanadis": {
+    "category": "Downloadable Content",
+    "condition": "Persona 5 Set 2"
+  },
+  "Izanagi": {
+    "category": "Downloadable Content",
+    "condition": "Persona 4 Set 1"
+  },
+  "Magatsu-Izanagi": {
+    "category": "Downloadable Content",
+    "condition": "Persona 4 Set"
+  },
+  "Kaguya": {
+    "category": "Downloadable Content",
+    "condition": "Persona 4 Set"
+  }
+}

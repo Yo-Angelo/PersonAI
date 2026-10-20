@@ -1,0 +1,2657 @@
+[
+  {
+    "id": "abaddon",
+    "names": {
+      "p3r": "Abaddon",
+      "p3r-aigis": "Abaddon",
+      "p4g": "Abaddon",
+      "p5r": "Abaddon"
+    },
+    "aliases": []
+  },
+  {
+    "id": "agathion",
+    "names": {
+      "p5r": "Agathion"
+    },
+    "aliases": []
+  },
+  {
+    "id": "alice",
+    "names": {
+      "p3r": "Alice",
+      "p3r-aigis": "Alice",
+      "p4g": "Alice",
+      "p5r": "Alice"
+    },
+    "aliases": []
+  },
+  {
+    "id": "alilat",
+    "names": {
+      "p3r": "Alilat",
+      "p3r-aigis": "Alilat",
+      "p4g": "Alilat",
+      "p5r": "Alilat"
+    },
+    "aliases": []
+  },
+  {
+    "id": "alraune",
+    "names": {
+      "p4g": "Alraune"
+    },
+    "aliases": []
+  },
+  {
+    "id": "ame-no-uzume",
+    "names": {
+      "p4g": "Ame-no-Uzume",
+      "p5r": "Ame-no-Uzume"
+    },
+    "aliases": []
+  },
+  {
+    "id": "ananta",
+    "names": {
+      "p3r": "Ananta",
+      "p3r-aigis": "Ananta",
+      "p4g": "Ananta",
+      "p5r": "Ananta"
+    },
+    "aliases": []
+  },
+  {
+    "id": "anat",
+    "names": {
+      "p3r": "Anat",
+      "p3r-aigis": "Anat"
+    },
+    "aliases": []
+  },
+  {
+    "id": "andras",
+    "names": {
+      "p4g": "Andras",
+      "p5r": "Andras"
+    },
+    "aliases": []
+  },
+  {
+    "id": "angel",
+    "names": {
+      "p3r": "Angel",
+      "p3r-aigis": "Angel",
+      "p4g": "Angel",
+      "p5r": "Angel"
+    },
+    "aliases": []
+  },
+  {
+    "id": "anubis",
+    "names": {
+      "p3r": "Anubis",
+      "p3r-aigis": "Anubis",
+      "p4g": "Anubis",
+      "p5r": "Anubis"
+    },
+    "aliases": []
+  },
+  {
+    "id": "anzu",
+    "names": {
+      "p4g": "Anzu",
+      "p5r": "Anzu"
+    },
+    "aliases": []
+  },
+  {
+    "id": "apsaras",
+    "names": {
+      "p3r": "Apsaras",
+      "p3r-aigis": "Apsaras",
+      "p4g": "Apsaras",
+      "p5r": "Apsaras"
+    },
+    "aliases": []
+  },
+  {
+    "id": "ara-mitama",
+    "names": {
+      "p3r": "Ara Mitama",
+      "p3r-aigis": "Ara Mitama",
+      "p4g": "Ara Mitama",
+      "p5r": "Ara Mitama"
+    },
+    "aliases": []
+  },
+  {
+    "id": "arahabaki",
+    "names": {
+      "p3r": "Arahabaki",
+      "p3r-aigis": "Arahabaki",
+      "p4g": "Arahabaki",
+      "p5r": "Arahabaki"
+    },
+    "aliases": []
+  },
+  {
+    "id": "archangel",
+    "names": {
+      "p3r": "Archangel",
+      "p3r-aigis": "Archangel",
+      "p4g": "Archangel",
+      "p5r": "Archangel"
+    },
+    "aliases": []
+  },
+  {
+    "id": "ardha",
+    "names": {
+      "p4g": "Ardha",
+      "p5r": "Ardha"
+    },
+    "aliases": []
+  },
+  {
+    "id": "ares",
+    "names": {
+      "p4g": "Ares"
+    },
+    "aliases": []
+  },
+  {
+    "id": "ariadne",
+    "names": {
+      "p5r": "Ariadne"
+    },
+    "aliases": []
+  },
+  {
+    "id": "ariadne-picaro",
+    "names": {
+      "p5r": "Ariadne Picaro"
+    },
+    "aliases": []
+  },
+  {
+    "id": "arsene",
+    "names": {
+      "p3r": "Arsene",
+      "p3r-aigis": "Arsene",
+      "p5r": "Arsene"
+    },
+    "aliases": []
+  },
+  {
+    "id": "astarte",
+    "names": {
+      "p3r": "Astarte",
+      "p3r-aigis": "Astarte"
+    },
+    "aliases": []
+  },
+  {
+    "id": "asterius",
+    "names": {
+      "p5r": "Asterius"
+    },
+    "aliases": []
+  },
+  {
+    "id": "asterius-picaro",
+    "names": {
+      "p5r": "Asterius Picaro"
+    },
+    "aliases": []
+  },
+  {
+    "id": "asura",
+    "names": {
+      "p3r": "Asura",
+      "p3r-aigis": "Asura",
+      "p4g": "Asura",
+      "p5r": "Asura"
+    },
+    "aliases": []
+  },
+  {
+    "id": "atavaka",
+    "names": {
+      "p3r": "Atavaka",
+      "p3r-aigis": "Atavaka",
+      "p4g": "Atavaka",
+      "p5r": "Atavaka"
+    },
+    "aliases": []
+  },
+  {
+    "id": "athena",
+    "names": {
+      "p5r": "Athena"
+    },
+    "aliases": []
+  },
+  {
+    "id": "athena-picaro",
+    "names": {
+      "p5r": "Athena Picaro"
+    },
+    "aliases": []
+  },
+  {
+    "id": "atropos",
+    "names": {
+      "p3r": "Atropos",
+      "p3r-aigis": "Atropos",
+      "p4g": "Atropos",
+      "p5r": "Atropos"
+    },
+    "aliases": []
+  },
+  {
+    "id": "attis",
+    "names": {
+      "p3r": "Attis",
+      "p3r-aigis": "Attis",
+      "p4g": "Attis",
+      "p5r": "Attis"
+    },
+    "aliases": []
+  },
+  {
+    "id": "baal",
+    "names": {
+      "p5r": "Baal"
+    },
+    "aliases": []
+  },
+  {
+    "id": "baal-zebul",
+    "names": {
+      "p3r": "Baal Zebul",
+      "p3r-aigis": "Baal Zebul",
+      "p4g": "Baal Zebul"
+    },
+    "aliases": []
+  },
+  {
+    "id": "baphomet",
+    "names": {
+      "p3r": "Baphomet",
+      "p3r-aigis": "Baphomet",
+      "p4g": "Baphomet",
+      "p5r": "Baphomet"
+    },
+    "aliases": []
+  },
+  {
+    "id": "barong",
+    "names": {
+      "p3r": "Barong",
+      "p3r-aigis": "Barong",
+      "p4g": "Barong",
+      "p5r": "Barong"
+    },
+    "aliases": []
+  },
+  {
+    "id": "beelzebub",
+    "names": {
+      "p3r": "Beelzebub",
+      "p3r-aigis": "Beelzebub",
+      "p4g": "Beelzebub",
+      "p5r": "Beelzebub"
+    },
+    "aliases": []
+  },
+  {
+    "id": "belial",
+    "names": {
+      "p4g": "Belial",
+      "p5r": "Belial"
+    },
+    "aliases": []
+  },
+  {
+    "id": "belphegor",
+    "names": {
+      "p3r": "Belphegor",
+      "p3r-aigis": "Belphegor",
+      "p4g": "Belphegor",
+      "p5r": "Belphegor"
+    },
+    "aliases": []
+  },
+  {
+    "id": "berith",
+    "names": {
+      "p3r": "Berith",
+      "p3r-aigis": "Berith",
+      "p4g": "Berith",
+      "p5r": "Berith"
+    },
+    "aliases": []
+  },
+  {
+    "id": "bicorn",
+    "names": {
+      "p5r": "Bicorn"
+    },
+    "aliases": []
+  },
+  {
+    "id": "bishamonten",
+    "names": {
+      "p3r": "Bishamonten",
+      "p3r-aigis": "Bishamonten",
+      "p5r": "Bishamonten"
+    },
+    "aliases": []
+  },
+  {
+    "id": "black-frost",
+    "names": {
+      "p3r": "Black Frost",
+      "p3r-aigis": "Black Frost",
+      "p4g": "Black Frost",
+      "p5r": "Black Frost"
+    },
+    "aliases": []
+  },
+  {
+    "id": "black-ooze",
+    "names": {
+      "p5r": "Black Ooze"
+    },
+    "aliases": []
+  },
+  {
+    "id": "black-rider",
+    "names": {
+      "p5r": "Black Rider"
+    },
+    "aliases": []
+  },
+  {
+    "id": "bugs",
+    "names": {
+      "p5r": "Bugs"
+    },
+    "aliases": []
+  },
+  {
+    "id": "byakhee",
+    "names": {
+      "p5r": "Byakhee"
+    },
+    "aliases": []
+  },
+  {
+    "id": "byakko",
+    "names": {
+      "p3r": "Byakko",
+      "p3r-aigis": "Byakko",
+      "p4g": "Byakko",
+      "p5r": "Byakko"
+    },
+    "aliases": []
+  },
+  {
+    "id": "cait-sith",
+    "names": {
+      "p5r": "Cait Sith"
+    },
+    "aliases": []
+  },
+  {
+    "id": "captain-kidd",
+    "names": {
+      "p3r": "Captain Kidd",
+      "p3r-aigis": "Captain Kidd"
+    },
+    "aliases": []
+  },
+  {
+    "id": "carmen",
+    "names": {
+      "p3r": "Carmen",
+      "p3r-aigis": "Carmen"
+    },
+    "aliases": []
+  },
+  {
+    "id": "cendrillon",
+    "names": {
+      "p3r": "Cendrillon",
+      "p3r-aigis": "Cendrillon"
+    },
+    "aliases": []
+  },
+  {
+    "id": "cerberus",
+    "names": {
+      "p4g": "Cerberus",
+      "p5r": "Cerberus"
+    },
+    "aliases": []
+  },
+  {
+    "id": "chernobog",
+    "names": {
+      "p3r": "Chernobog",
+      "p3r-aigis": "Chernobog",
+      "p4g": "Chernobog",
+      "p5r": "Chernobog"
+    },
+    "aliases": []
+  },
+  {
+    "id": "chi-you",
+    "names": {
+      "p3r": "Chi You",
+      "p3r-aigis": "Chi You",
+      "p5r": "Chi You"
+    },
+    "aliases": []
+  },
+  {
+    "id": "chimera",
+    "names": {
+      "p3r": "Chimera",
+      "p3r-aigis": "Chimera",
+      "p5r": "Chimera"
+    },
+    "aliases": []
+  },
+  {
+    "id": "choronzon",
+    "names": {
+      "p5r": "Choronzon"
+    },
+    "aliases": []
+  },
+  {
+    "id": "clotho",
+    "names": {
+      "p3r": "Clotho",
+      "p3r-aigis": "Clotho",
+      "p4g": "Clotho",
+      "p5r": "Clotho"
+    },
+    "aliases": []
+  },
+  {
+    "id": "crystal-skull",
+    "names": {
+      "p5r": "Crystal Skull"
+    },
+    "aliases": []
+  },
+  {
+    "id": "cu-chulainn",
+    "names": {
+      "p3r": "Cu Chulainn",
+      "p3r-aigis": "Cu Chulainn",
+      "p4g": "Cu Chulainn",
+      "p5r": "Cu Chulainn"
+    },
+    "aliases": []
+  },
+  {
+    "id": "cu-sith",
+    "names": {
+      "p4g": "Cu Sith"
+    },
+    "aliases": []
+  },
+  {
+    "id": "cybele",
+    "names": {
+      "p3r": "Cybele",
+      "p3r-aigis": "Cybele",
+      "p4g": "Cybele",
+      "p5r": "Cybele"
+    },
+    "aliases": []
+  },
+  {
+    "id": "daisoujou",
+    "names": {
+      "p3r": "Daisoujou",
+      "p3r-aigis": "Daisoujou",
+      "p4g": "Daisoujou",
+      "p5r": "Daisoujou"
+    },
+    "aliases": []
+  },
+  {
+    "id": "dakini",
+    "names": {
+      "p3r": "Dakini",
+      "p3r-aigis": "Dakini",
+      "p5r": "Dakini"
+    },
+    "aliases": []
+  },
+  {
+    "id": "decarabia",
+    "names": {
+      "p3r": "Decarabia",
+      "p3r-aigis": "Decarabia",
+      "p4g": "Decarabia",
+      "p5r": "Decarabia"
+    },
+    "aliases": []
+  },
+  {
+    "id": "dionysus",
+    "names": {
+      "p3r": "Dionysus",
+      "p3r-aigis": "Dionysus",
+      "p5r": "Dionysus"
+    },
+    "aliases": []
+  },
+  {
+    "id": "dis",
+    "names": {
+      "p4g": "Dis"
+    },
+    "aliases": []
+  },
+  {
+    "id": "dominion",
+    "names": {
+      "p3r": "Dominion",
+      "p3r-aigis": "Dominion",
+      "p4g": "Dominion",
+      "p5r": "Dominion"
+    },
+    "aliases": []
+  },
+  {
+    "id": "eligor",
+    "names": {
+      "p3r": "Eligor",
+      "p3r-aigis": "Eligor",
+      "p4g": "Eligor",
+      "p5r": "Eligor"
+    },
+    "aliases": []
+  },
+  {
+    "id": "emperors-amulet",
+    "names": {
+      "p5r": "Emperor's Amulet"
+    },
+    "aliases": []
+  },
+  {
+    "id": "fafnir",
+    "names": {
+      "p5r": "Fafnir"
+    },
+    "aliases": []
+  },
+  {
+    "id": "flauros",
+    "names": {
+      "p3r": "Flauros",
+      "p3r-aigis": "Flauros",
+      "p4g": "Flauros",
+      "p5r": "Flauros"
+    },
+    "aliases": []
+  },
+  {
+    "id": "forneus",
+    "names": {
+      "p3r": "Forneus",
+      "p3r-aigis": "Forneus",
+      "p4g": "Forneus",
+      "p5r": "Forneus"
+    },
+    "aliases": []
+  },
+  {
+    "id": "fortuna",
+    "names": {
+      "p3r": "Fortuna",
+      "p3r-aigis": "Fortuna",
+      "p4g": "Fortuna",
+      "p5r": "Fortuna"
+    },
+    "aliases": []
+  },
+  {
+    "id": "futsunushi",
+    "names": {
+      "p3r": "Futsunushi",
+      "p3r-aigis": "Futsunushi",
+      "p4g": "Futsunushi",
+      "p5r": "Futsunushi"
+    },
+    "aliases": []
+  },
+  {
+    "id": "fuu-ki",
+    "names": {
+      "p4g": "Fuu-Ki",
+      "p5r": "Fuu-Ki"
+    },
+    "aliases": []
+  },
+  {
+    "id": "gabriel",
+    "names": {
+      "p3r": "Gabriel",
+      "p3r-aigis": "Gabriel",
+      "p4g": "Gabriel",
+      "p5r": "Gabriel"
+    },
+    "aliases": []
+  },
+  {
+    "id": "ganesha",
+    "names": {
+      "p3r": "Ganesha",
+      "p3r-aigis": "Ganesha",
+      "p4g": "Ganesha",
+      "p5r": "Ganesha"
+    },
+    "aliases": []
+  },
+  {
+    "id": "ganga",
+    "names": {
+      "p3r": "Ganga",
+      "p3r-aigis": "Ganga",
+      "p4g": "Ganga"
+    },
+    "aliases": []
+  },
+  {
+    "id": "garuda",
+    "names": {
+      "p3r": "Garuda",
+      "p3r-aigis": "Garuda",
+      "p4g": "Garuda",
+      "p5r": "Garuda"
+    },
+    "aliases": []
+  },
+  {
+    "id": "gdon",
+    "names": {
+      "p4g": "Gdon"
+    },
+    "aliases": []
+  },
+  {
+    "id": "genbu",
+    "names": {
+      "p3r": "Genbu",
+      "p3r-aigis": "Genbu",
+      "p4g": "Genbu",
+      "p5r": "Genbu"
+    },
+    "aliases": []
+  },
+  {
+    "id": "ghoul",
+    "names": {
+      "p4g": "Ghoul"
+    },
+    "aliases": []
+  },
+  {
+    "id": "girimehkala",
+    "names": {
+      "p4g": "Girimehkala",
+      "p5r": "Girimehkala"
+    },
+    "aliases": []
+  },
+  {
+    "id": "girimekhala",
+    "names": {
+      "p3r": "Girimekhala",
+      "p3r-aigis": "Girimekhala"
+    },
+    "aliases": []
+  },
+  {
+    "id": "goemon",
+    "names": {
+      "p3r": "Goemon",
+      "p3r-aigis": "Goemon"
+    },
+    "aliases": []
+  },
+  {
+    "id": "gorgon",
+    "names": {
+      "p4g": "Gorgon"
+    },
+    "aliases": []
+  },
+  {
+    "id": "gurr",
+    "names": {
+      "p4g": "Gurr"
+    },
+    "aliases": []
+  },
+  {
+    "id": "gurulu",
+    "names": {
+      "p3r": "Gurulu",
+      "p3r-aigis": "Gurulu"
+    },
+    "aliases": []
+  },
+  {
+    "id": "hachiman",
+    "names": {
+      "p4g": "Hachiman"
+    },
+    "aliases": []
+  },
+  {
+    "id": "hanuman",
+    "names": {
+      "p3r": "Hanuman",
+      "p3r-aigis": "Hanuman",
+      "p4g": "Hanuman",
+      "p5r": "Hanuman"
+    },
+    "aliases": []
+  },
+  {
+    "id": "hariti",
+    "names": {
+      "p3r": "Hariti",
+      "p3r-aigis": "Hariti",
+      "p4g": "Hariti",
+      "p5r": "Hariti"
+    },
+    "aliases": []
+  },
+  {
+    "id": "hastur",
+    "names": {
+      "p5r": "Hastur"
+    },
+    "aliases": []
+  },
+  {
+    "id": "hecate",
+    "names": {
+      "p3r": "Hecate",
+      "p3r-aigis": "Hecate"
+    },
+    "aliases": []
+  },
+  {
+    "id": "hecatoncheires",
+    "names": {
+      "p3r": "Hecatoncheires",
+      "p3r-aigis": "Hecatoncheires",
+      "p5r": "Hecatoncheires"
+    },
+    "aliases": []
+  },
+  {
+    "id": "helel",
+    "names": {
+      "p3r": "Helel",
+      "p3r-aigis": "Helel",
+      "p4g": "Helel"
+    },
+    "aliases": []
+  },
+  {
+    "id": "hell-biker",
+    "names": {
+      "p3r": "Hell Biker",
+      "p3r-aigis": "Hell Biker",
+      "p4g": "Hell Biker",
+      "p5r": "Hell Biker"
+    },
+    "aliases": []
+  },
+  {
+    "id": "high-pixie",
+    "names": {
+      "p3r": "High Pixie",
+      "p3r-aigis": "High Pixie",
+      "p4g": "High Pixie",
+      "p5r": "High Pixie"
+    },
+    "aliases": []
+  },
+  {
+    "id": "hitokoto-nushi",
+    "names": {
+      "p4g": "Hitokoto-Nushi"
+    },
+    "aliases": []
+  },
+  {
+    "id": "hokuto-seikun",
+    "names": {
+      "p4g": "Hokuto Seikun"
+    },
+    "aliases": []
+  },
+  {
+    "id": "hope-diamond",
+    "names": {
+      "p5r": "Hope Diamond"
+    },
+    "aliases": []
+  },
+  {
+    "id": "horus",
+    "names": {
+      "p3r": "Horus",
+      "p3r-aigis": "Horus",
+      "p4g": "Horus",
+      "p5r": "Horus"
+    },
+    "aliases": []
+  },
+  {
+    "id": "houou",
+    "names": {
+      "p3r": "Houou",
+      "p3r-aigis": "Houou"
+    },
+    "aliases": []
+  },
+  {
+    "id": "hua-po",
+    "names": {
+      "p3r": "Hua Po",
+      "p3r-aigis": "Hua Po",
+      "p4g": "Hua Po",
+      "p5r": "Hua Po"
+    },
+    "aliases": []
+  },
+  {
+    "id": "incubus",
+    "names": {
+      "p3r": "Incubus",
+      "p3r-aigis": "Incubus",
+      "p4g": "Incubus",
+      "p5r": "Incubus"
+    },
+    "aliases": []
+  },
+  {
+    "id": "inugami",
+    "names": {
+      "p3r": "Inugami",
+      "p3r-aigis": "Inugami",
+      "p5r": "Inugami"
+    },
+    "aliases": []
+  },
+  {
+    "id": "ippon-datara",
+    "names": {
+      "p4g": "Ippon-Datara",
+      "p5r": "Ippon-Datara"
+    },
+    "aliases": []
+  },
+  {
+    "id": "ishtar",
+    "names": {
+      "p4g": "Ishtar",
+      "p5r": "Ishtar"
+    },
+    "aliases": []
+  },
+  {
+    "id": "isis",
+    "names": {
+      "p4g": "Isis",
+      "p5r": "Isis"
+    },
+    "aliases": []
+  },
+  {
+    "id": "izanagi",
+    "names": {
+      "p3r": "Izanagi",
+      "p3r-aigis": "Izanagi",
+      "p4g": "Izanagi",
+      "p5r": "Izanagi"
+    },
+    "aliases": []
+  },
+  {
+    "id": "izanagi-no-okami",
+    "names": {
+      "p4g": "Izanagi-no-Okami",
+      "p5r": "Izanagi-no-Okami"
+    },
+    "aliases": []
+  },
+  {
+    "id": "izanagi-no-okami-picaro",
+    "names": {
+      "p5r": "Izanagi-no-Okami Picaro"
+    },
+    "aliases": []
+  },
+  {
+    "id": "izanagi-picaro",
+    "names": {
+      "p5r": "Izanagi Picaro"
+    },
+    "aliases": []
+  },
+  {
+    "id": "jack-frost",
+    "names": {
+      "p3r": "Jack Frost",
+      "p3r-aigis": "Jack Frost",
+      "p4g": "Jack Frost",
+      "p5r": "Jack Frost"
+    },
+    "aliases": []
+  },
+  {
+    "id": "jack-o-lantern",
+    "names": {
+      "p3r": "Jack-o'-Lantern",
+      "p3r-aigis": "Jack-o'-Lantern",
+      "p5r": "Jack-o'-Lantern"
+    },
+    "aliases": []
+  },
+  {
+    "id": "jatayu",
+    "names": {
+      "p3r": "Jatayu",
+      "p3r-aigis": "Jatayu",
+      "p4g": "Jatayu",
+      "p5r": "Jatayu"
+    },
+    "aliases": []
+  },
+  {
+    "id": "jikokuten",
+    "names": {
+      "p3r": "Jikokuten",
+      "p3r-aigis": "Jikokuten",
+      "p5r": "Jikokuten"
+    },
+    "aliases": []
+  },
+  {
+    "id": "jinn",
+    "names": {
+      "p4g": "Jinn"
+    },
+    "aliases": []
+  },
+  {
+    "id": "johanna",
+    "names": {
+      "p3r": "Johanna",
+      "p3r-aigis": "Johanna"
+    },
+    "aliases": []
+  },
+  {
+    "id": "kaguya",
+    "names": {
+      "p3r": "Kaguya",
+      "p3r-aigis": "Kaguya",
+      "p4g": "Kaguya",
+      "p5r": "Kaguya"
+    },
+    "aliases": []
+  },
+  {
+    "id": "kaguya-picaro",
+    "names": {
+      "p5r": "Kaguya Picaro"
+    },
+    "aliases": []
+  },
+  {
+    "id": "kaiwan",
+    "names": {
+      "p3r": "Kaiwan",
+      "p3r-aigis": "Kaiwan",
+      "p4g": "Kaiwan",
+      "p5r": "Kaiwan"
+    },
+    "aliases": []
+  },
+  {
+    "id": "kali",
+    "names": {
+      "p3r": "Kali",
+      "p3r-aigis": "Kali",
+      "p4g": "Kali",
+      "p5r": "Kali"
+    },
+    "aliases": []
+  },
+  {
+    "id": "kamu-susano-o",
+    "names": {
+      "p3r": "Kamu Susano-o",
+      "p3r-aigis": "Kamu Susano-o"
+    },
+    "aliases": []
+  },
+  {
+    "id": "kartikeya",
+    "names": {
+      "p4g": "Kartikeya"
+    },
+    "aliases": []
+  },
+  {
+    "id": "kelpie",
+    "names": {
+      "p5r": "Kelpie"
+    },
+    "aliases": []
+  },
+  {
+    "id": "kikuri-hime",
+    "names": {
+      "p3r": "Kikuri-Hime",
+      "p3r-aigis": "Kikuri-Hime",
+      "p4g": "Kikuri-Hime",
+      "p5r": "Kikuri-Hime"
+    },
+    "aliases": []
+  },
+  {
+    "id": "kin-ki",
+    "names": {
+      "p4g": "Kin-Ki",
+      "p5r": "Kin-Ki"
+    },
+    "aliases": []
+  },
+  {
+    "id": "king-frost",
+    "names": {
+      "p3r": "King Frost",
+      "p3r-aigis": "King Frost",
+      "p4g": "King Frost",
+      "p5r": "King Frost"
+    },
+    "aliases": []
+  },
+  {
+    "id": "kingu",
+    "names": {
+      "p4g": "Kingu"
+    },
+    "aliases": []
+  },
+  {
+    "id": "kodama",
+    "names": {
+      "p5r": "Kodama"
+    },
+    "aliases": []
+  },
+  {
+    "id": "koh-i-noor",
+    "names": {
+      "p5r": "Koh-i-Noor"
+    },
+    "aliases": []
+  },
+  {
+    "id": "kohryu",
+    "names": {
+      "p3r": "Kohryu",
+      "p3r-aigis": "Kohryu",
+      "p4g": "Kohryu",
+      "p5r": "Kohryu"
+    },
+    "aliases": []
+  },
+  {
+    "id": "koppa-tengu",
+    "names": {
+      "p5r": "Koppa Tengu"
+    },
+    "aliases": []
+  },
+  {
+    "id": "koropokkuru",
+    "names": {
+      "p5r": "Koropokkuru"
+    },
+    "aliases": []
+  },
+  {
+    "id": "koumokuten",
+    "names": {
+      "p3r": "Koumokuten",
+      "p3r-aigis": "Koumokuten",
+      "p5r": "Koumokuten"
+    },
+    "aliases": []
+  },
+  {
+    "id": "kumbhanda",
+    "names": {
+      "p3r": "Kumbhanda",
+      "p3r-aigis": "Kumbhanda",
+      "p4g": "Kumbhanda",
+      "p5r": "Kumbhanda"
+    },
+    "aliases": []
+  },
+  {
+    "id": "kurama-tengu",
+    "names": {
+      "p3r": "Kurama Tengu",
+      "p3r-aigis": "Kurama Tengu",
+      "p4g": "Kurama Tengu",
+      "p5r": "Kurama Tengu"
+    },
+    "aliases": []
+  },
+  {
+    "id": "kushi-mitama",
+    "names": {
+      "p3r": "Kushi Mitama",
+      "p3r-aigis": "Kushi Mitama",
+      "p4g": "Kusi Mitama",
+      "p5r": "Kushi Mitama"
+    },
+    "aliases": [
+      "Kusi Mitama"
+    ]
+  },
+  {
+    "id": "kushinada",
+    "names": {
+      "p5r": "Kushinada"
+    },
+    "aliases": []
+  },
+  {
+    "id": "kushinada-hime",
+    "names": {
+      "p4g": "Kushinada-Hime"
+    },
+    "aliases": []
+  },
+  {
+    "id": "lachesis",
+    "names": {
+      "p3r": "Lachesis",
+      "p3r-aigis": "Lachesis",
+      "p4g": "Lachesis",
+      "p5r": "Lachesis"
+    },
+    "aliases": []
+  },
+  {
+    "id": "lakshmi",
+    "names": {
+      "p3r": "Lakshmi",
+      "p3r-aigis": "Lakshmi",
+      "p4g": "Lakshmi",
+      "p5r": "Lakshmi"
+    },
+    "aliases": []
+  },
+  {
+    "id": "lamia",
+    "names": {
+      "p3r": "Lamia",
+      "p3r-aigis": "Lamia",
+      "p4g": "Lamia",
+      "p5r": "Lamia"
+    },
+    "aliases": []
+  },
+  {
+    "id": "leanan-sidhe",
+    "names": {
+      "p3r": "Leanan Sidhe",
+      "p3r-aigis": "Leanan Sidhe",
+      "p4g": "Leanan Sidhe",
+      "p5r": "Leanan Sidhe"
+    },
+    "aliases": []
+  },
+  {
+    "id": "legion",
+    "names": {
+      "p3r": "Legion",
+      "p3r-aigis": "Legion",
+      "p4g": "Legion",
+      "p5r": "Legion"
+    },
+    "aliases": []
+  },
+  {
+    "id": "lilim",
+    "names": {
+      "p3r": "Lilim",
+      "p3r-aigis": "Lilim",
+      "p4g": "Lilim",
+      "p5r": "Lilim"
+    },
+    "aliases": []
+  },
+  {
+    "id": "lilith",
+    "names": {
+      "p3r": "Lilith",
+      "p3r-aigis": "Lilith",
+      "p4g": "Lilith",
+      "p5r": "Lilith"
+    },
+    "aliases": []
+  },
+  {
+    "id": "loa",
+    "names": {
+      "p3r": "Loa",
+      "p3r-aigis": "Loa",
+      "p4g": "Loa",
+      "p5r": "Loa"
+    },
+    "aliases": []
+  },
+  {
+    "id": "loki",
+    "names": {
+      "p3r": "Loki",
+      "p3r-aigis": "Loki",
+      "p4g": "Loki"
+    },
+    "aliases": []
+  },
+  {
+    "id": "loki-a",
+    "names": {
+      "p3r": "Loki A",
+      "p3r-aigis": "Loki A"
+    },
+    "aliases": []
+  },
+  {
+    "id": "lucifer",
+    "names": {
+      "p3r": "Lucifer",
+      "p3r-aigis": "Lucifer",
+      "p4g": "Lucifer",
+      "p5r": "Lucifer"
+    },
+    "aliases": []
+  },
+  {
+    "id": "macabre",
+    "names": {
+      "p5r": "Macabre"
+    },
+    "aliases": []
+  },
+  {
+    "id": "mada",
+    "names": {
+      "p3r": "Mada",
+      "p3r-aigis": "Mada",
+      "p4g": "Mada",
+      "p5r": "Mada"
+    },
+    "aliases": []
+  },
+  {
+    "id": "magatsu-izanagi",
+    "names": {
+      "p3r": "Magatsu-Izanagi",
+      "p3r-aigis": "Magatsu-Izanagi",
+      "p4g": "Magatsu-Izanagi",
+      "p5r": "Magatsu-Izanagi"
+    },
+    "aliases": []
+  },
+  {
+    "id": "magatsu-izanagi-picaro",
+    "names": {
+      "p5r": "Magatsu-Izanagi Picaro"
+    },
+    "aliases": []
+  },
+  {
+    "id": "mahakala",
+    "names": {
+      "p4g": "Mahakala"
+    },
+    "aliases": []
+  },
+  {
+    "id": "makami",
+    "names": {
+      "p4g": "Makami",
+      "p5r": "Makami"
+    },
+    "aliases": []
+  },
+  {
+    "id": "mandrake",
+    "names": {
+      "p5r": "Mandrake"
+    },
+    "aliases": []
+  },
+  {
+    "id": "mara",
+    "names": {
+      "p3r": "Mara",
+      "p3r-aigis": "Mara",
+      "p4g": "Mara",
+      "p5r": "Mara"
+    },
+    "aliases": []
+  },
+  {
+    "id": "maria",
+    "names": {
+      "p5r": "Maria"
+    },
+    "aliases": []
+  },
+  {
+    "id": "masakado",
+    "names": {
+      "p3r": "Masakado",
+      "p3r-aigis": "Masakado",
+      "p4g": "Masakado"
+    },
+    "aliases": []
+  },
+  {
+    "id": "matador",
+    "names": {
+      "p3r": "Matador",
+      "p3r-aigis": "Matador",
+      "p4g": "Matador",
+      "p5r": "Matador"
+    },
+    "aliases": []
+  },
+  {
+    "id": "melchizedek",
+    "names": {
+      "p3r": "Melchizedek",
+      "p3r-aigis": "Melchizedek",
+      "p4g": "Melchizedek",
+      "p5r": "Melchizedek"
+    },
+    "aliases": []
+  },
+  {
+    "id": "mercurius",
+    "names": {
+      "p3r": "Mercurius",
+      "p3r-aigis": "Mercurius"
+    },
+    "aliases": []
+  },
+  {
+    "id": "messiah",
+    "names": {
+      "p3r": "Messiah",
+      "p3r-aigis": "Messiah",
+      "p5r": "Messiah"
+    },
+    "aliases": []
+  },
+  {
+    "id": "messiah-picaro",
+    "names": {
+      "p5r": "Messiah Picaro"
+    },
+    "aliases": []
+  },
+  {
+    "id": "metatron",
+    "names": {
+      "p3r": "Metatron",
+      "p3r-aigis": "Metatron",
+      "p4g": "Metatron",
+      "p5r": "Metatron"
+    },
+    "aliases": []
+  },
+  {
+    "id": "michael",
+    "names": {
+      "p3r": "Michael",
+      "p3r-aigis": "Michael",
+      "p4g": "Michael",
+      "p5r": "Michael"
+    },
+    "aliases": []
+  },
+  {
+    "id": "milady",
+    "names": {
+      "p3r": "Milady",
+      "p3r-aigis": "Milady"
+    },
+    "aliases": []
+  },
+  {
+    "id": "mishaguji",
+    "names": {
+      "p3r": "Mishaguji",
+      "p3r-aigis": "Mishaguji",
+      "p5r": "Mishaguji"
+    },
+    "aliases": []
+  },
+  {
+    "id": "mithras",
+    "names": {
+      "p3r": "Mithras",
+      "p3r-aigis": "Mithras",
+      "p4g": "Mithra",
+      "p5r": "Mithras"
+    },
+    "aliases": [
+      "Mithra"
+    ]
+  },
+  {
+    "id": "mitra",
+    "names": {
+      "p3r": "Mitra",
+      "p3r-aigis": "Mitra",
+      "p5r": "Mitra"
+    },
+    "aliases": []
+  },
+  {
+    "id": "mokoi",
+    "names": {
+      "p3r": "Mokoi",
+      "p3r-aigis": "Mokoi",
+      "p4g": "Mokoi",
+      "p5r": "Mokoi"
+    },
+    "aliases": []
+  },
+  {
+    "id": "moloch",
+    "names": {
+      "p5r": "Moloch"
+    },
+    "aliases": []
+  },
+  {
+    "id": "mot",
+    "names": {
+      "p3r": "Mot",
+      "p3r-aigis": "Mot",
+      "p4g": "Mot",
+      "p5r": "Mot"
+    },
+    "aliases": []
+  },
+  {
+    "id": "mother-harlot",
+    "names": {
+      "p3r": "Mother Harlot",
+      "p3r-aigis": "Mother Harlot",
+      "p4g": "Mother Harlot",
+      "p5r": "Mother Harlot"
+    },
+    "aliases": []
+  },
+  {
+    "id": "mothman",
+    "names": {
+      "p3r": "Mothman",
+      "p3r-aigis": "Mothman",
+      "p4g": "Mothman",
+      "p5r": "Mothman"
+    },
+    "aliases": []
+  },
+  {
+    "id": "naga",
+    "names": {
+      "p3r": "Naga",
+      "p3r-aigis": "Naga",
+      "p5r": "Naga"
+    },
+    "aliases": []
+  },
+  {
+    "id": "naga-raja",
+    "names": {
+      "p3r": "Naga Raja",
+      "p3r-aigis": "Naga Raja",
+      "p4g": "Raja Naga",
+      "p5r": "Raja Naga"
+    },
+    "aliases": [
+      "Raja Naga"
+    ]
+  },
+  {
+    "id": "narasimha",
+    "names": {
+      "p4g": "Narasimha"
+    },
+    "aliases": []
+  },
+  {
+    "id": "narcissus",
+    "names": {
+      "p3r": "Narcissus",
+      "p3r-aigis": "Narcissus",
+      "p4g": "Narcissus",
+      "p5r": "Narcissus"
+    },
+    "aliases": []
+  },
+  {
+    "id": "nata-taishi",
+    "names": {
+      "p4g": "Nata Taishi"
+    },
+    "aliases": []
+  },
+  {
+    "id": "nebiros",
+    "names": {
+      "p3r": "Nebiros",
+      "p3r-aigis": "Nebiros",
+      "p4g": "Nebiros",
+      "p5r": "Nebiros"
+    },
+    "aliases": []
+  },
+  {
+    "id": "neko-shogun",
+    "names": {
+      "p3r": "Neko Shogun",
+      "p3r-aigis": "Neko Shogun",
+      "p4g": "Neko Shogun",
+      "p5r": "Neko Shogun"
+    },
+    "aliases": []
+  },
+  {
+    "id": "nekomata",
+    "names": {
+      "p3r": "Nekomata",
+      "p3r-aigis": "Nekomata",
+      "p5r": "Nekomata"
+    },
+    "aliases": []
+  },
+  {
+    "id": "nidhoggr",
+    "names": {
+      "p3r": "Nidhoggr",
+      "p3r-aigis": "Nidhoggr",
+      "p4g": "Niddhoggr"
+    },
+    "aliases": [
+      "Niddhoggr"
+    ]
+  },
+  {
+    "id": "nigi-mitama",
+    "names": {
+      "p3r": "Nigi Mitama",
+      "p3r-aigis": "Nigi Mitama",
+      "p4g": "Nigi Mitama",
+      "p5r": "Nigi Mitama"
+    },
+    "aliases": []
+  },
+  {
+    "id": "norn",
+    "names": {
+      "p3r": "Norn",
+      "p3r-aigis": "Norn",
+      "p4g": "Norn",
+      "p5r": "Norn"
+    },
+    "aliases": []
+  },
+  {
+    "id": "nozuchi",
+    "names": {
+      "p4g": "Nozuchi"
+    },
+    "aliases": []
+  },
+  {
+    "id": "nue",
+    "names": {
+      "p5r": "Nue"
+    },
+    "aliases": []
+  },
+  {
+    "id": "obariyon",
+    "names": {
+      "p4g": "Obariyon",
+      "p5r": "Obariyon"
+    },
+    "aliases": []
+  },
+  {
+    "id": "oberon",
+    "names": {
+      "p3r": "Oberon",
+      "p3r-aigis": "Oberon",
+      "p4g": "Oberon",
+      "p5r": "Oberon"
+    },
+    "aliases": []
+  },
+  {
+    "id": "odin",
+    "names": {
+      "p3r": "Odin",
+      "p3r-aigis": "Odin",
+      "p4g": "Odin",
+      "p5r": "Odin"
+    },
+    "aliases": []
+  },
+  {
+    "id": "okuninushi",
+    "names": {
+      "p3r": "Okuninushi",
+      "p3r-aigis": "Okuninushi",
+      "p4g": "Okuninushi",
+      "p5r": "Okuninushi"
+    },
+    "aliases": []
+  },
+  {
+    "id": "omoikane",
+    "names": {
+      "p3r": "Omoikane",
+      "p3r-aigis": "Omoikane",
+      "p4g": "Omoikane"
+    },
+    "aliases": []
+  },
+  {
+    "id": "ongyo-ki",
+    "names": {
+      "p4g": "Ongyo-Ki",
+      "p5r": "Ongyo-Ki"
+    },
+    "aliases": []
+  },
+  {
+    "id": "oni",
+    "names": {
+      "p3r": "Oni",
+      "p3r-aigis": "Oni",
+      "p4g": "Oni",
+      "p5r": "Oni"
+    },
+    "aliases": []
+  },
+  {
+    "id": "onmoraki",
+    "names": {
+      "p3r": "Onmoraki",
+      "p3r-aigis": "Onmoraki",
+      "p5r": "Onmoraki"
+    },
+    "aliases": []
+  },
+  {
+    "id": "orichalcum",
+    "names": {
+      "p5r": "Orichalcum"
+    },
+    "aliases": []
+  },
+  {
+    "id": "orlov",
+    "names": {
+      "p5r": "Orlov"
+    },
+    "aliases": []
+  },
+  {
+    "id": "orobas",
+    "names": {
+      "p3r": "Orobas",
+      "p3r-aigis": "Orobas",
+      "p4g": "Orobas",
+      "p5r": "Orobas"
+    },
+    "aliases": []
+  },
+  {
+    "id": "orpheus",
+    "names": {
+      "p3r": "Orpheus",
+      "p3r-aigis": "Orpheus",
+      "p5r": "Orpheus"
+    },
+    "aliases": []
+  },
+  {
+    "id": "orpheus-f",
+    "names": {
+      "p5r": "Orpheus F"
+    },
+    "aliases": []
+  },
+  {
+    "id": "orpheus-f-picaro",
+    "names": {
+      "p5r": "Orpheus F Picaro"
+    },
+    "aliases": []
+  },
+  {
+    "id": "orpheus-picaro",
+    "names": {
+      "p5r": "Orpheus Picaro"
+    },
+    "aliases": []
+  },
+  {
+    "id": "orpheus-telos",
+    "names": {
+      "p3r": "Orpheus Telos",
+      "p3r-aigis": "Orpheus Telos"
+    },
+    "aliases": []
+  },
+  {
+    "id": "orthrus",
+    "names": {
+      "p3r": "Orthrus",
+      "p3r-aigis": "Orthrus",
+      "p4g": "Orthrus",
+      "p5r": "Orthrus"
+    },
+    "aliases": []
+  },
+  {
+    "id": "ose",
+    "names": {
+      "p3r": "Ose",
+      "p3r-aigis": "Ose",
+      "p4g": "Ose",
+      "p5r": "Ose"
+    },
+    "aliases": []
+  },
+  {
+    "id": "pabilsag",
+    "names": {
+      "p4g": "Pabilsag"
+    },
+    "aliases": []
+  },
+  {
+    "id": "pale-rider",
+    "names": {
+      "p3r": "Pale Rider",
+      "p3r-aigis": "Pale Rider",
+      "p4g": "Pale Rider",
+      "p5r": "Pale Rider"
+    },
+    "aliases": []
+  },
+  {
+    "id": "parvati",
+    "names": {
+      "p3r": "Parvati",
+      "p3r-aigis": "Parvati",
+      "p4g": "Parvati",
+      "p5r": "Parvati"
+    },
+    "aliases": []
+  },
+  {
+    "id": "pazuzu",
+    "names": {
+      "p3r": "Pazuzu",
+      "p3r-aigis": "Pazuzu",
+      "p4g": "Pazuzu",
+      "p5r": "Pazuzu"
+    },
+    "aliases": []
+  },
+  {
+    "id": "phoenix",
+    "names": {
+      "p4g": "Phoenix",
+      "p5r": "Phoenix"
+    },
+    "aliases": []
+  },
+  {
+    "id": "pisaca",
+    "names": {
+      "p3r": "Pisaca",
+      "p3r-aigis": "Pisaca",
+      "p5r": "Pisaca"
+    },
+    "aliases": []
+  },
+  {
+    "id": "pixie",
+    "names": {
+      "p3r": "Pixie",
+      "p3r-aigis": "Pixie",
+      "p4g": "Pixie",
+      "p5r": "Pixie"
+    },
+    "aliases": []
+  },
+  {
+    "id": "power",
+    "names": {
+      "p3r": "Power",
+      "p3r-aigis": "Power",
+      "p4g": "Power",
+      "p5r": "Power"
+    },
+    "aliases": []
+  },
+  {
+    "id": "principality",
+    "names": {
+      "p3r": "Principality",
+      "p3r-aigis": "Principality",
+      "p4g": "Principality",
+      "p5r": "Principality"
+    },
+    "aliases": []
+  },
+  {
+    "id": "pyro-jack",
+    "names": {
+      "p4g": "Pyro Jack"
+    },
+    "aliases": []
+  },
+  {
+    "id": "qitian-dasheng",
+    "names": {
+      "p3r": "Qitian Dasheng",
+      "p3r-aigis": "Qitian Dasheng",
+      "p4g": "Seiten Taisei"
+    },
+    "aliases": [
+      "Seiten Taisei"
+    ]
+  },
+  {
+    "id": "queen-mab",
+    "names": {
+      "p4g": "Queen Mab",
+      "p5r": "Queen Mab"
+    },
+    "aliases": []
+  },
+  {
+    "id": "queen-medb",
+    "names": {
+      "p3r": "Queen Medb",
+      "p3r-aigis": "Queen Medb"
+    },
+    "aliases": []
+  },
+  {
+    "id": "queens-necklace",
+    "names": {
+      "p5r": "Queen's Necklace"
+    },
+    "aliases": []
+  },
+  {
+    "id": "quetzalcoatl",
+    "names": {
+      "p3r": "Quetzalcoatl",
+      "p3r-aigis": "Quetzalcoatl",
+      "p4g": "Quetzalcoatl",
+      "p5r": "Quetzalcoatl"
+    },
+    "aliases": []
+  },
+  {
+    "id": "rakshasa",
+    "names": {
+      "p3r": "Rakshasa",
+      "p3r-aigis": "Rakshasa",
+      "p4g": "Rakshasa",
+      "p5r": "Rakshasa"
+    },
+    "aliases": []
+  },
+  {
+    "id": "rangda",
+    "names": {
+      "p3r": "Rangda",
+      "p3r-aigis": "Rangda",
+      "p4g": "Rangda",
+      "p5r": "Rangda"
+    },
+    "aliases": []
+  },
+  {
+    "id": "raoul",
+    "names": {
+      "p5r": "Raoul"
+    },
+    "aliases": []
+  },
+  {
+    "id": "raphael",
+    "names": {
+      "p3r": "Raphael",
+      "p3r-aigis": "Raphael",
+      "p4g": "Raphael",
+      "p5r": "Raphael"
+    },
+    "aliases": []
+  },
+  {
+    "id": "red-rider",
+    "names": {
+      "p5r": "Red Rider"
+    },
+    "aliases": []
+  },
+  {
+    "id": "regent",
+    "names": {
+      "p5r": "Regent"
+    },
+    "aliases": []
+  },
+  {
+    "id": "robin-hood",
+    "names": {
+      "p3r": "Robin Hood",
+      "p3r-aigis": "Robin Hood"
+    },
+    "aliases": []
+  },
+  {
+    "id": "saki-mitama",
+    "names": {
+      "p3r": "Saki Mitama",
+      "p3r-aigis": "Saki Mitama",
+      "p4g": "Saki Mitama",
+      "p5r": "Saki Mitama"
+    },
+    "aliases": []
+  },
+  {
+    "id": "samael",
+    "names": {
+      "p3r": "Samael",
+      "p3r-aigis": "Samael",
+      "p4g": "Samael"
+    },
+    "aliases": []
+  },
+  {
+    "id": "sandalphon",
+    "names": {
+      "p3r": "Sandalphon",
+      "p3r-aigis": "Sandalphon",
+      "p4g": "Sandalphon",
+      "p5r": "Sandalphon"
+    },
+    "aliases": []
+  },
+  {
+    "id": "sandman",
+    "names": {
+      "p3r": "Sandman",
+      "p3r-aigis": "Sandman",
+      "p4g": "Sandman",
+      "p5r": "Sandman"
+    },
+    "aliases": []
+  },
+  {
+    "id": "sarasvati",
+    "names": {
+      "p3r": "Sarasvati",
+      "p3r-aigis": "Sarasvati",
+      "p4g": "Sarasvati",
+      "p5r": "Sarasvati"
+    },
+    "aliases": []
+  },
+  {
+    "id": "satan",
+    "names": {
+      "p3r": "Satan",
+      "p3r-aigis": "Satan",
+      "p4g": "Satan",
+      "p5r": "Satan"
+    },
+    "aliases": []
+  },
+  {
+    "id": "satanael",
+    "names": {
+      "p3r": "Satanael",
+      "p3r-aigis": "Satanael",
+      "p5r": "Satanael"
+    },
+    "aliases": []
+  },
+  {
+    "id": "sati",
+    "names": {
+      "p3r": "Sati",
+      "p3r-aigis": "Sati",
+      "p4g": "Sati"
+    },
+    "aliases": []
+  },
+  {
+    "id": "saturnus",
+    "names": {
+      "p3r": "Saturnus",
+      "p3r-aigis": "Saturnus",
+      "p4g": "Saturnus"
+    },
+    "aliases": []
+  },
+  {
+    "id": "scathach",
+    "names": {
+      "p3r": "Scathach",
+      "p3r-aigis": "Scathach",
+      "p4g": "Scathach",
+      "p5r": "Scathach"
+    },
+    "aliases": []
+  },
+  {
+    "id": "seiryu",
+    "names": {
+      "p3r": "Seiryu",
+      "p3r-aigis": "Seiryu",
+      "p4g": "Seiryu",
+      "p5r": "Seiryu"
+    },
+    "aliases": []
+  },
+  {
+    "id": "seiten-taisei-a",
+    "names": {
+      "p3r": "Seiten Taisei A",
+      "p3r-aigis": "Seiten Taisei A"
+    },
+    "aliases": []
+  },
+  {
+    "id": "senri",
+    "names": {
+      "p4g": "Senri"
+    },
+    "aliases": []
+  },
+  {
+    "id": "setanta",
+    "names": {
+      "p3r": "Setanta",
+      "p3r-aigis": "Setanta",
+      "p4g": "Setanta",
+      "p5r": "Setanta"
+    },
+    "aliases": []
+  },
+  {
+    "id": "seth",
+    "names": {
+      "p3r": "Seth",
+      "p3r-aigis": "Seth",
+      "p4g": "Seth",
+      "p5r": "Seth"
+    },
+    "aliases": []
+  },
+  {
+    "id": "shiisaa",
+    "names": {
+      "p3r": "Shiisaa",
+      "p3r-aigis": "Shiisaa",
+      "p4g": "Shiisaa",
+      "p5r": "Shiisaa"
+    },
+    "aliases": []
+  },
+  {
+    "id": "shiki-ouji",
+    "names": {
+      "p3r": "Shiki-Ouji",
+      "p3r-aigis": "Shiki-Ouji",
+      "p4g": "Shiki-Ouji",
+      "p5r": "Shiki-Ouji"
+    },
+    "aliases": []
+  },
+  {
+    "id": "shiva",
+    "names": {
+      "p3r": "Shiva",
+      "p3r-aigis": "Shiva",
+      "p4g": "Shiva",
+      "p5r": "Shiva"
+    },
+    "aliases": []
+  },
+  {
+    "id": "siegfried",
+    "names": {
+      "p3r": "Siegfried",
+      "p3r-aigis": "Siegfried",
+      "p4g": "Siegfried",
+      "p5r": "Siegfried"
+    },
+    "aliases": []
+  },
+  {
+    "id": "silky",
+    "names": {
+      "p3r": "Silky",
+      "p3r-aigis": "Silky",
+      "p5r": "Silky"
+    },
+    "aliases": []
+  },
+  {
+    "id": "skadi",
+    "names": {
+      "p3r": "Skadi",
+      "p3r-aigis": "Skadi",
+      "p4g": "Skadi",
+      "p5r": "Skadi"
+    },
+    "aliases": []
+  },
+  {
+    "id": "slime",
+    "names": {
+      "p3r": "Slime",
+      "p3r-aigis": "Slime",
+      "p4g": "Slime",
+      "p5r": "Slime"
+    },
+    "aliases": []
+  },
+  {
+    "id": "sraosha",
+    "names": {
+      "p4g": "Sraosha",
+      "p5r": "Sraosha"
+    },
+    "aliases": []
+  },
+  {
+    "id": "stone-of-scone",
+    "names": {
+      "p5r": "Stone of Scone"
+    },
+    "aliases": []
+  },
+  {
+    "id": "succubus",
+    "names": {
+      "p3r": "Succubus",
+      "p3r-aigis": "Succubus",
+      "p4g": "Succubus",
+      "p5r": "Succubus"
+    },
+    "aliases": []
+  },
+  {
+    "id": "sudama",
+    "names": {
+      "p5r": "Sudama"
+    },
+    "aliases": []
+  },
+  {
+    "id": "sui-ki",
+    "names": {
+      "p4g": "Sui-Ki",
+      "p5r": "Sui-Ki"
+    },
+    "aliases": []
+  },
+  {
+    "id": "suparna",
+    "names": {
+      "p4g": "Suparna"
+    },
+    "aliases": []
+  },
+  {
+    "id": "surt",
+    "names": {
+      "p3r": "Surt",
+      "p3r-aigis": "Surt",
+      "p4g": "Surt",
+      "p5r": "Surt"
+    },
+    "aliases": []
+  },
+  {
+    "id": "susano-o",
+    "names": {
+      "p3r": "Susano-o",
+      "p3r-aigis": "Susano-o"
+    },
+    "aliases": []
+  },
+  {
+    "id": "suzaku",
+    "names": {
+      "p3r": "Suzaku",
+      "p3r-aigis": "Suzaku",
+      "p4g": "Suzaku",
+      "p5r": "Suzaku"
+    },
+    "aliases": []
+  },
+  {
+    "id": "sylph",
+    "names": {
+      "p4g": "Sylph"
+    },
+    "aliases": []
+  },
+  {
+    "id": "take-mikazuchi",
+    "names": {
+      "p3r": "Take-Mikazuchi",
+      "p3r-aigis": "Take-Mikazuchi"
+    },
+    "aliases": []
+  },
+  {
+    "id": "take-minakata",
+    "names": {
+      "p3r": "Take-Minakata",
+      "p3r-aigis": "Take-Minakata",
+      "p4g": "Take-Minakata",
+      "p5r": "Take-Minakata"
+    },
+    "aliases": []
+  },
+  {
+    "id": "tam-lin",
+    "names": {
+      "p3r": "Tam Lin",
+      "p3r-aigis": "Tam Lin",
+      "p4g": "Tam Lin",
+      "p5r": "Tam Lin"
+    },
+    "aliases": []
+  },
+  {
+    "id": "taotie",
+    "names": {
+      "p4g": "Taotie"
+    },
+    "aliases": []
+  },
+  {
+    "id": "taowu",
+    "names": {
+      "p4g": "Taowu"
+    },
+    "aliases": []
+  },
+  {
+    "id": "thanatos",
+    "names": {
+      "p3r": "Thanatos",
+      "p3r-aigis": "Thanatos",
+      "p5r": "Thanatos"
+    },
+    "aliases": []
+  },
+  {
+    "id": "thanatos-picaro",
+    "names": {
+      "p5r": "Thanatos Picaro"
+    },
+    "aliases": []
+  },
+  {
+    "id": "thor",
+    "names": {
+      "p3r": "Thor",
+      "p3r-aigis": "Thor",
+      "p4g": "Thor",
+      "p5r": "Thor"
+    },
+    "aliases": []
+  },
+  {
+    "id": "thoth",
+    "names": {
+      "p3r": "Thoth",
+      "p3r-aigis": "Thoth",
+      "p4g": "Thoth",
+      "p5r": "Thoth"
+    },
+    "aliases": []
+  },
+  {
+    "id": "throne",
+    "names": {
+      "p3r": "Throne",
+      "p3r-aigis": "Throne",
+      "p4g": "Throne",
+      "p5r": "Throne"
+    },
+    "aliases": []
+  },
+  {
+    "id": "thunderbird",
+    "names": {
+      "p3r": "Thunderbird",
+      "p3r-aigis": "Thunderbird",
+      "p5r": "Thunderbird"
+    },
+    "aliases": []
+  },
+  {
+    "id": "titan",
+    "names": {
+      "p4g": "Titan"
+    },
+    "aliases": []
+  },
+  {
+    "id": "titania",
+    "names": {
+      "p3r": "Titania",
+      "p3r-aigis": "Titania",
+      "p4g": "Titania",
+      "p5r": "Titania"
+    },
+    "aliases": []
+  },
+  {
+    "id": "triglav",
+    "names": {
+      "p4g": "Triglav"
+    },
+    "aliases": []
+  },
+  {
+    "id": "trumpeter",
+    "names": {
+      "p3r": "Trumpeter",
+      "p3r-aigis": "Trumpeter",
+      "p4g": "Trumpeter",
+      "p5r": "Trumpeter"
+    },
+    "aliases": []
+  },
+  {
+    "id": "tsukiyomi",
+    "names": {
+      "p5r": "Tsukiyomi"
+    },
+    "aliases": []
+  },
+  {
+    "id": "tsukiyomi-picaro",
+    "names": {
+      "p5r": "Tsukiyomi Picaro"
+    },
+    "aliases": []
+  },
+  {
+    "id": "tzitzimitl",
+    "names": {
+      "p4g": "Tzitzimitl"
+    },
+    "aliases": []
+  },
+  {
+    "id": "ukobach",
+    "names": {
+      "p4g": "Ukobach"
+    },
+    "aliases": []
+  },
+  {
+    "id": "undine",
+    "names": {
+      "p4g": "Undine"
+    },
+    "aliases": []
+  },
+  {
+    "id": "unicorn",
+    "names": {
+      "p3r": "Unicorn",
+      "p3r-aigis": "Unicorn",
+      "p4g": "Unicorn",
+      "p5r": "Unicorn"
+    },
+    "aliases": []
+  },
+  {
+    "id": "uriel",
+    "names": {
+      "p3r": "Uriel",
+      "p3r-aigis": "Uriel",
+      "p4g": "Uriel",
+      "p5r": "Uriel"
+    },
+    "aliases": []
+  },
+  {
+    "id": "valkyrie",
+    "names": {
+      "p3r": "Valkyrie",
+      "p3r-aigis": "Valkyrie",
+      "p4g": "Valkyrie",
+      "p5r": "Valkyrie"
+    },
+    "aliases": []
+  },
+  {
+    "id": "vanadis",
+    "names": {
+      "p3r": "Vanadis",
+      "p3r-aigis": "Vanadis"
+    },
+    "aliases": []
+  },
+  {
+    "id": "vasuki",
+    "names": {
+      "p3r": "Vasuki",
+      "p3r-aigis": "Vasuki",
+      "p4g": "Vasuki",
+      "p5r": "Vasuki"
+    },
+    "aliases": []
+  },
+  {
+    "id": "vetala",
+    "names": {
+      "p4g": "Vetala"
+    },
+    "aliases": []
+  },
+  {
+    "id": "virtue",
+    "names": {
+      "p3r": "Virtue",
+      "p3r-aigis": "Virtue",
+      "p4g": "Virtue"
+    },
+    "aliases": []
+  },
+  {
+    "id": "vishnu",
+    "names": {
+      "p3r": "Vishnu",
+      "p3r-aigis": "Vishnu",
+      "p4g": "Vishnu",
+      "p5r": "Vishnu"
+    },
+    "aliases": []
+  },
+  {
+    "id": "vohu-manah",
+    "names": {
+      "p5r": "Vohu Manah"
+    },
+    "aliases": []
+  },
+  {
+    "id": "white-rider",
+    "names": {
+      "p3r": "White Rider",
+      "p3r-aigis": "White Rider",
+      "p4g": "White Rider",
+      "p5r": "White Rider"
+    },
+    "aliases": []
+  },
+  {
+    "id": "xiezhai",
+    "names": {
+      "p4g": "Xiezhai"
+    },
+    "aliases": []
+  },
+  {
+    "id": "yakshini",
+    "names": {
+      "p3r": "Yakshini",
+      "p3r-aigis": "Yakshini",
+      "p4g": "Yaksini",
+      "p5r": "Yaksini"
+    },
+    "aliases": [
+      "Yaksini"
+    ]
+  },
+  {
+    "id": "yamata-no-orochi",
+    "names": {
+      "p3r": "Yamata-no-Orochi",
+      "p3r-aigis": "Yamata-no-Orochi",
+      "p4g": "Yamata-no-Orochi",
+      "p5r": "Yamata-no-Orochi"
+    },
+    "aliases": []
+  },
+  {
+    "id": "yatagarasu",
+    "names": {
+      "p3r": "Yatagarasu",
+      "p3r-aigis": "Yatagarasu",
+      "p4g": "Yatagarasu",
+      "p5r": "Yatagarasu"
+    },
+    "aliases": []
+  },
+  {
+    "id": "yatsufusa",
+    "names": {
+      "p4g": "Yatsufusa"
+    },
+    "aliases": []
+  },
+  {
+    "id": "yomotsu-ikusa",
+    "names": {
+      "p4g": "Yomotsu-Ikusa"
+    },
+    "aliases": []
+  },
+  {
+    "id": "yomotsu-shikome",
+    "names": {
+      "p4g": "Yomotsu-Shikome"
+    },
+    "aliases": []
+  },
+  {
+    "id": "yoshitsune",
+    "names": {
+      "p4g": "Yoshitsune",
+      "p5r": "Yoshitsune"
+    },
+    "aliases": []
+  },
+  {
+    "id": "yurlungur",
+    "names": {
+      "p3r": "Yurlungur",
+      "p3r-aigis": "Yurlungur",
+      "p4g": "Yurlungur",
+      "p5r": "Yurlungur"
+    },
+    "aliases": []
+  },
+  {
+    "id": "zaou-gongen",
+    "names": {
+      "p4g": "Zaou-Gongen",
+      "p5r": "Zaou-Gongen"
+    },
+    "aliases": []
+  },
+  {
+    "id": "zorro",
+    "names": {
+      "p3r": "Zorro",
+      "p3r-aigis": "Zorro"
+    },
+    "aliases": []
+  },
+  {
+    "id": "zouchouten",
+    "names": {
+      "p3r": "Zouchouten",
+      "p3r-aigis": "Zouchouten",
+      "p5r": "Zouchouten"
+    },
+    "aliases": []
+  }
+]

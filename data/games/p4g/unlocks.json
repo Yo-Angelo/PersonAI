@@ -1,0 +1,98 @@
+{
+  "Izanagi-no-Okami": {
+    "category": "Story Progression",
+    "condition": "Clear True Ending"
+  },
+  "Loki": {
+    "category": "Maxed Social Link",
+    "condition": "Fool Rank 10"
+  },
+  "Mada": {
+    "category": "Maxed Social Link",
+    "condition": "Magician Rank 10"
+  },
+  "Scathach": {
+    "category": "Maxed Social Link",
+    "condition": "Priestess Rank 10"
+  },
+  "Isis": {
+    "category": "Maxed Social Link",
+    "condition": "Empress Rank 10"
+  },
+  "Odin": {
+    "category": "Maxed Social Link",
+    "condition": "Emperor Rank 10"
+  },
+  "Kohryu": {
+    "category": "Maxed Social Link",
+    "condition": "Hierophant Rank 10"
+  },
+  "Ishtar": {
+    "category": "Maxed Social Link",
+    "condition": "Lovers Rank 10"
+  },
+  "Futsunushi": {
+    "category": "Maxed Social Link",
+    "condition": "Chariot Rank 10"
+  },
+  "Sraosha": {
+    "category": "Maxed Social Link",
+    "condition": "Justice Rank 10"
+  },
+  "Ongyo-Ki": {
+    "category": "Maxed Social Link",
+    "condition": "Hermit Rank 10"
+  },
+  "Norn": {
+    "category": "Maxed Social Link",
+    "condition": "Fortune Rank 10"
+  },
+  "Zaou-Gongen": {
+    "category": "Maxed Social Link",
+    "condition": "Strength Rank 10"
+  },
+  "Attis": {
+    "category": "Maxed Social Link",
+    "condition": "Hanged Rank 10"
+  },
+  "Mahakala": {
+    "category": "Maxed Social Link",
+    "condition": "Death Rank 10"
+  },
+  "Vishnu": {
+    "category": "Maxed Social Link",
+    "condition": "Temperance Rank 10"
+  },
+  "Beelzebub": {
+    "category": "Maxed Social Link",
+    "condition": "Devil Rank 10"
+  },
+  "Shiva": {
+    "category": "Maxed Social Link",
+    "condition": "Tower Rank 10"
+  },
+  "Helel": {
+    "category": "Maxed Social Link",
+    "condition": "Star Rank 10"
+  },
+  "Sandalphon": {
+    "category": "Maxed Social Link",
+    "condition": "Moon Rank 10"
+  },
+  "Asura": {
+    "category": "Maxed Social Link",
+    "condition": "Sun Rank 10"
+  },
+  "Lucifer": {
+    "category": "Maxed Social Link",
+    "condition": "Judgement Rank 10"
+  },
+  "Kaguya": {
+    "category": "Maxed Social Link",
+    "condition": "Aeon Rank 10"
+  },
+  "Magatsu-Izanagi": {
+    "category": "Maxed Social Link",
+    "condition": "Jester Rank 10"
+  }
+}

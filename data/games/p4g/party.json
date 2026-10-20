@@ -1,0 +1,674 @@
+[
+  {
+    "id": "jiraiya",
+    "name": "Jiraiya",
+    "arcana": "Magician",
+    "level": 3,
+    "inherits": "wind",
+    "stats": {
+      "st": 4,
+      "ma": 3,
+      "en": 2,
+      "ag": 4,
+      "lu": 4
+    },
+    "resists": {
+      "phy": "normal",
+      "fir": "normal",
+      "ice": "normal",
+      "ele": "weak",
+      "win": "resist",
+      "lig": "normal",
+      "dar": "normal",
+      "alm": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Garu",
+        "Bash",
+        "Dia"
+      ],
+      "learned": [
+        {
+          "skill": "Sukukaja",
+          "level": 6
+        },
+        {
+          "skill": "Makajam",
+          "level": 10
+        },
+        {
+          "skill": "Sonic Punch",
+          "level": 14
+        },
+        {
+          "skill": "Magaru",
+          "level": 18
+        },
+        {
+          "skill": "Tentarafoo",
+          "level": 23
+        },
+        {
+          "skill": "Garula",
+          "level": 29
+        },
+        {
+          "skill": "Power Slash",
+          "level": 34
+        },
+        {
+          "skill": "Magarula",
+          "level": 40
+        },
+        {
+          "skill": "Wind Boost",
+          "level": 44
+        },
+        {
+          "skill": "Wind Break",
+          "level": 49
+        },
+        {
+          "skill": "Garudyne",
+          "level": 53
+        },
+        {
+          "skill": "Masukukaja",
+          "level": 60
+        },
+        {
+          "skill": "Magarudyne",
+          "level": 64
+        },
+        {
+          "skill": "Brave Blade",
+          "level": 69
+        },
+        {
+          "skill": "Wind Amp",
+          "level": 73
+        }
+      ],
+      "special": [
+        "Confuse Boost",
+        "Megido",
+        "Green Wall",
+        "Makara Break",
+        "Diarahan",
+        "Trafuri",
+        "Dekaja",
+        "Auto-Sukukaja",
+        "Diarama",
+        "Evade Elec",
+        "Youthful Wind"
+      ]
+    }
+  },
+  {
+    "id": "konohana-sakuya",
+    "name": "Konohana Sakuya",
+    "arcana": "Priestess",
+    "level": 15,
+    "inherits": "fire",
+    "stats": {
+      "st": 8,
+      "ma": 15,
+      "en": 11,
+      "ag": 8,
+      "lu": 10
+    },
+    "resists": {
+      "phy": "normal",
+      "fir": "resist",
+      "ice": "weak",
+      "ele": "normal",
+      "win": "normal",
+      "lig": "normal",
+      "dar": "normal",
+      "alm": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Dia",
+        "Agi",
+        "Me Patra",
+        "Maragi"
+      ],
+      "learned": [
+        {
+          "skill": "Media",
+          "level": 16
+        },
+        {
+          "skill": "Agilao",
+          "level": 21
+        },
+        {
+          "skill": "Recarm",
+          "level": 26
+        },
+        {
+          "skill": "Fire Break",
+          "level": 30
+        },
+        {
+          "skill": "Diarama",
+          "level": 33
+        },
+        {
+          "skill": "Maragion",
+          "level": 39
+        },
+        {
+          "skill": "Mediarama",
+          "level": 43
+        },
+        {
+          "skill": "Fire Boost",
+          "level": 45
+        },
+        {
+          "skill": "Agidyne",
+          "level": 51
+        },
+        {
+          "skill": "Diarahan",
+          "level": 55
+        },
+        {
+          "skill": "Samarecarm",
+          "level": 59
+        },
+        {
+          "skill": "Mediarahan",
+          "level": 65
+        },
+        {
+          "skill": "Maragidyne",
+          "level": 68
+        },
+        {
+          "skill": "Salvation",
+          "level": 74
+        },
+        {
+          "skill": "Fire Amp",
+          "level": 76
+        }
+      ],
+      "special": [
+        "Valiant Dance",
+        "Matarunda",
+        "Red Wall",
+        "Spirit Drain",
+        "Mind Charge",
+        "Mudo",
+        "Divine Grace",
+        "Amrita",
+        "Mudoon",
+        "Evade Ice",
+        "Burning Petals"
+      ]
+    }
+  },
+  {
+    "id": "take-mikazuchi",
+    "name": "Take-Mikazuchi",
+    "arcana": "Emperor",
+    "level": 25,
+    "inherits": "elec",
+    "stats": {
+      "st": 20,
+      "ma": 11,
+      "en": 17,
+      "ag": 15,
+      "lu": 14
+    },
+    "resists": {
+      "phy": "normal",
+      "fir": "normal",
+      "ice": "normal",
+      "ele": "resist",
+      "win": "weak",
+      "lig": "normal",
+      "dar": "normal",
+      "alm": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Mazio",
+        "Zionga",
+        "Rakukaja",
+        "Kill Rush",
+        "Regenerate 1"
+      ],
+      "learned": [
+        {
+          "skill": "Elec Boost",
+          "level": 27
+        },
+        {
+          "skill": "Fatal End",
+          "level": 34
+        },
+        {
+          "skill": "Cruel Attack",
+          "level": 38
+        },
+        {
+          "skill": "Mazionga",
+          "level": 40
+        },
+        {
+          "skill": "Torrent Shot",
+          "level": 44
+        },
+        {
+          "skill": "Elec Break",
+          "level": 48
+        },
+        {
+          "skill": "Ziodyne",
+          "level": 54
+        },
+        {
+          "skill": "Vile Assault",
+          "level": 58
+        },
+        {
+          "skill": "Matarukaja",
+          "level": 60
+        },
+        {
+          "skill": "Maziodyne",
+          "level": 67
+        },
+        {
+          "skill": "Primal Force",
+          "level": 73
+        },
+        {
+          "skill": "Elec Amp",
+          "level": 75
+        }
+      ],
+      "special": [
+        "Media",
+        "Atom Smasher",
+        "Blue Wall",
+        "Fast Heal",
+        "Mediarama",
+        "Dizzy Boost",
+        "Masukunda",
+        "Power Charge",
+        "Regenerate 3",
+        "Evade Wind",
+        "The Man's Way"
+      ]
+    }
+  },
+  {
+    "id": "himiko",
+    "name": "Himiko",
+    "arcana": "Lovers",
+    "level": 34,
+    "inherits": "almighty",
+    "stats": {
+      "st": 15,
+      "ma": 25,
+      "en": 20,
+      "ag": 21,
+      "lu": 24
+    },
+    "resists": {
+      "phy": "normal",
+      "fir": "normal",
+      "ice": "normal",
+      "ele": "normal",
+      "win": "normal",
+      "lig": "normal",
+      "dar": "normal",
+      "alm": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Analyze"
+      ],
+      "learned": [
+        {
+          "skill": "Treasure Radar",
+          "level": 43
+        },
+        {
+          "skill": "Enemy Radar",
+          "level": 52
+        },
+        {
+          "skill": "Relaxing Wave",
+          "level": 61
+        },
+        {
+          "skill": "Certain Escape",
+          "level": 70
+        },
+        {
+          "skill": "Vigor Song",
+          "level": 79
+        }
+      ],
+      "special": [
+        "AoA Level 1",
+        "AoA Level 2",
+        "AoA Level 3",
+        "AoA Level 4",
+        "AoA Level 5",
+        "Weakness Scan",
+        "Full Analysis",
+        "Third Eye",
+        "Healing Wave",
+        "Stamina Song",
+        "Complete Analysis"
+      ]
+    }
+  },
+  {
+    "id": "tomoe",
+    "name": "Tomoe",
+    "arcana": "Chariot",
+    "level": 4,
+    "inherits": "phys",
+    "stats": {
+      "st": 4,
+      "ma": 4,
+      "en": 4,
+      "ag": 2,
+      "lu": 3
+    },
+    "resists": {
+      "phy": "normal",
+      "fir": "weak",
+      "ice": "resist",
+      "ele": "normal",
+      "win": "normal",
+      "lig": "normal",
+      "dar": "normal",
+      "alm": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Skewer",
+        "Tarukaja"
+      ],
+      "learned": [
+        {
+          "skill": "Bufu",
+          "level": 6
+        },
+        {
+          "skill": "Skull Cracker",
+          "level": 11
+        },
+        {
+          "skill": "Mabufu",
+          "level": 14
+        },
+        {
+          "skill": "Rampage",
+          "level": 20
+        },
+        {
+          "skill": "Assault Dive",
+          "level": 22
+        },
+        {
+          "skill": "Counter",
+          "level": 24
+        },
+        {
+          "skill": "Gale Slash",
+          "level": 29
+        },
+        {
+          "skill": "Apt Pupil",
+          "level": 33
+        },
+        {
+          "skill": "Auto-Tarukaja",
+          "level": 36
+        },
+        {
+          "skill": "Black Spot",
+          "level": 38
+        },
+        {
+          "skill": "Counterstrike",
+          "level": 43
+        },
+        {
+          "skill": "Heat Wave",
+          "level": 46
+        },
+        {
+          "skill": "Power Charge",
+          "level": 52
+        },
+        {
+          "skill": "High Counter",
+          "level": 61
+        },
+        {
+          "skill": "Rainy Death",
+          "level": 67
+        },
+        {
+          "skill": "God's Hand",
+          "level": 70
+        },
+        {
+          "skill": "Agneyastra",
+          "level": 74
+        }
+      ],
+      "special": [
+        "Hama",
+        "Mind Slice",
+        "Hamaon",
+        "Tetra Break",
+        "Bufudyne",
+        "Rebellion",
+        "Ice Boost",
+        "Revolution",
+        "Bufula",
+        "Evade Fire",
+        "Dragon Hustle"
+      ]
+    }
+  },
+  {
+    "id": "sukuna-hikona",
+    "name": "Sukuna-Hikona",
+    "arcana": "Fortune",
+    "level": 55,
+    "inherits": "almighty",
+    "stats": {
+      "st": 32,
+      "ma": 38,
+      "en": 32,
+      "ag": 40,
+      "lu": 31
+    },
+    "resists": {
+      "phy": "normal",
+      "fir": "normal",
+      "ice": "normal",
+      "ele": "normal",
+      "win": "normal",
+      "lig": "resist",
+      "dar": "resist",
+      "alm": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Tempest Slash",
+        "Agidyne",
+        "Garudyne",
+        "Mudoon",
+        "Hamaon",
+        "Megidola",
+        "Deathbound"
+      ],
+      "learned": [
+        {
+          "skill": "Tetrakarn",
+          "level": 56
+        },
+        {
+          "skill": "Blight",
+          "level": 58
+        },
+        {
+          "skill": "Mudo Boost",
+          "level": 60
+        },
+        {
+          "skill": "Hama Boost",
+          "level": 62
+        },
+        {
+          "skill": "Makarakarn",
+          "level": 64
+        },
+        {
+          "skill": "Mamudoon",
+          "level": 68
+        },
+        {
+          "skill": "Mahamaon",
+          "level": 70
+        },
+        {
+          "skill": "Vorpal Blade",
+          "level": 73
+        },
+        {
+          "skill": "Megidolaon",
+          "level": 75
+        }
+      ],
+      "special": [
+        "Bufudyne",
+        "Ziodyne",
+        "Tetraja",
+        "Myriad Arrows",
+        "Angelic Grace",
+        "Invigorate 1",
+        "Mind Charge",
+        "Invigorate 2",
+        "Heat Riser",
+        "Invigorate 3",
+        "Shield of Justice"
+      ]
+    }
+  },
+  {
+    "id": "kintoki-douji",
+    "name": "Kintoki-Douji",
+    "arcana": "Star",
+    "level": 35,
+    "inherits": "ice",
+    "stats": {
+      "st": 24,
+      "ma": 25,
+      "en": 20,
+      "ag": 22,
+      "lu": 16
+    },
+    "resists": {
+      "phy": "normal",
+      "fir": "normal",
+      "ice": "resist",
+      "ele": "weak",
+      "win": "normal",
+      "lig": "normal",
+      "dar": "normal",
+      "alm": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Mediarama",
+        "Bufula",
+        "Energy Shower",
+        "Poison Skewer",
+        "Re Patra"
+      ],
+      "learned": [
+        {
+          "skill": "Traesto",
+          "level": 36
+        },
+        {
+          "skill": "Mabufula",
+          "level": 38
+        },
+        {
+          "skill": "Ice Boost",
+          "level": 40
+        },
+        {
+          "skill": "Matarukaja",
+          "level": 42
+        },
+        {
+          "skill": "Ice Break",
+          "level": 44
+        },
+        {
+          "skill": "Diarahan",
+          "level": 49
+        },
+        {
+          "skill": "Bufudyne",
+          "level": 54
+        },
+        {
+          "skill": "Marakukaja",
+          "level": 58
+        },
+        {
+          "skill": "Amrita",
+          "level": 61
+        },
+        {
+          "skill": "Gigantic Fist",
+          "level": 63
+        },
+        {
+          "skill": "Mabufudyne",
+          "level": 67
+        },
+        {
+          "skill": "Mediarahan",
+          "level": 70
+        },
+        {
+          "skill": "Ice Amp",
+          "level": 72
+        }
+      ],
+      "special": [
+        "Dekunda",
+        "Life Drain",
+        "Mustard Bomb",
+        "White Wall",
+        "Evade Physical",
+        "Auto-Rakukaja",
+        "Recarm",
+        "Marakunda",
+        "Samarecarm",
+        "Evade Elec",
+        "Kamui Miracle"
+      ]
+    }
+  }
+]

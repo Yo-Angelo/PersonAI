@@ -1,0 +1,884 @@
+[
+  {
+    "id": "hermes",
+    "name": "Hermes",
+    "arcana": "Magician",
+    "level": 1,
+    "inherits": "slashA",
+    "stats": {
+      "st": 3,
+      "ma": 1,
+      "en": 2,
+      "ag": 3,
+      "lu": 1
+    },
+    "resists": {
+      "sla": "normal",
+      "str": "normal",
+      "pie": "normal",
+      "fir": "resist",
+      "ice": "normal",
+      "ele": "normal",
+      "win": "weak",
+      "lig": "normal",
+      "dar": "normal",
+      "alm": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Power Slash"
+      ],
+      "learned": [
+        {
+          "skill": "Agi",
+          "level": 4
+        },
+        {
+          "skill": "Bash",
+          "level": 6
+        },
+        {
+          "skill": "Rakukaja",
+          "level": 9
+        },
+        {
+          "skill": "Vacuum Slash",
+          "level": 13
+        },
+        {
+          "skill": "Counter",
+          "level": 16
+        },
+        {
+          "skill": "Assault Dive",
+          "level": 18
+        },
+        {
+          "skill": "Maragi",
+          "level": 22
+        },
+        {
+          "skill": "Torrent Shot",
+          "level": 25
+        },
+        {
+          "skill": "Agilao",
+          "level": 29
+        },
+        {
+          "skill": "Counterstrike",
+          "level": 33
+        },
+        {
+          "skill": "Fire Break",
+          "level": 36
+        },
+        {
+          "skill": "Blade of Fury",
+          "level": 40
+        },
+        {
+          "skill": "Shift Boost",
+          "level": 44
+        },
+        {
+          "skill": "Gigantic Fist",
+          "level": 47
+        },
+        {
+          "skill": "Marakukaja",
+          "level": 51
+        },
+        {
+          "skill": "Deathbound",
+          "level": 54
+        },
+        {
+          "skill": "High Counter",
+          "level": 57
+        },
+        {
+          "skill": "Vile Assault",
+          "level": 60
+        },
+        {
+          "skill": "Agidyne",
+          "level": 64
+        },
+        {
+          "skill": "Regenerate 3",
+          "level": 67
+        },
+        {
+          "skill": "Brave Blade",
+          "level": 71
+        },
+        {
+          "skill": "Vorpal Blade",
+          "level": 75
+        }
+      ],
+      "special": [
+        "Critical Boost",
+        "Critical Amp",
+        "Hack n' Blast",
+        "Blaze of Life"
+      ]
+    }
+  },
+  {
+    "id": "lucia",
+    "name": "Lucia",
+    "arcana": "Priestess",
+    "level": 18,
+    "inherits": "lidarkA",
+    "stats": {
+      "st": 9,
+      "ma": 15,
+      "en": 12,
+      "ag": 13,
+      "lu": 12
+    },
+    "resists": {
+      "sla": "normal",
+      "str": "normal",
+      "pie": "normal",
+      "fir": "normal",
+      "ice": "normal",
+      "ele": "normal",
+      "win": "normal",
+      "lig": "normal",
+      "dar": "normal",
+      "alm": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Full Analysis",
+        "Jamming"
+      ],
+      "learned": [
+        {
+          "skill": "Sylphid Aura",
+          "level": 26
+        },
+        {
+          "skill": "Shock Noise",
+          "level": 38
+        },
+        {
+          "skill": "Escape Route",
+          "level": 51
+        },
+        {
+          "skill": "Tartarus Search",
+          "level": 64
+        }
+      ],
+      "special": [
+        "Weakness Buffer",
+        "Weakness Mitigator",
+        "Oracle",
+        "Revelation"
+      ]
+    }
+  },
+  {
+    "id": "penthesilea",
+    "name": "Penthesilea",
+    "arcana": "Empress",
+    "level": 20,
+    "inherits": "iceA",
+    "stats": {
+      "st": 13,
+      "ma": 17,
+      "en": 11,
+      "ag": 15,
+      "lu": 11
+    },
+    "resists": {
+      "sla": "normal",
+      "str": "normal",
+      "pie": "normal",
+      "fir": "weak",
+      "ice": "resist",
+      "ele": "normal",
+      "win": "normal",
+      "lig": "normal",
+      "dar": "normal",
+      "alm": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Bufu",
+        "Mabufu",
+        "Rakunda",
+        "Marin Karin"
+      ],
+      "learned": [
+        {
+          "skill": "Bufula",
+          "level": 21
+        },
+        {
+          "skill": "Eerie Sound",
+          "level": 24
+        },
+        {
+          "skill": "Fatal End",
+          "level": 27
+        },
+        {
+          "skill": "Spirit Drain",
+          "level": 30
+        },
+        {
+          "skill": "Ice Break",
+          "level": 33
+        },
+        {
+          "skill": "Tentarafoo",
+          "level": 35
+        },
+        {
+          "skill": "Mabufula",
+          "level": 38
+        },
+        {
+          "skill": "Ice Boost",
+          "level": 41
+        },
+        {
+          "skill": "Neuro Slash",
+          "level": 44
+        },
+        {
+          "skill": "Freeze Boost",
+          "level": 47
+        },
+        {
+          "skill": "Bufudyne",
+          "level": 51
+        },
+        {
+          "skill": "Concentrate",
+          "level": 55
+        },
+        {
+          "skill": "Marakunda",
+          "level": 59
+        },
+        {
+          "skill": "Ailment Boost",
+          "level": 63
+        },
+        {
+          "skill": "Mabufudyne",
+          "level": 67
+        },
+        {
+          "skill": "Diamond Dust",
+          "level": 73
+        }
+      ],
+      "special": [
+        "Ailment Burst",
+        "Ailment Surge",
+        "Blizzard Edge",
+        "Blade of Execution"
+      ]
+    }
+  },
+  {
+    "id": "polydeuces",
+    "name": "Polydeuces",
+    "arcana": "Emperor",
+    "level": 14,
+    "inherits": "elecA",
+    "stats": {
+      "st": 12,
+      "ma": 10,
+      "en": 9,
+      "ag": 11,
+      "lu": 7
+    },
+    "resists": {
+      "sla": "normal",
+      "str": "normal",
+      "pie": "normal",
+      "fir": "normal",
+      "ice": "weak",
+      "ele": "resist",
+      "win": "normal",
+      "lig": "normal",
+      "dar": "normal",
+      "alm": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Zio",
+        "Dia",
+        "Sonic Punch",
+        "Mazio"
+      ],
+      "learned": [
+        {
+          "skill": "Tarunda",
+          "level": 15
+        },
+        {
+          "skill": "Shock Boost",
+          "level": 17
+        },
+        {
+          "skill": "Sukukaja",
+          "level": 21
+        },
+        {
+          "skill": "Diarama",
+          "level": 24
+        },
+        {
+          "skill": "Zionga",
+          "level": 28
+        },
+        {
+          "skill": "Elec Boost",
+          "level": 32
+        },
+        {
+          "skill": "Elec Break",
+          "level": 35
+        },
+        {
+          "skill": "Gigantic Fist",
+          "level": 39
+        },
+        {
+          "skill": "Mazionga",
+          "level": 42
+        },
+        {
+          "skill": "Matarunda",
+          "level": 46
+        },
+        {
+          "skill": "Masukukaja",
+          "level": 50
+        },
+        {
+          "skill": "Ziodyne",
+          "level": 54
+        },
+        {
+          "skill": "Diarahan",
+          "level": 58
+        },
+        {
+          "skill": "Evade Ice",
+          "level": 62
+        },
+        {
+          "skill": "Maziodyne",
+          "level": 67
+        },
+        {
+          "skill": "God's Hand",
+          "level": 72
+        },
+        {
+          "skill": "Elec Amp",
+          "level": 75
+        }
+      ],
+      "special": [
+        "Buff Boost",
+        "Buff Amp",
+        "Lightning Spike",
+        "Electric Onslaught"
+      ]
+    }
+  },
+  {
+    "id": "castor",
+    "name": "Castor",
+    "arcana": "Hierophant",
+    "level": 39,
+    "inherits": "strikeA",
+    "stats": {
+      "st": 42,
+      "ma": 18,
+      "en": 37,
+      "ag": 23,
+      "lu": 17
+    },
+    "resists": {
+      "sla": "normal",
+      "str": "normal",
+      "pie": "normal",
+      "fir": "normal",
+      "ice": "normal",
+      "ele": "normal",
+      "win": "normal",
+      "lig": "normal",
+      "dar": "normal",
+      "alm": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Fatal End",
+        "Blade of Fury",
+        "Heat Wave",
+        "Bloody Charge",
+        "Endure"
+      ],
+      "learned": [
+        {
+          "skill": "Counterstrike",
+          "level": 41
+        },
+        {
+          "skill": "Regenerate 3",
+          "level": 44
+        },
+        {
+          "skill": "Deathbound",
+          "level": 46
+        },
+        {
+          "skill": "High Counter",
+          "level": 51
+        },
+        {
+          "skill": "Brave Blade",
+          "level": 55
+        },
+        {
+          "skill": "Debilitate",
+          "level": 59
+        },
+        {
+          "skill": "God's Hand",
+          "level": 63
+        },
+        {
+          "skill": "Akasha Arts",
+          "level": 66
+        },
+        {
+          "skill": "Firm Stance",
+          "level": 70
+        }
+      ],
+      "special": [
+        "Auto Bolster",
+        "Auto Heat Riser",
+        "Bleeding Fury"
+      ]
+    }
+  },
+  {
+    "id": "io",
+    "name": "Io",
+    "arcana": "Lovers",
+    "level": 1,
+    "inherits": "windA",
+    "stats": {
+      "st": 2,
+      "ma": 3,
+      "en": 1,
+      "ag": 2,
+      "lu": 2
+    },
+    "resists": {
+      "sla": "normal",
+      "str": "normal",
+      "pie": "normal",
+      "fir": "normal",
+      "ice": "normal",
+      "ele": "weak",
+      "win": "resist",
+      "lig": "normal",
+      "dar": "normal",
+      "alm": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Garu",
+        "Dia"
+      ],
+      "learned": [
+        {
+          "skill": "Patra",
+          "level": 5
+        },
+        {
+          "skill": "Pulinpa",
+          "level": 8
+        },
+        {
+          "skill": "Media",
+          "level": 11
+        },
+        {
+          "skill": "Magaru",
+          "level": 14
+        },
+        {
+          "skill": "Sukunda",
+          "level": 17
+        },
+        {
+          "skill": "Diarama",
+          "level": 21
+        },
+        {
+          "skill": "Garula",
+          "level": 24
+        },
+        {
+          "skill": "Recarm",
+          "level": 27
+        },
+        {
+          "skill": "Wind Break",
+          "level": 30
+        },
+        {
+          "skill": "Me Patra",
+          "level": 33
+        },
+        {
+          "skill": "Magarula",
+          "level": 37
+        },
+        {
+          "skill": "Mediarama",
+          "level": 40
+        },
+        {
+          "skill": "Poison Mist",
+          "level": 43
+        },
+        {
+          "skill": "Amrita Drop",
+          "level": 46
+        },
+        {
+          "skill": "Garudyne",
+          "level": 50
+        },
+        {
+          "skill": "Diarahan",
+          "level": 53
+        },
+        {
+          "skill": "Samarecarm",
+          "level": 56
+        },
+        {
+          "skill": "Masukunda",
+          "level": 59
+        },
+        {
+          "skill": "Amrita Shower",
+          "level": 62
+        },
+        {
+          "skill": "Magarudyne",
+          "level": 66
+        },
+        {
+          "skill": "Mediarahan",
+          "level": 70
+        },
+        {
+          "skill": "Wind Amp",
+          "level": 74
+        }
+      ],
+      "special": [
+        "Healing Master",
+        "Healing Apex",
+        "Cyclone Arrow",
+        "Tranquility"
+      ]
+    }
+  },
+  {
+    "id": "palladion",
+    "name": "Palladion",
+    "arcana": "Chariot",
+    "level": 27,
+    "inherits": "pierceA",
+    "stats": {
+      "st": 21,
+      "ma": 15,
+      "en": 24,
+      "ag": 15,
+      "lu": 13
+    },
+    "resists": {
+      "sla": "normal",
+      "str": "normal",
+      "pie": "resist",
+      "fir": "normal",
+      "ice": "normal",
+      "ele": "weak",
+      "win": "normal",
+      "lig": "normal",
+      "dar": "normal",
+      "alm": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Arrow Rain",
+        "Swift Strike",
+        "Tarukaja",
+        "Rakukaja",
+        "Dekunda"
+      ],
+      "learned": [
+        {
+          "skill": "Cruel Attack",
+          "level": 30
+        },
+        {
+          "skill": "Diarama",
+          "level": 33
+        },
+        {
+          "skill": "Fast Heal",
+          "level": 37
+        },
+        {
+          "skill": "Marakukaja",
+          "level": 40
+        },
+        {
+          "skill": "Myriad Arrows",
+          "level": 43
+        },
+        {
+          "skill": "Null Dizzy",
+          "level": 46
+        },
+        {
+          "skill": "Matarukaja",
+          "level": 49
+        },
+        {
+          "skill": "Heat Wave",
+          "level": 53
+        },
+        {
+          "skill": "Diarahan",
+          "level": 56
+        },
+        {
+          "skill": "Insta-Heal",
+          "level": 60
+        },
+        {
+          "skill": "Primal Force",
+          "level": 64
+        },
+        {
+          "skill": "Enduring Soul",
+          "level": 68
+        },
+        {
+          "skill": "Akasha Arts",
+          "level": 72
+        },
+        {
+          "skill": "Resist Phys",
+          "level": 76
+        }
+      ],
+      "special": [
+        "Phys Boost",
+        "Phys Amp",
+        "Orgia Mode",
+        "Maximum Firepower"
+      ]
+    }
+  },
+  {
+    "id": "nemesis",
+    "name": "Nemesis",
+    "arcana": "Justice",
+    "level": 37,
+    "inherits": "lightA",
+    "stats": {
+      "st": 19,
+      "ma": 28,
+      "en": 23,
+      "ag": 25,
+      "lu": 23
+    },
+    "resists": {
+      "sla": "normal",
+      "str": "normal",
+      "pie": "normal",
+      "fir": "normal",
+      "ice": "normal",
+      "ele": "normal",
+      "win": "normal",
+      "lig": "resist",
+      "dar": "weak",
+      "alm": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Zionga",
+        "Kougaon",
+        "Mediarama",
+        "Makarakarn",
+        "Dekaja"
+      ],
+      "learned": [
+        {
+          "skill": "Makouga",
+          "level": 38
+        },
+        {
+          "skill": "Tetrakarn",
+          "level": 42
+        },
+        {
+          "skill": "Samarecarm",
+          "level": 47
+        },
+        {
+          "skill": "Vile Assault",
+          "level": 51
+        },
+        {
+          "skill": "Ziodyne",
+          "level": 55
+        },
+        {
+          "skill": "Mahamaon",
+          "level": 60
+        },
+        {
+          "skill": "Mediarahan",
+          "level": 64
+        },
+        {
+          "skill": "Makougaon",
+          "level": 68
+        },
+        {
+          "skill": "Light Amp",
+          "level": 72
+        },
+        {
+          "skill": "Heat Riser",
+          "level": 76
+        }
+      ],
+      "special": [
+        "Spirit Refresh",
+        "Spirit Restore",
+        "Divine Retribution",
+        "Divine Intervention"
+      ]
+    }
+  },
+  {
+    "id": "cerberus",
+    "name": "Cerberus",
+    "arcana": "Strength",
+    "level": 35,
+    "inherits": "darkA",
+    "stats": {
+      "st": 25,
+      "ma": 24,
+      "en": 21,
+      "ag": 29,
+      "lu": 19
+    },
+    "resists": {
+      "sla": "normal",
+      "str": "normal",
+      "pie": "normal",
+      "fir": "null",
+      "ice": "normal",
+      "ele": "normal",
+      "win": "normal",
+      "lig": "weak",
+      "dar": "null",
+      "alm": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Eiga",
+        "Maeiga",
+        "Mamudo",
+        "Maragion",
+        "Revolution"
+      ],
+      "learned": [
+        {
+          "skill": "Mudoon",
+          "level": 36
+        },
+        {
+          "skill": "Getsu-ei",
+          "level": 39
+        },
+        {
+          "skill": "Virus Breath",
+          "level": 43
+        },
+        {
+          "skill": "Eigaon",
+          "level": 46
+        },
+        {
+          "skill": "Soul Shift",
+          "level": 50
+        },
+        {
+          "skill": "Mamudoon",
+          "level": 53
+        },
+        {
+          "skill": "Maragidyne",
+          "level": 56
+        },
+        {
+          "skill": "Tempest Slash",
+          "level": 60
+        },
+        {
+          "skill": "Masukukaja",
+          "level": 63
+        },
+        {
+          "skill": "Maeigaon",
+          "level": 67
+        },
+        {
+          "skill": "Fire Amp",
+          "level": 70
+        },
+        {
+          "skill": "Dark Amp",
+          "level": 73
+        },
+        {
+          "skill": "Debilitate",
+          "level": 77
+        }
+      ],
+      "special": [
+        "Auto Sukunda",
+        "Auto Masukunda",
+        "Hound of Hades",
+        "Power Howling"
+      ]
+    }
+  }
+]

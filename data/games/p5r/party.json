@@ -1,0 +1,920 @@
+[
+  {
+    "id": "zorro",
+    "name": "Zorro",
+    "arcana": "Magician",
+    "level": 2,
+    "inherits": "wind",
+    "stats": {
+      "st": 3,
+      "ma": 3,
+      "en": 2,
+      "ag": 3,
+      "lu": 2
+    },
+    "resists": {
+      "phy": "normal",
+      "gun": "normal",
+      "fir": "normal",
+      "ice": "normal",
+      "ele": "weak",
+      "win": "resist",
+      "psy": "normal",
+      "nuk": "normal",
+      "ble": "normal",
+      "cur": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Garu",
+        "Dia"
+      ],
+      "learned": [
+        {
+          "skill": "Patra",
+          "level": 5
+        },
+        {
+          "skill": "Media",
+          "level": 11
+        },
+        {
+          "skill": "Lucky Punch",
+          "level": 13
+        },
+        {
+          "skill": "Magaru",
+          "level": 16
+        },
+        {
+          "skill": "Pulinpa",
+          "level": 19
+        },
+        {
+          "skill": "Me Patra",
+          "level": 21
+        },
+        {
+          "skill": "Diarama",
+          "level": 24
+        },
+        {
+          "skill": "Garula",
+          "level": 26
+        },
+        {
+          "skill": "Recarm",
+          "level": 28
+        },
+        {
+          "skill": "Wind Break",
+          "level": 32
+        },
+        {
+          "skill": "Mediarama",
+          "level": 34
+        },
+        {
+          "skill": "Magarula",
+          "level": 37
+        },
+        {
+          "skill": "Miracle Punch",
+          "level": 40
+        },
+        {
+          "skill": "Wind Boost",
+          "level": 43
+        },
+        {
+          "skill": "Samarecarm",
+          "level": 45
+        },
+        {
+          "skill": "Diarahan",
+          "level": 49
+        },
+        {
+          "skill": "Garudyne",
+          "level": 52
+        },
+        {
+          "skill": "Masukunda",
+          "level": 55
+        },
+        {
+          "skill": "Mediarahan",
+          "level": 58
+        },
+        {
+          "skill": "Magarudyne",
+          "level": 62
+        },
+        {
+          "skill": "Wind Amp",
+          "level": 69
+        },
+        {
+          "skill": "Salvation",
+          "level": 75
+        }
+      ],
+      "special": [
+        "Evade Elec",
+        "Miracle Rush",
+        "Majestic Presence"
+      ]
+    },
+    "trait": "Proud Presence"
+  },
+  {
+    "id": "johanna",
+    "name": "Johanna",
+    "arcana": "Priestess",
+    "level": 21,
+    "inherits": "nuke",
+    "stats": {
+      "st": 15,
+      "ma": 15,
+      "en": 14,
+      "ag": 15,
+      "lu": 11
+    },
+    "resists": {
+      "phy": "normal",
+      "gun": "normal",
+      "fir": "normal",
+      "ice": "normal",
+      "ele": "normal",
+      "win": "normal",
+      "psy": "weak",
+      "nuk": "resist",
+      "ble": "normal",
+      "cur": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Frei",
+        "Mafrei",
+        "Vajra Blast",
+        "Diarama",
+        "Rakukaja",
+        "Makajam"
+      ],
+      "learned": [
+        {
+          "skill": "Freila",
+          "level": 24
+        },
+        {
+          "skill": "Energy Shower",
+          "level": 27
+        },
+        {
+          "skill": "Flash Bomb",
+          "level": 31
+        },
+        {
+          "skill": "Dekunda",
+          "level": 34
+        },
+        {
+          "skill": "Defense Master",
+          "level": 36
+        },
+        {
+          "skill": "Mafreila",
+          "level": 38
+        },
+        {
+          "skill": "Mediarama",
+          "level": 41
+        },
+        {
+          "skill": "Nuke Break",
+          "level": 43
+        },
+        {
+          "skill": "Nuke Boost",
+          "level": 45
+        },
+        {
+          "skill": "Marakukaja",
+          "level": 48
+        },
+        {
+          "skill": "Freidyne",
+          "level": 50
+        },
+        {
+          "skill": "Diarahan",
+          "level": 54
+        },
+        {
+          "skill": "Mafreidyne",
+          "level": 59
+        },
+        {
+          "skill": "Mediarahan",
+          "level": 65
+        },
+        {
+          "skill": "Nuke Amp",
+          "level": 71
+        },
+        {
+          "skill": "Atomic Flare",
+          "level": 75
+        }
+      ],
+      "special": [
+        "Evade Psy",
+        "Checkmate",
+        "Gaia Blessing"
+      ]
+    },
+    "trait": "Gaia Pact"
+  },
+  {
+    "id": "milady",
+    "name": "Milady",
+    "arcana": "Empress",
+    "level": 36,
+    "inherits": "psy",
+    "stats": {
+      "st": 27,
+      "ma": 24,
+      "en": 22,
+      "ag": 22,
+      "lu": 20
+    },
+    "resists": {
+      "phy": "normal",
+      "gun": "normal",
+      "fir": "normal",
+      "ice": "normal",
+      "ele": "normal",
+      "win": "normal",
+      "psy": "resist",
+      "nuk": "weak",
+      "ble": "normal",
+      "cur": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Psio",
+        "Mapsio",
+        "Triple Down",
+        "Tentarafoo",
+        "Amrita Drop",
+        "Psy Break",
+        "Fast Heal"
+      ],
+      "learned": [
+        {
+          "skill": "Tetrakarn",
+          "level": 38
+        },
+        {
+          "skill": "Psy Boost",
+          "level": 42
+        },
+        {
+          "skill": "Makarakarn",
+          "level": 44
+        },
+        {
+          "skill": "Climate Decorum",
+          "level": 48
+        },
+        {
+          "skill": "Psiodyne",
+          "level": 52
+        },
+        {
+          "skill": "Gun Boost",
+          "level": 54
+        },
+        {
+          "skill": "One-shot Kill",
+          "level": 58
+        },
+        {
+          "skill": "Amrita Shower",
+          "level": 60
+        },
+        {
+          "skill": "Mapsiodyne",
+          "level": 64
+        },
+        {
+          "skill": "Gun Amp",
+          "level": 68
+        },
+        {
+          "skill": "Psy Amp",
+          "level": 73
+        },
+        {
+          "skill": "Heat Riser",
+          "level": 75
+        }
+      ],
+      "special": [
+        "Evade Nuke",
+        "Life Wall",
+        "Cool Customer"
+      ]
+    },
+    "trait": "Icy Glare"
+  },
+  {
+    "id": "goemon",
+    "name": "Goemon",
+    "arcana": "Emperor",
+    "level": 15,
+    "inherits": "ice",
+    "stats": {
+      "st": 13,
+      "ma": 10,
+      "en": 11,
+      "ag": 10,
+      "lu": 8
+    },
+    "resists": {
+      "phy": "normal",
+      "gun": "normal",
+      "fir": "weak",
+      "ice": "resist",
+      "ele": "normal",
+      "win": "normal",
+      "psy": "normal",
+      "nuk": "normal",
+      "ble": "normal",
+      "cur": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Bufu",
+        "Giant Slice",
+        "Sukukaja"
+      ],
+      "learned": [
+        {
+          "skill": "Vicious Strike",
+          "level": 18
+        },
+        {
+          "skill": "Mabufu",
+          "level": 20
+        },
+        {
+          "skill": "Counter",
+          "level": 22
+        },
+        {
+          "skill": "Rising Slash",
+          "level": 24
+        },
+        {
+          "skill": "Dormin Rush",
+          "level": 27
+        },
+        {
+          "skill": "Bufula",
+          "level": 29
+        },
+        {
+          "skill": "Speed Master",
+          "level": 31
+        },
+        {
+          "skill": "Tempest Slash",
+          "level": 34
+        },
+        {
+          "skill": "Counterstrike",
+          "level": 37
+        },
+        {
+          "skill": "Mabufula",
+          "level": 40
+        },
+        {
+          "skill": "Heat Wave",
+          "level": 43
+        },
+        {
+          "skill": "Deadly Fury",
+          "level": 47
+        },
+        {
+          "skill": "Masukukaja",
+          "level": 49
+        },
+        {
+          "skill": "Bufudyne",
+          "level": 53
+        },
+        {
+          "skill": "High Counter",
+          "level": 58
+        },
+        {
+          "skill": "Myriad Slashes",
+          "level": 62
+        },
+        {
+          "skill": "Mabufudyne",
+          "level": 65
+        },
+        {
+          "skill": "Vorpal Blade",
+          "level": 69
+        },
+        {
+          "skill": "Brave Blade",
+          "level": 73
+        }
+      ],
+      "special": [
+        "Evade Fire",
+        "Hyakka Ryouran",
+        "Unparalleled Eyes"
+      ]
+    },
+    "trait": "Scoundrel Eyes"
+  },
+  {
+    "id": "carmen",
+    "name": "Carmen",
+    "arcana": "Lovers",
+    "level": 5,
+    "inherits": "fire",
+    "stats": {
+      "st": 4,
+      "ma": 6,
+      "en": 4,
+      "ag": 4,
+      "lu": 5
+    },
+    "resists": {
+      "phy": "normal",
+      "gun": "normal",
+      "fir": "resist",
+      "ice": "weak",
+      "ele": "normal",
+      "win": "normal",
+      "psy": "normal",
+      "nuk": "normal",
+      "ble": "normal",
+      "cur": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Agi",
+        "Dia"
+      ],
+      "learned": [
+        {
+          "skill": "Dormina",
+          "level": 7
+        },
+        {
+          "skill": "Tarunda",
+          "level": 11
+        },
+        {
+          "skill": "Maragi",
+          "level": 13
+        },
+        {
+          "skill": "Dekaja",
+          "level": 16
+        },
+        {
+          "skill": "Agilao",
+          "level": 22
+        },
+        {
+          "skill": "Fire Break",
+          "level": 25
+        },
+        {
+          "skill": "Diarama",
+          "level": 28
+        },
+        {
+          "skill": "Lullaby",
+          "level": 30
+        },
+        {
+          "skill": "Ambient Aid",
+          "level": 33
+        },
+        {
+          "skill": "Maragion",
+          "level": 35
+        },
+        {
+          "skill": "Fire Boost",
+          "level": 38
+        },
+        {
+          "skill": "Matarunda",
+          "level": 41
+        },
+        {
+          "skill": "Agidyne",
+          "level": 46
+        },
+        {
+          "skill": "Burn Boost",
+          "level": 50
+        },
+        {
+          "skill": "Maragidyne",
+          "level": 54
+        },
+        {
+          "skill": "Diarahan",
+          "level": 57
+        },
+        {
+          "skill": "Concentrate",
+          "level": 62
+        },
+        {
+          "skill": "Fire Amp",
+          "level": 68
+        },
+        {
+          "skill": "Blazing Hell",
+          "level": 74
+        }
+      ],
+      "special": [
+        "Evade Ice",
+        "High Energy",
+        "Pinnacle of Magic"
+      ]
+    },
+    "trait": "Mastery of Magic"
+  },
+  {
+    "id": "captain-kidd",
+    "name": "Captain Kidd",
+    "arcana": "Chariot",
+    "level": 4,
+    "inherits": "elec",
+    "stats": {
+      "st": 5,
+      "ma": 3,
+      "en": 5,
+      "ag": 3,
+      "lu": 3
+    },
+    "resists": {
+      "phy": "normal",
+      "gun": "normal",
+      "fir": "normal",
+      "ice": "normal",
+      "ele": "resist",
+      "win": "weak",
+      "psy": "normal",
+      "nuk": "normal",
+      "ble": "normal",
+      "cur": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Zio"
+      ],
+      "learned": [
+        {
+          "skill": "Lunge",
+          "level": 5
+        },
+        {
+          "skill": "Tarukaja",
+          "level": 9
+        },
+        {
+          "skill": "Headbutt",
+          "level": 11
+        },
+        {
+          "skill": "Adverse Resolve",
+          "level": 14
+        },
+        {
+          "skill": "Rampage",
+          "level": 17
+        },
+        {
+          "skill": "Mazio",
+          "level": 21
+        },
+        {
+          "skill": "Memory Blow",
+          "level": 24
+        },
+        {
+          "skill": "Assault Dive",
+          "level": 26
+        },
+        {
+          "skill": "Zionga",
+          "level": 29
+        },
+        {
+          "skill": "Shock Boost",
+          "level": 32
+        },
+        {
+          "skill": "Elec Break",
+          "level": 35
+        },
+        {
+          "skill": "Swift Strike",
+          "level": 39
+        },
+        {
+          "skill": "Mazionga",
+          "level": 43
+        },
+        {
+          "skill": "Deathbound",
+          "level": 47
+        },
+        {
+          "skill": "Elec Boost",
+          "level": 49
+        },
+        {
+          "skill": "Megaton Raid",
+          "level": 53
+        },
+        {
+          "skill": "Ziodyne",
+          "level": 55
+        },
+        {
+          "skill": "Matarukaja",
+          "level": 58
+        },
+        {
+          "skill": "Charge",
+          "level": 63
+        },
+        {
+          "skill": "Maziodyne",
+          "level": 67
+        },
+        {
+          "skill": "Agneyastra",
+          "level": 71
+        },
+        {
+          "skill": "God's Hand",
+          "level": 75
+        }
+      ],
+      "special": [
+        "Evade Wind",
+        "Fighting Spirit",
+        "Eccentric Temper"
+      ]
+    },
+    "trait": "Raging Temper"
+  },
+  {
+    "id": "robin-hood",
+    "name": "Robin Hood",
+    "arcana": "Justice",
+    "level": 45,
+    "inherits": "almighty",
+    "stats": {
+      "st": 32,
+      "ma": 29,
+      "en": 28,
+      "ag": 29,
+      "lu": 24
+    },
+    "resists": {
+      "phy": "normal",
+      "gun": "normal",
+      "fir": "normal",
+      "ice": "normal",
+      "ele": "normal",
+      "win": "normal",
+      "psy": "normal",
+      "nuk": "normal",
+      "ble": "resist",
+      "cur": "weak"
+    },
+    "skills": {
+      "innate": [
+        "Megidola",
+        "Megaton Raid",
+        "Kouga",
+        "Eiga",
+        "Hamaon",
+        "Mudoon",
+        "Fortify Spirit"
+      ],
+      "learned": [
+        {
+          "skill": "Kougaon",
+          "level": 47
+        },
+        {
+          "skill": "Eigaon",
+          "level": 48
+        },
+        {
+          "skill": "Attack Master",
+          "level": 50
+        },
+        {
+          "skill": "Samarecarm",
+          "level": 54
+        },
+        {
+          "skill": "Mahamaon",
+          "level": 59
+        },
+        {
+          "skill": "Mamudoon",
+          "level": 62
+        },
+        {
+          "skill": "Megidolaon",
+          "level": 67
+        },
+        {
+          "skill": "Debilitate",
+          "level": 70
+        }
+      ],
+      "special": []
+    },
+    "trait": "Tactical Spirit"
+  },
+  {
+    "id": "loki",
+    "name": "Loki",
+    "arcana": "Justice",
+    "level": 75,
+    "inherits": "curse",
+    "stats": {
+      "st": 53,
+      "ma": 47,
+      "en": 46,
+      "ag": 47,
+      "lu": 39
+    },
+    "resists": {
+      "phy": "normal",
+      "gun": "normal",
+      "fir": "normal",
+      "ice": "normal",
+      "ele": "normal",
+      "win": "normal",
+      "psy": "normal",
+      "nuk": "normal",
+      "ble": "weak",
+      "cur": "null"
+    },
+    "skills": {
+      "innate": [
+        "Laevateinn",
+        "Megidolaon",
+        "Debilitate",
+        "Riot Gun",
+        "Eigaon",
+        "Fortify Spirit",
+        "Attack Master",
+        "Evade Bless"
+      ],
+      "learned": [],
+      "special": [
+        "Rebellion Blade",
+        "Ingenious Spirit"
+      ]
+    },
+    "trait": "Tactical Spirit"
+  },
+  {
+    "id": "necronomicon",
+    "name": "Necronomicon",
+    "arcana": "Hermit",
+    "level": 30,
+    "inherits": "almighty",
+    "stats": {
+      "st": 17,
+      "ma": 22,
+      "en": 19,
+      "ag": 20,
+      "lu": 34
+    },
+    "resists": {
+      "phy": "normal",
+      "gun": "normal",
+      "fir": "normal",
+      "ice": "normal",
+      "ele": "normal",
+      "win": "normal",
+      "psy": "normal",
+      "nuk": "normal",
+      "ble": "normal",
+      "cur": "normal"
+    },
+    "skills": {
+      "innate": [
+        "Analysis"
+      ],
+      "learned": [
+        {
+          "skill": "Subrecover HP",
+          "level": 38
+        },
+        {
+          "skill": "Subrecover SP",
+          "level": 49
+        },
+        {
+          "skill": "Subrecover HP EX",
+          "level": 58
+        },
+        {
+          "skill": "Subrecover SP EX",
+          "level": 67
+        }
+      ],
+      "special": [
+        "Moral Support",
+        "Mementos Scan",
+        "Position Hack",
+        "Active Support",
+        "Treasure Reboot",
+        "Emergency Shift",
+        "Final Guard",
+        "Treasure Skimmer",
+        "Ultimate Support",
+        "Infinite Scheme"
+      ]
+    },
+    "trait": "Explosive Scheme"
+  },
+  {
+    "id": "cendrillon",
+    "name": "Cendrillon",
+    "arcana": "Faith",
+    "level": 75,
+    "inherits": "bless",
+    "stats": {
+      "st": 55,
+      "ma": 46,
+      "en": 36,
+      "ag": 51,
+      "lu": 44
+    },
+    "resists": {
+      "phy": "normal",
+      "gun": "normal",
+      "fir": "normal",
+      "ice": "normal",
+      "ele": "normal",
+      "win": "normal",
+      "psy": "normal",
+      "nuk": "normal",
+      "ble": "null",
+      "cur": "weak"
+    },
+    "skills": {
+      "innate": [
+        "Apt Pupil",
+        "Vorpal Blade",
+        "Kougaon",
+        "Sword Dance",
+        "Makougaon",
+        "Diarahan",
+        "Bless Amp",
+        "Ali Dance"
+      ],
+      "learned": [
+        {
+          "skill": "Brave Step",
+          "level": 80
+        }
+      ],
+      "special": [
+        "Evade Curse",
+        "Masquerade",
+        "Veil of Sunrise"
+      ]
+    },
+    "trait": "Veil of Midnight"
+  }
+]
