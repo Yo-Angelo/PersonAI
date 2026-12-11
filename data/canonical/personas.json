@@ -4,7 +4,6 @@
     "names": {
       "p3r": "Abaddon",
       "p3r-aigis": "Abaddon",
-      "p4g": "Abaddon",
       "p5r": "Abaddon"
     },
     "aliases": []
@@ -21,7 +20,6 @@
     "names": {
       "p3r": "Alice",
       "p3r-aigis": "Alice",
-      "p4g": "Alice",
       "p5r": "Alice"
     },
     "aliases": []
@@ -31,22 +29,13 @@
     "names": {
       "p3r": "Alilat",
       "p3r-aigis": "Alilat",
-      "p4g": "Alilat",
       "p5r": "Alilat"
-    },
-    "aliases": []
-  },
-  {
-    "id": "alraune",
-    "names": {
-      "p4g": "Alraune"
     },
     "aliases": []
   },
   {
     "id": "ame-no-uzume",
     "names": {
-      "p4g": "Ame-no-Uzume",
       "p5r": "Ame-no-Uzume"
     },
     "aliases": []
@@ -56,7 +45,6 @@
     "names": {
       "p3r": "Ananta",
       "p3r-aigis": "Ananta",
-      "p4g": "Ananta",
       "p5r": "Ananta"
     },
     "aliases": []
@@ -72,7 +60,6 @@
   {
     "id": "andras",
     "names": {
-      "p4g": "Andras",
       "p5r": "Andras"
     },
     "aliases": []
@@ -82,7 +69,6 @@
     "names": {
       "p3r": "Angel",
       "p3r-aigis": "Angel",
-      "p4g": "Angel",
       "p5r": "Angel"
     },
     "aliases": []
@@ -92,7 +78,6 @@
     "names": {
       "p3r": "Anubis",
       "p3r-aigis": "Anubis",
-      "p4g": "Anubis",
       "p5r": "Anubis"
     },
     "aliases": []
@@ -100,7 +85,6 @@
   {
     "id": "anzu",
     "names": {
-      "p4g": "Anzu",
       "p5r": "Anzu"
     },
     "aliases": []
@@ -110,7 +94,6 @@
     "names": {
       "p3r": "Apsaras",
       "p3r-aigis": "Apsaras",
-      "p4g": "Apsaras",
       "p5r": "Apsaras"
     },
     "aliases": []
@@ -120,7 +103,6 @@
     "names": {
       "p3r": "Ara Mitama",
       "p3r-aigis": "Ara Mitama",
-      "p4g": "Ara Mitama",
       "p5r": "Ara Mitama"
     },
     "aliases": []
@@ -130,7 +112,6 @@
     "names": {
       "p3r": "Arahabaki",
       "p3r-aigis": "Arahabaki",
-      "p4g": "Arahabaki",
       "p5r": "Arahabaki"
     },
     "aliases": []
@@ -140,7 +121,6 @@
     "names": {
       "p3r": "Archangel",
       "p3r-aigis": "Archangel",
-      "p4g": "Archangel",
       "p5r": "Archangel"
     },
     "aliases": []
@@ -148,15 +128,7 @@
   {
     "id": "ardha",
     "names": {
-      "p4g": "Ardha",
       "p5r": "Ardha"
-    },
-    "aliases": []
-  },
-  {
-    "id": "ares",
-    "names": {
-      "p4g": "Ares"
     },
     "aliases": []
   },
@@ -210,7 +182,6 @@
     "names": {
       "p3r": "Asura",
       "p3r-aigis": "Asura",
-      "p4g": "Asura",
       "p5r": "Asura"
     },
     "aliases": []
@@ -220,7 +191,6 @@
     "names": {
       "p3r": "Atavaka",
       "p3r-aigis": "Atavaka",
-      "p4g": "Atavaka",
       "p5r": "Atavaka"
     },
     "aliases": []
@@ -244,7 +214,6 @@
     "names": {
       "p3r": "Atropos",
       "p3r-aigis": "Atropos",
-      "p4g": "Atropos",
       "p5r": "Atropos"
     },
     "aliases": []
@@ -254,7 +223,6 @@
     "names": {
       "p3r": "Attis",
       "p3r-aigis": "Attis",
-      "p4g": "Attis",
       "p5r": "Attis"
     },
     "aliases": []
@@ -270,8 +238,7 @@
     "id": "baal-zebul",
     "names": {
       "p3r": "Baal Zebul",
-      "p3r-aigis": "Baal Zebul",
-      "p4g": "Baal Zebul"
+      "p3r-aigis": "Baal Zebul"
     },
     "aliases": []
   },
@@ -280,7 +247,6 @@
     "names": {
       "p3r": "Baphomet",
       "p3r-aigis": "Baphomet",
-      "p4g": "Baphomet",
       "p5r": "Baphomet"
     },
     "aliases": []
@@ -290,7 +256,6 @@
     "names": {
       "p3r": "Barong",
       "p3r-aigis": "Barong",
-      "p4g": "Barong",
       "p5r": "Barong"
     },
     "aliases": []
@@ -300,7 +265,6 @@
     "names": {
       "p3r": "Beelzebub",
       "p3r-aigis": "Beelzebub",
-      "p4g": "Beelzebub",
       "p5r": "Beelzebub"
     },
     "aliases": []
@@ -308,7 +272,6 @@
   {
     "id": "belial",
     "names": {
-      "p4g": "Belial",
       "p5r": "Belial"
     },
     "aliases": []
@@ -318,7 +281,6 @@
     "names": {
       "p3r": "Belphegor",
       "p3r-aigis": "Belphegor",
-      "p4g": "Belphegor",
       "p5r": "Belphegor"
     },
     "aliases": []
@@ -328,7 +290,6 @@
     "names": {
       "p3r": "Berith",
       "p3r-aigis": "Berith",
-      "p4g": "Berith",
       "p5r": "Berith"
     },
     "aliases": []
@@ -354,7 +315,6 @@
     "names": {
       "p3r": "Black Frost",
       "p3r-aigis": "Black Frost",
-      "p4g": "Black Frost",
       "p5r": "Black Frost"
     },
     "aliases": []
@@ -392,7 +352,6 @@
     "names": {
       "p3r": "Byakko",
       "p3r-aigis": "Byakko",
-      "p4g": "Byakko",
       "p5r": "Byakko"
     },
     "aliases": []
@@ -431,7 +390,6 @@
   {
     "id": "cerberus",
     "names": {
-      "p4g": "Cerberus",
       "p5r": "Cerberus"
     },
     "aliases": []
@@ -441,7 +399,6 @@
     "names": {
       "p3r": "Chernobog",
       "p3r-aigis": "Chernobog",
-      "p4g": "Chernobog",
       "p5r": "Chernobog"
     },
     "aliases": []
@@ -476,7 +433,6 @@
     "names": {
       "p3r": "Clotho",
       "p3r-aigis": "Clotho",
-      "p4g": "Clotho",
       "p5r": "Clotho"
     },
     "aliases": []
@@ -493,15 +449,7 @@
     "names": {
       "p3r": "Cu Chulainn",
       "p3r-aigis": "Cu Chulainn",
-      "p4g": "Cu Chulainn",
       "p5r": "Cu Chulainn"
-    },
-    "aliases": []
-  },
-  {
-    "id": "cu-sith",
-    "names": {
-      "p4g": "Cu Sith"
     },
     "aliases": []
   },
@@ -510,7 +458,6 @@
     "names": {
       "p3r": "Cybele",
       "p3r-aigis": "Cybele",
-      "p4g": "Cybele",
       "p5r": "Cybele"
     },
     "aliases": []
@@ -520,7 +467,6 @@
     "names": {
       "p3r": "Daisoujou",
       "p3r-aigis": "Daisoujou",
-      "p4g": "Daisoujou",
       "p5r": "Daisoujou"
     },
     "aliases": []
@@ -539,7 +485,6 @@
     "names": {
       "p3r": "Decarabia",
       "p3r-aigis": "Decarabia",
-      "p4g": "Decarabia",
       "p5r": "Decarabia"
     },
     "aliases": []
@@ -554,18 +499,10 @@
     "aliases": []
   },
   {
-    "id": "dis",
-    "names": {
-      "p4g": "Dis"
-    },
-    "aliases": []
-  },
-  {
     "id": "dominion",
     "names": {
       "p3r": "Dominion",
       "p3r-aigis": "Dominion",
-      "p4g": "Dominion",
       "p5r": "Dominion"
     },
     "aliases": []
@@ -575,7 +512,6 @@
     "names": {
       "p3r": "Eligor",
       "p3r-aigis": "Eligor",
-      "p4g": "Eligor",
       "p5r": "Eligor"
     },
     "aliases": []
@@ -599,7 +535,6 @@
     "names": {
       "p3r": "Flauros",
       "p3r-aigis": "Flauros",
-      "p4g": "Flauros",
       "p5r": "Flauros"
     },
     "aliases": []
@@ -609,7 +544,6 @@
     "names": {
       "p3r": "Forneus",
       "p3r-aigis": "Forneus",
-      "p4g": "Forneus",
       "p5r": "Forneus"
     },
     "aliases": []
@@ -619,7 +553,6 @@
     "names": {
       "p3r": "Fortuna",
       "p3r-aigis": "Fortuna",
-      "p4g": "Fortuna",
       "p5r": "Fortuna"
     },
     "aliases": []
@@ -629,7 +562,6 @@
     "names": {
       "p3r": "Futsunushi",
       "p3r-aigis": "Futsunushi",
-      "p4g": "Futsunushi",
       "p5r": "Futsunushi"
     },
     "aliases": []
@@ -637,7 +569,6 @@
   {
     "id": "fuu-ki",
     "names": {
-      "p4g": "Fuu-Ki",
       "p5r": "Fuu-Ki"
     },
     "aliases": []
@@ -647,7 +578,6 @@
     "names": {
       "p3r": "Gabriel",
       "p3r-aigis": "Gabriel",
-      "p4g": "Gabriel",
       "p5r": "Gabriel"
     },
     "aliases": []
@@ -657,7 +587,6 @@
     "names": {
       "p3r": "Ganesha",
       "p3r-aigis": "Ganesha",
-      "p4g": "Ganesha",
       "p5r": "Ganesha"
     },
     "aliases": []
@@ -666,8 +595,7 @@
     "id": "ganga",
     "names": {
       "p3r": "Ganga",
-      "p3r-aigis": "Ganga",
-      "p4g": "Ganga"
+      "p3r-aigis": "Ganga"
     },
     "aliases": []
   },
@@ -676,15 +604,7 @@
     "names": {
       "p3r": "Garuda",
       "p3r-aigis": "Garuda",
-      "p4g": "Garuda",
       "p5r": "Garuda"
-    },
-    "aliases": []
-  },
-  {
-    "id": "gdon",
-    "names": {
-      "p4g": "Gdon"
     },
     "aliases": []
   },
@@ -693,22 +613,13 @@
     "names": {
       "p3r": "Genbu",
       "p3r-aigis": "Genbu",
-      "p4g": "Genbu",
       "p5r": "Genbu"
-    },
-    "aliases": []
-  },
-  {
-    "id": "ghoul",
-    "names": {
-      "p4g": "Ghoul"
     },
     "aliases": []
   },
   {
     "id": "girimehkala",
     "names": {
-      "p4g": "Girimehkala",
       "p5r": "Girimehkala"
     },
     "aliases": []
@@ -730,20 +641,6 @@
     "aliases": []
   },
   {
-    "id": "gorgon",
-    "names": {
-      "p4g": "Gorgon"
-    },
-    "aliases": []
-  },
-  {
-    "id": "gurr",
-    "names": {
-      "p4g": "Gurr"
-    },
-    "aliases": []
-  },
-  {
     "id": "gurulu",
     "names": {
       "p3r": "Gurulu",
@@ -752,18 +649,10 @@
     "aliases": []
   },
   {
-    "id": "hachiman",
-    "names": {
-      "p4g": "Hachiman"
-    },
-    "aliases": []
-  },
-  {
     "id": "hanuman",
     "names": {
       "p3r": "Hanuman",
       "p3r-aigis": "Hanuman",
-      "p4g": "Hanuman",
       "p5r": "Hanuman"
     },
     "aliases": []
@@ -773,7 +662,6 @@
     "names": {
       "p3r": "Hariti",
       "p3r-aigis": "Hariti",
-      "p4g": "Hariti",
       "p5r": "Hariti"
     },
     "aliases": []
@@ -806,8 +694,7 @@
     "id": "helel",
     "names": {
       "p3r": "Helel",
-      "p3r-aigis": "Helel",
-      "p4g": "Helel"
+      "p3r-aigis": "Helel"
     },
     "aliases": []
   },
@@ -816,7 +703,6 @@
     "names": {
       "p3r": "Hell Biker",
       "p3r-aigis": "Hell Biker",
-      "p4g": "Hell Biker",
       "p5r": "Hell Biker"
     },
     "aliases": []
@@ -826,22 +712,7 @@
     "names": {
       "p3r": "High Pixie",
       "p3r-aigis": "High Pixie",
-      "p4g": "High Pixie",
       "p5r": "High Pixie"
-    },
-    "aliases": []
-  },
-  {
-    "id": "hitokoto-nushi",
-    "names": {
-      "p4g": "Hitokoto-Nushi"
-    },
-    "aliases": []
-  },
-  {
-    "id": "hokuto-seikun",
-    "names": {
-      "p4g": "Hokuto Seikun"
     },
     "aliases": []
   },
@@ -857,7 +728,6 @@
     "names": {
       "p3r": "Horus",
       "p3r-aigis": "Horus",
-      "p4g": "Horus",
       "p5r": "Horus"
     },
     "aliases": []
@@ -875,7 +745,6 @@
     "names": {
       "p3r": "Hua Po",
       "p3r-aigis": "Hua Po",
-      "p4g": "Hua Po",
       "p5r": "Hua Po"
     },
     "aliases": []
@@ -885,7 +754,6 @@
     "names": {
       "p3r": "Incubus",
       "p3r-aigis": "Incubus",
-      "p4g": "Incubus",
       "p5r": "Incubus"
     },
     "aliases": []
@@ -902,7 +770,6 @@
   {
     "id": "ippon-datara",
     "names": {
-      "p4g": "Ippon-Datara",
       "p5r": "Ippon-Datara"
     },
     "aliases": []
@@ -910,7 +777,6 @@
   {
     "id": "ishtar",
     "names": {
-      "p4g": "Ishtar",
       "p5r": "Ishtar"
     },
     "aliases": []
@@ -918,7 +784,6 @@
   {
     "id": "isis",
     "names": {
-      "p4g": "Isis",
       "p5r": "Isis"
     },
     "aliases": []
@@ -928,7 +793,6 @@
     "names": {
       "p3r": "Izanagi",
       "p3r-aigis": "Izanagi",
-      "p4g": "Izanagi",
       "p5r": "Izanagi"
     },
     "aliases": []
@@ -936,7 +800,6 @@
   {
     "id": "izanagi-no-okami",
     "names": {
-      "p4g": "Izanagi-no-Okami",
       "p5r": "Izanagi-no-Okami"
     },
     "aliases": []
@@ -960,7 +823,6 @@
     "names": {
       "p3r": "Jack Frost",
       "p3r-aigis": "Jack Frost",
-      "p4g": "Jack Frost",
       "p5r": "Jack Frost"
     },
     "aliases": []
@@ -979,7 +841,6 @@
     "names": {
       "p3r": "Jatayu",
       "p3r-aigis": "Jatayu",
-      "p4g": "Jatayu",
       "p5r": "Jatayu"
     },
     "aliases": []
@@ -990,13 +851,6 @@
       "p3r": "Jikokuten",
       "p3r-aigis": "Jikokuten",
       "p5r": "Jikokuten"
-    },
-    "aliases": []
-  },
-  {
-    "id": "jinn",
-    "names": {
-      "p4g": "Jinn"
     },
     "aliases": []
   },
@@ -1013,7 +867,6 @@
     "names": {
       "p3r": "Kaguya",
       "p3r-aigis": "Kaguya",
-      "p4g": "Kaguya",
       "p5r": "Kaguya"
     },
     "aliases": []
@@ -1030,7 +883,6 @@
     "names": {
       "p3r": "Kaiwan",
       "p3r-aigis": "Kaiwan",
-      "p4g": "Kaiwan",
       "p5r": "Kaiwan"
     },
     "aliases": []
@@ -1040,7 +892,6 @@
     "names": {
       "p3r": "Kali",
       "p3r-aigis": "Kali",
-      "p4g": "Kali",
       "p5r": "Kali"
     },
     "aliases": []
@@ -1050,13 +901,6 @@
     "names": {
       "p3r": "Kamu Susano-o",
       "p3r-aigis": "Kamu Susano-o"
-    },
-    "aliases": []
-  },
-  {
-    "id": "kartikeya",
-    "names": {
-      "p4g": "Kartikeya"
     },
     "aliases": []
   },
@@ -1072,7 +916,6 @@
     "names": {
       "p3r": "Kikuri-Hime",
       "p3r-aigis": "Kikuri-Hime",
-      "p4g": "Kikuri-Hime",
       "p5r": "Kikuri-Hime"
     },
     "aliases": []
@@ -1080,7 +923,6 @@
   {
     "id": "kin-ki",
     "names": {
-      "p4g": "Kin-Ki",
       "p5r": "Kin-Ki"
     },
     "aliases": []
@@ -1090,15 +932,7 @@
     "names": {
       "p3r": "King Frost",
       "p3r-aigis": "King Frost",
-      "p4g": "King Frost",
       "p5r": "King Frost"
-    },
-    "aliases": []
-  },
-  {
-    "id": "kingu",
-    "names": {
-      "p4g": "Kingu"
     },
     "aliases": []
   },
@@ -1121,7 +955,6 @@
     "names": {
       "p3r": "Kohryu",
       "p3r-aigis": "Kohryu",
-      "p4g": "Kohryu",
       "p5r": "Kohryu"
     },
     "aliases": []
@@ -1154,7 +987,6 @@
     "names": {
       "p3r": "Kumbhanda",
       "p3r-aigis": "Kumbhanda",
-      "p4g": "Kumbhanda",
       "p5r": "Kumbhanda"
     },
     "aliases": []
@@ -1164,7 +996,6 @@
     "names": {
       "p3r": "Kurama Tengu",
       "p3r-aigis": "Kurama Tengu",
-      "p4g": "Kurama Tengu",
       "p5r": "Kurama Tengu"
     },
     "aliases": []
@@ -1174,12 +1005,9 @@
     "names": {
       "p3r": "Kushi Mitama",
       "p3r-aigis": "Kushi Mitama",
-      "p4g": "Kusi Mitama",
       "p5r": "Kushi Mitama"
     },
-    "aliases": [
-      "Kusi Mitama"
-    ]
+    "aliases": []
   },
   {
     "id": "kushinada",
@@ -1189,18 +1017,10 @@
     "aliases": []
   },
   {
-    "id": "kushinada-hime",
-    "names": {
-      "p4g": "Kushinada-Hime"
-    },
-    "aliases": []
-  },
-  {
     "id": "lachesis",
     "names": {
       "p3r": "Lachesis",
       "p3r-aigis": "Lachesis",
-      "p4g": "Lachesis",
       "p5r": "Lachesis"
     },
     "aliases": []
@@ -1210,7 +1030,6 @@
     "names": {
       "p3r": "Lakshmi",
       "p3r-aigis": "Lakshmi",
-      "p4g": "Lakshmi",
       "p5r": "Lakshmi"
     },
     "aliases": []
@@ -1220,7 +1039,6 @@
     "names": {
       "p3r": "Lamia",
       "p3r-aigis": "Lamia",
-      "p4g": "Lamia",
       "p5r": "Lamia"
     },
     "aliases": []
@@ -1230,7 +1048,6 @@
     "names": {
       "p3r": "Leanan Sidhe",
       "p3r-aigis": "Leanan Sidhe",
-      "p4g": "Leanan Sidhe",
       "p5r": "Leanan Sidhe"
     },
     "aliases": []
@@ -1240,7 +1057,6 @@
     "names": {
       "p3r": "Legion",
       "p3r-aigis": "Legion",
-      "p4g": "Legion",
       "p5r": "Legion"
     },
     "aliases": []
@@ -1250,7 +1066,6 @@
     "names": {
       "p3r": "Lilim",
       "p3r-aigis": "Lilim",
-      "p4g": "Lilim",
       "p5r": "Lilim"
     },
     "aliases": []
@@ -1260,7 +1075,6 @@
     "names": {
       "p3r": "Lilith",
       "p3r-aigis": "Lilith",
-      "p4g": "Lilith",
       "p5r": "Lilith"
     },
     "aliases": []
@@ -1270,7 +1084,6 @@
     "names": {
       "p3r": "Loa",
       "p3r-aigis": "Loa",
-      "p4g": "Loa",
       "p5r": "Loa"
     },
     "aliases": []
@@ -1279,8 +1092,7 @@
     "id": "loki",
     "names": {
       "p3r": "Loki",
-      "p3r-aigis": "Loki",
-      "p4g": "Loki"
+      "p3r-aigis": "Loki"
     },
     "aliases": []
   },
@@ -1297,7 +1109,6 @@
     "names": {
       "p3r": "Lucifer",
       "p3r-aigis": "Lucifer",
-      "p4g": "Lucifer",
       "p5r": "Lucifer"
     },
     "aliases": []
@@ -1314,7 +1125,6 @@
     "names": {
       "p3r": "Mada",
       "p3r-aigis": "Mada",
-      "p4g": "Mada",
       "p5r": "Mada"
     },
     "aliases": []
@@ -1324,7 +1134,6 @@
     "names": {
       "p3r": "Magatsu-Izanagi",
       "p3r-aigis": "Magatsu-Izanagi",
-      "p4g": "Magatsu-Izanagi",
       "p5r": "Magatsu-Izanagi"
     },
     "aliases": []
@@ -1337,16 +1146,8 @@
     "aliases": []
   },
   {
-    "id": "mahakala",
-    "names": {
-      "p4g": "Mahakala"
-    },
-    "aliases": []
-  },
-  {
     "id": "makami",
     "names": {
-      "p4g": "Makami",
       "p5r": "Makami"
     },
     "aliases": []
@@ -1363,7 +1164,6 @@
     "names": {
       "p3r": "Mara",
       "p3r-aigis": "Mara",
-      "p4g": "Mara",
       "p5r": "Mara"
     },
     "aliases": []
@@ -1379,8 +1179,7 @@
     "id": "masakado",
     "names": {
       "p3r": "Masakado",
-      "p3r-aigis": "Masakado",
-      "p4g": "Masakado"
+      "p3r-aigis": "Masakado"
     },
     "aliases": []
   },
@@ -1389,7 +1188,6 @@
     "names": {
       "p3r": "Matador",
       "p3r-aigis": "Matador",
-      "p4g": "Matador",
       "p5r": "Matador"
     },
     "aliases": []
@@ -1399,7 +1197,6 @@
     "names": {
       "p3r": "Melchizedek",
       "p3r-aigis": "Melchizedek",
-      "p4g": "Melchizedek",
       "p5r": "Melchizedek"
     },
     "aliases": []
@@ -1433,7 +1230,6 @@
     "names": {
       "p3r": "Metatron",
       "p3r-aigis": "Metatron",
-      "p4g": "Metatron",
       "p5r": "Metatron"
     },
     "aliases": []
@@ -1443,7 +1239,6 @@
     "names": {
       "p3r": "Michael",
       "p3r-aigis": "Michael",
-      "p4g": "Michael",
       "p5r": "Michael"
     },
     "aliases": []
@@ -1470,12 +1265,9 @@
     "names": {
       "p3r": "Mithras",
       "p3r-aigis": "Mithras",
-      "p4g": "Mithra",
       "p5r": "Mithras"
     },
-    "aliases": [
-      "Mithra"
-    ]
+    "aliases": []
   },
   {
     "id": "mitra",
@@ -1491,7 +1283,6 @@
     "names": {
       "p3r": "Mokoi",
       "p3r-aigis": "Mokoi",
-      "p4g": "Mokoi",
       "p5r": "Mokoi"
     },
     "aliases": []
@@ -1508,7 +1299,6 @@
     "names": {
       "p3r": "Mot",
       "p3r-aigis": "Mot",
-      "p4g": "Mot",
       "p5r": "Mot"
     },
     "aliases": []
@@ -1518,7 +1308,6 @@
     "names": {
       "p3r": "Mother Harlot",
       "p3r-aigis": "Mother Harlot",
-      "p4g": "Mother Harlot",
       "p5r": "Mother Harlot"
     },
     "aliases": []
@@ -1528,7 +1317,6 @@
     "names": {
       "p3r": "Mothman",
       "p3r-aigis": "Mothman",
-      "p4g": "Mothman",
       "p5r": "Mothman"
     },
     "aliases": []
@@ -1547,7 +1335,6 @@
     "names": {
       "p3r": "Naga Raja",
       "p3r-aigis": "Naga Raja",
-      "p4g": "Raja Naga",
       "p5r": "Raja Naga"
     },
     "aliases": [
@@ -1555,26 +1342,11 @@
     ]
   },
   {
-    "id": "narasimha",
-    "names": {
-      "p4g": "Narasimha"
-    },
-    "aliases": []
-  },
-  {
     "id": "narcissus",
     "names": {
       "p3r": "Narcissus",
       "p3r-aigis": "Narcissus",
-      "p4g": "Narcissus",
       "p5r": "Narcissus"
-    },
-    "aliases": []
-  },
-  {
-    "id": "nata-taishi",
-    "names": {
-      "p4g": "Nata Taishi"
     },
     "aliases": []
   },
@@ -1583,7 +1355,6 @@
     "names": {
       "p3r": "Nebiros",
       "p3r-aigis": "Nebiros",
-      "p4g": "Nebiros",
       "p5r": "Nebiros"
     },
     "aliases": []
@@ -1593,7 +1364,6 @@
     "names": {
       "p3r": "Neko Shogun",
       "p3r-aigis": "Neko Shogun",
-      "p4g": "Neko Shogun",
       "p5r": "Neko Shogun"
     },
     "aliases": []
@@ -1611,19 +1381,15 @@
     "id": "nidhoggr",
     "names": {
       "p3r": "Nidhoggr",
-      "p3r-aigis": "Nidhoggr",
-      "p4g": "Niddhoggr"
+      "p3r-aigis": "Nidhoggr"
     },
-    "aliases": [
-      "Niddhoggr"
-    ]
+    "aliases": []
   },
   {
     "id": "nigi-mitama",
     "names": {
       "p3r": "Nigi Mitama",
       "p3r-aigis": "Nigi Mitama",
-      "p4g": "Nigi Mitama",
       "p5r": "Nigi Mitama"
     },
     "aliases": []
@@ -1633,15 +1399,7 @@
     "names": {
       "p3r": "Norn",
       "p3r-aigis": "Norn",
-      "p4g": "Norn",
       "p5r": "Norn"
-    },
-    "aliases": []
-  },
-  {
-    "id": "nozuchi",
-    "names": {
-      "p4g": "Nozuchi"
     },
     "aliases": []
   },
@@ -1655,7 +1413,6 @@
   {
     "id": "obariyon",
     "names": {
-      "p4g": "Obariyon",
       "p5r": "Obariyon"
     },
     "aliases": []
@@ -1665,7 +1422,6 @@
     "names": {
       "p3r": "Oberon",
       "p3r-aigis": "Oberon",
-      "p4g": "Oberon",
       "p5r": "Oberon"
     },
     "aliases": []
@@ -1675,7 +1431,6 @@
     "names": {
       "p3r": "Odin",
       "p3r-aigis": "Odin",
-      "p4g": "Odin",
       "p5r": "Odin"
     },
     "aliases": []
@@ -1685,7 +1440,6 @@
     "names": {
       "p3r": "Okuninushi",
       "p3r-aigis": "Okuninushi",
-      "p4g": "Okuninushi",
       "p5r": "Okuninushi"
     },
     "aliases": []
@@ -1694,15 +1448,13 @@
     "id": "omoikane",
     "names": {
       "p3r": "Omoikane",
-      "p3r-aigis": "Omoikane",
-      "p4g": "Omoikane"
+      "p3r-aigis": "Omoikane"
     },
     "aliases": []
   },
   {
     "id": "ongyo-ki",
     "names": {
-      "p4g": "Ongyo-Ki",
       "p5r": "Ongyo-Ki"
     },
     "aliases": []
@@ -1712,7 +1464,6 @@
     "names": {
       "p3r": "Oni",
       "p3r-aigis": "Oni",
-      "p4g": "Oni",
       "p5r": "Oni"
     },
     "aliases": []
@@ -1745,7 +1496,6 @@
     "names": {
       "p3r": "Orobas",
       "p3r-aigis": "Orobas",
-      "p4g": "Orobas",
       "p5r": "Orobas"
     },
     "aliases": []
@@ -1793,7 +1543,6 @@
     "names": {
       "p3r": "Orthrus",
       "p3r-aigis": "Orthrus",
-      "p4g": "Orthrus",
       "p5r": "Orthrus"
     },
     "aliases": []
@@ -1803,15 +1552,7 @@
     "names": {
       "p3r": "Ose",
       "p3r-aigis": "Ose",
-      "p4g": "Ose",
       "p5r": "Ose"
-    },
-    "aliases": []
-  },
-  {
-    "id": "pabilsag",
-    "names": {
-      "p4g": "Pabilsag"
     },
     "aliases": []
   },
@@ -1820,7 +1561,6 @@
     "names": {
       "p3r": "Pale Rider",
       "p3r-aigis": "Pale Rider",
-      "p4g": "Pale Rider",
       "p5r": "Pale Rider"
     },
     "aliases": []
@@ -1830,7 +1570,6 @@
     "names": {
       "p3r": "Parvati",
       "p3r-aigis": "Parvati",
-      "p4g": "Parvati",
       "p5r": "Parvati"
     },
     "aliases": []
@@ -1840,7 +1579,6 @@
     "names": {
       "p3r": "Pazuzu",
       "p3r-aigis": "Pazuzu",
-      "p4g": "Pazuzu",
       "p5r": "Pazuzu"
     },
     "aliases": []
@@ -1848,7 +1586,6 @@
   {
     "id": "phoenix",
     "names": {
-      "p4g": "Phoenix",
       "p5r": "Phoenix"
     },
     "aliases": []
@@ -1867,7 +1604,6 @@
     "names": {
       "p3r": "Pixie",
       "p3r-aigis": "Pixie",
-      "p4g": "Pixie",
       "p5r": "Pixie"
     },
     "aliases": []
@@ -1877,7 +1613,6 @@
     "names": {
       "p3r": "Power",
       "p3r-aigis": "Power",
-      "p4g": "Power",
       "p5r": "Power"
     },
     "aliases": []
@@ -1887,15 +1622,7 @@
     "names": {
       "p3r": "Principality",
       "p3r-aigis": "Principality",
-      "p4g": "Principality",
       "p5r": "Principality"
-    },
-    "aliases": []
-  },
-  {
-    "id": "pyro-jack",
-    "names": {
-      "p4g": "Pyro Jack"
     },
     "aliases": []
   },
@@ -1903,17 +1630,13 @@
     "id": "qitian-dasheng",
     "names": {
       "p3r": "Qitian Dasheng",
-      "p3r-aigis": "Qitian Dasheng",
-      "p4g": "Seiten Taisei"
+      "p3r-aigis": "Qitian Dasheng"
     },
-    "aliases": [
-      "Seiten Taisei"
-    ]
+    "aliases": []
   },
   {
     "id": "queen-mab",
     "names": {
-      "p4g": "Queen Mab",
       "p5r": "Queen Mab"
     },
     "aliases": []
@@ -1938,7 +1661,6 @@
     "names": {
       "p3r": "Quetzalcoatl",
       "p3r-aigis": "Quetzalcoatl",
-      "p4g": "Quetzalcoatl",
       "p5r": "Quetzalcoatl"
     },
     "aliases": []
@@ -1948,7 +1670,6 @@
     "names": {
       "p3r": "Rakshasa",
       "p3r-aigis": "Rakshasa",
-      "p4g": "Rakshasa",
       "p5r": "Rakshasa"
     },
     "aliases": []
@@ -1958,7 +1679,6 @@
     "names": {
       "p3r": "Rangda",
       "p3r-aigis": "Rangda",
-      "p4g": "Rangda",
       "p5r": "Rangda"
     },
     "aliases": []
@@ -1975,7 +1695,6 @@
     "names": {
       "p3r": "Raphael",
       "p3r-aigis": "Raphael",
-      "p4g": "Raphael",
       "p5r": "Raphael"
     },
     "aliases": []
@@ -2007,7 +1726,6 @@
     "names": {
       "p3r": "Saki Mitama",
       "p3r-aigis": "Saki Mitama",
-      "p4g": "Saki Mitama",
       "p5r": "Saki Mitama"
     },
     "aliases": []
@@ -2016,8 +1734,7 @@
     "id": "samael",
     "names": {
       "p3r": "Samael",
-      "p3r-aigis": "Samael",
-      "p4g": "Samael"
+      "p3r-aigis": "Samael"
     },
     "aliases": []
   },
@@ -2026,7 +1743,6 @@
     "names": {
       "p3r": "Sandalphon",
       "p3r-aigis": "Sandalphon",
-      "p4g": "Sandalphon",
       "p5r": "Sandalphon"
     },
     "aliases": []
@@ -2036,7 +1752,6 @@
     "names": {
       "p3r": "Sandman",
       "p3r-aigis": "Sandman",
-      "p4g": "Sandman",
       "p5r": "Sandman"
     },
     "aliases": []
@@ -2046,7 +1761,6 @@
     "names": {
       "p3r": "Sarasvati",
       "p3r-aigis": "Sarasvati",
-      "p4g": "Sarasvati",
       "p5r": "Sarasvati"
     },
     "aliases": []
@@ -2056,7 +1770,6 @@
     "names": {
       "p3r": "Satan",
       "p3r-aigis": "Satan",
-      "p4g": "Satan",
       "p5r": "Satan"
     },
     "aliases": []
@@ -2074,8 +1787,7 @@
     "id": "sati",
     "names": {
       "p3r": "Sati",
-      "p3r-aigis": "Sati",
-      "p4g": "Sati"
+      "p3r-aigis": "Sati"
     },
     "aliases": []
   },
@@ -2083,8 +1795,7 @@
     "id": "saturnus",
     "names": {
       "p3r": "Saturnus",
-      "p3r-aigis": "Saturnus",
-      "p4g": "Saturnus"
+      "p3r-aigis": "Saturnus"
     },
     "aliases": []
   },
@@ -2093,7 +1804,6 @@
     "names": {
       "p3r": "Scathach",
       "p3r-aigis": "Scathach",
-      "p4g": "Scathach",
       "p5r": "Scathach"
     },
     "aliases": []
@@ -2103,7 +1813,6 @@
     "names": {
       "p3r": "Seiryu",
       "p3r-aigis": "Seiryu",
-      "p4g": "Seiryu",
       "p5r": "Seiryu"
     },
     "aliases": []
@@ -2117,18 +1826,10 @@
     "aliases": []
   },
   {
-    "id": "senri",
-    "names": {
-      "p4g": "Senri"
-    },
-    "aliases": []
-  },
-  {
     "id": "setanta",
     "names": {
       "p3r": "Setanta",
       "p3r-aigis": "Setanta",
-      "p4g": "Setanta",
       "p5r": "Setanta"
     },
     "aliases": []
@@ -2138,7 +1839,6 @@
     "names": {
       "p3r": "Seth",
       "p3r-aigis": "Seth",
-      "p4g": "Seth",
       "p5r": "Seth"
     },
     "aliases": []
@@ -2148,7 +1848,6 @@
     "names": {
       "p3r": "Shiisaa",
       "p3r-aigis": "Shiisaa",
-      "p4g": "Shiisaa",
       "p5r": "Shiisaa"
     },
     "aliases": []
@@ -2158,7 +1857,6 @@
     "names": {
       "p3r": "Shiki-Ouji",
       "p3r-aigis": "Shiki-Ouji",
-      "p4g": "Shiki-Ouji",
       "p5r": "Shiki-Ouji"
     },
     "aliases": []
@@ -2168,7 +1866,6 @@
     "names": {
       "p3r": "Shiva",
       "p3r-aigis": "Shiva",
-      "p4g": "Shiva",
       "p5r": "Shiva"
     },
     "aliases": []
@@ -2178,7 +1875,6 @@
     "names": {
       "p3r": "Siegfried",
       "p3r-aigis": "Siegfried",
-      "p4g": "Siegfried",
       "p5r": "Siegfried"
     },
     "aliases": []
@@ -2197,7 +1893,6 @@
     "names": {
       "p3r": "Skadi",
       "p3r-aigis": "Skadi",
-      "p4g": "Skadi",
       "p5r": "Skadi"
     },
     "aliases": []
@@ -2207,7 +1902,6 @@
     "names": {
       "p3r": "Slime",
       "p3r-aigis": "Slime",
-      "p4g": "Slime",
       "p5r": "Slime"
     },
     "aliases": []
@@ -2215,7 +1909,6 @@
   {
     "id": "sraosha",
     "names": {
-      "p4g": "Sraosha",
       "p5r": "Sraosha"
     },
     "aliases": []
@@ -2232,7 +1925,6 @@
     "names": {
       "p3r": "Succubus",
       "p3r-aigis": "Succubus",
-      "p4g": "Succubus",
       "p5r": "Succubus"
     },
     "aliases": []
@@ -2247,15 +1939,7 @@
   {
     "id": "sui-ki",
     "names": {
-      "p4g": "Sui-Ki",
       "p5r": "Sui-Ki"
-    },
-    "aliases": []
-  },
-  {
-    "id": "suparna",
-    "names": {
-      "p4g": "Suparna"
     },
     "aliases": []
   },
@@ -2264,7 +1948,6 @@
     "names": {
       "p3r": "Surt",
       "p3r-aigis": "Surt",
-      "p4g": "Surt",
       "p5r": "Surt"
     },
     "aliases": []
@@ -2282,15 +1965,7 @@
     "names": {
       "p3r": "Suzaku",
       "p3r-aigis": "Suzaku",
-      "p4g": "Suzaku",
       "p5r": "Suzaku"
-    },
-    "aliases": []
-  },
-  {
-    "id": "sylph",
-    "names": {
-      "p4g": "Sylph"
     },
     "aliases": []
   },
@@ -2307,7 +1982,6 @@
     "names": {
       "p3r": "Take-Minakata",
       "p3r-aigis": "Take-Minakata",
-      "p4g": "Take-Minakata",
       "p5r": "Take-Minakata"
     },
     "aliases": []
@@ -2317,22 +1991,7 @@
     "names": {
       "p3r": "Tam Lin",
       "p3r-aigis": "Tam Lin",
-      "p4g": "Tam Lin",
       "p5r": "Tam Lin"
-    },
-    "aliases": []
-  },
-  {
-    "id": "taotie",
-    "names": {
-      "p4g": "Taotie"
-    },
-    "aliases": []
-  },
-  {
-    "id": "taowu",
-    "names": {
-      "p4g": "Taowu"
     },
     "aliases": []
   },
@@ -2357,7 +2016,6 @@
     "names": {
       "p3r": "Thor",
       "p3r-aigis": "Thor",
-      "p4g": "Thor",
       "p5r": "Thor"
     },
     "aliases": []
@@ -2367,7 +2025,6 @@
     "names": {
       "p3r": "Thoth",
       "p3r-aigis": "Thoth",
-      "p4g": "Thoth",
       "p5r": "Thoth"
     },
     "aliases": []
@@ -2377,7 +2034,6 @@
     "names": {
       "p3r": "Throne",
       "p3r-aigis": "Throne",
-      "p4g": "Throne",
       "p5r": "Throne"
     },
     "aliases": []
@@ -2392,26 +2048,11 @@
     "aliases": []
   },
   {
-    "id": "titan",
-    "names": {
-      "p4g": "Titan"
-    },
-    "aliases": []
-  },
-  {
     "id": "titania",
     "names": {
       "p3r": "Titania",
       "p3r-aigis": "Titania",
-      "p4g": "Titania",
       "p5r": "Titania"
-    },
-    "aliases": []
-  },
-  {
-    "id": "triglav",
-    "names": {
-      "p4g": "Triglav"
     },
     "aliases": []
   },
@@ -2420,7 +2061,6 @@
     "names": {
       "p3r": "Trumpeter",
       "p3r-aigis": "Trumpeter",
-      "p4g": "Trumpeter",
       "p5r": "Trumpeter"
     },
     "aliases": []
@@ -2440,32 +2080,10 @@
     "aliases": []
   },
   {
-    "id": "tzitzimitl",
-    "names": {
-      "p4g": "Tzitzimitl"
-    },
-    "aliases": []
-  },
-  {
-    "id": "ukobach",
-    "names": {
-      "p4g": "Ukobach"
-    },
-    "aliases": []
-  },
-  {
-    "id": "undine",
-    "names": {
-      "p4g": "Undine"
-    },
-    "aliases": []
-  },
-  {
     "id": "unicorn",
     "names": {
       "p3r": "Unicorn",
       "p3r-aigis": "Unicorn",
-      "p4g": "Unicorn",
       "p5r": "Unicorn"
     },
     "aliases": []
@@ -2475,7 +2093,6 @@
     "names": {
       "p3r": "Uriel",
       "p3r-aigis": "Uriel",
-      "p4g": "Uriel",
       "p5r": "Uriel"
     },
     "aliases": []
@@ -2485,7 +2102,6 @@
     "names": {
       "p3r": "Valkyrie",
       "p3r-aigis": "Valkyrie",
-      "p4g": "Valkyrie",
       "p5r": "Valkyrie"
     },
     "aliases": []
@@ -2503,15 +2119,7 @@
     "names": {
       "p3r": "Vasuki",
       "p3r-aigis": "Vasuki",
-      "p4g": "Vasuki",
       "p5r": "Vasuki"
-    },
-    "aliases": []
-  },
-  {
-    "id": "vetala",
-    "names": {
-      "p4g": "Vetala"
     },
     "aliases": []
   },
@@ -2519,8 +2127,7 @@
     "id": "virtue",
     "names": {
       "p3r": "Virtue",
-      "p3r-aigis": "Virtue",
-      "p4g": "Virtue"
+      "p3r-aigis": "Virtue"
     },
     "aliases": []
   },
@@ -2529,7 +2136,6 @@
     "names": {
       "p3r": "Vishnu",
       "p3r-aigis": "Vishnu",
-      "p4g": "Vishnu",
       "p5r": "Vishnu"
     },
     "aliases": []
@@ -2546,15 +2152,7 @@
     "names": {
       "p3r": "White Rider",
       "p3r-aigis": "White Rider",
-      "p4g": "White Rider",
       "p5r": "White Rider"
-    },
-    "aliases": []
-  },
-  {
-    "id": "xiezhai",
-    "names": {
-      "p4g": "Xiezhai"
     },
     "aliases": []
   },
@@ -2563,7 +2161,6 @@
     "names": {
       "p3r": "Yakshini",
       "p3r-aigis": "Yakshini",
-      "p4g": "Yaksini",
       "p5r": "Yaksini"
     },
     "aliases": [
@@ -2575,7 +2172,6 @@
     "names": {
       "p3r": "Yamata-no-Orochi",
       "p3r-aigis": "Yamata-no-Orochi",
-      "p4g": "Yamata-no-Orochi",
       "p5r": "Yamata-no-Orochi"
     },
     "aliases": []
@@ -2585,36 +2181,13 @@
     "names": {
       "p3r": "Yatagarasu",
       "p3r-aigis": "Yatagarasu",
-      "p4g": "Yatagarasu",
       "p5r": "Yatagarasu"
-    },
-    "aliases": []
-  },
-  {
-    "id": "yatsufusa",
-    "names": {
-      "p4g": "Yatsufusa"
-    },
-    "aliases": []
-  },
-  {
-    "id": "yomotsu-ikusa",
-    "names": {
-      "p4g": "Yomotsu-Ikusa"
-    },
-    "aliases": []
-  },
-  {
-    "id": "yomotsu-shikome",
-    "names": {
-      "p4g": "Yomotsu-Shikome"
     },
     "aliases": []
   },
   {
     "id": "yoshitsune",
     "names": {
-      "p4g": "Yoshitsune",
       "p5r": "Yoshitsune"
     },
     "aliases": []
@@ -2624,7 +2197,6 @@
     "names": {
       "p3r": "Yurlungur",
       "p3r-aigis": "Yurlungur",
-      "p4g": "Yurlungur",
       "p5r": "Yurlungur"
     },
     "aliases": []
@@ -2632,7 +2204,6 @@
   {
     "id": "zaou-gongen",
     "names": {
-      "p4g": "Zaou-Gongen",
       "p5r": "Zaou-Gongen"
     },
     "aliases": []

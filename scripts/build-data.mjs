@@ -154,9 +154,9 @@ function buildGame(game, cfg) {
   const party = Object.entries(raw(cfg.party)).map(([n, d]) => personaOf(n, d, true)).sort(sortP);
 
   // learnedBy back-references on skills (compendium personas only)
+  skills.forEach((s) => (s.learnedBy = []));
   for (const p of compendium) {
     const add = (skill, how) => skillByName.get(skill)?.learnedBy.push({ persona: p.id, ...how });
-    skills.forEach((s) => (s.learnedBy ??= []));
     p.skills.innate.forEach((s) => add(s, { innate: true }));
     p.skills.learned.forEach(({ skill, level }) => add(skill, { level }));
     p.skills.special.forEach((s) => add(s, { special: true }));
@@ -249,16 +249,6 @@ const GAMES = {
     recipes: 'p3r/special-recipes.json',
     unlocks: ['p3r-aigis/aeg-demon-unlocks.json'],
   },
-  p4g: {
-    compConfig: 'p4g/comp-config.json',
-    demons: ['p4g/demon-data.json', 'p4g/golden-demon-data.json'],
-    party: 'p4g/golden-party-data.json',
-    skills: ['p4g/skill-data.json', 'p4g/golden-skill-data.json'],
-    chart: 'p4g/golden-fusion-chart.json',
-    recipes: 'p4g/special-recipes.json',
-    unlocks: ['p4g/golden-demon-unlocks.json'],
-    inheritRatios: 'p4g/inheritance-types.json',
-  },
   p5r: {
     compConfig: 'p5r/comp-config.json',
     demons: ['p5r/roy-demon-data.json'],
@@ -287,8 +277,8 @@ for (const [game, cfg] of Object.entries(GAMES)) {
 const sorted = Object.values(canonical).sort((a, b) => a.id.localeCompare(b.id));
 for (const c of sorted) c.aliases = [...new Set(Object.values(c.names))].filter((n) => n !== Object.values(c.names)[0]);
 fs.writeFileSync(path.join(ROOT, 'data/canonical/personas.json'), JSON.stringify(sorted, null, 2) + '\n');
-const inAll = sorted.filter((c) => ['p3r', 'p4g', 'p5r'].every((g) => g in c.names)).length;
-console.log(`canonical: ${sorted.length} personas, ${inAll} in P3R+P4G+P5R`);
+const inAll = sorted.filter((c) => ['p3r', 'p5r'].every((g) => g in c.names)).length;
+console.log(`canonical: ${sorted.length} personas, ${inAll} in P3R+P5R`);
 
 if (errors.length) {
   console.error(`\n${errors.length} data check(s) failed:\n  ${errors.join('\n  ')}`);
