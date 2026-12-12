@@ -1,7 +1,7 @@
 # ML Pipeline Instructions - PersonAI Fusion Recommender
 
 **Last Updated**: 2026-12-11  
-**Status**: Parsers Complete ✅ | Ready for Label Generation  
+**Status**: Parsers Complete ✅ | Labels done ✅ | Needs more playthroughs  
 **Scope**: 165 saves parse (86 P3R incl. Episode Aigis, 79 P5R), but only 43 are in the split. They give 29 usable save pairs and 278 labels.
 
 ---
@@ -15,9 +15,9 @@ Both save parsers are **production-ready**:
 ### Next Immediate Steps
 1. ~~Create metadata CSV~~ Done: `Save Files/metadata.csv`
 2. ~~Validate parsing~~ Done: `npm test` in `frontend/` parses every save
-3. **Generate labels** from consecutive save pairs
-4. **Train kNN baseline** on training set
-5. **Evaluate** on test set (hit rate@5, NDCG@5)
+3. ~~Generate labels~~ Done: `npm run labels` in `frontend/`
+4. **Write the ML code**: follow `docs/ml-handoff.md`. Results of a first kNN trial are in `docs/ml-pipeline-log.md`
+5. **Get more playthroughs**: at least a second one for P3R, and more P5R training ones
 
 ---
 
@@ -33,7 +33,7 @@ Only three collections are normal playthroughs that progress from save to save. 
 | P3R test | `persona_3_reload_steam_save_file_collection_7a833` | 9-15 | 2 | 18 |
 
 - **P5R** is held out by source: train on one playthrough, test on the other.
-- **P3R** has only one normal playthrough, so it is held out by stage: earlier saves train, later saves test. Both come from the same player, so report it separately as a weaker result.
+- **P3R** has only one normal playthrough, so it is held out by stage: earlier saves train, later saves test. Both come from the same player, so every train label is already registered in the test saves and **the kNN always scores 0**. A usable P3R score needs a second playthrough.
 - Never pair saves across the split (P3R slots 8 and 9).
 - **This is very little data.** With 10 P5R and 2 P3R test pairs, one pair moves P5R hit rate@5 by 10 points. Community builds and more donated playthroughs matter more than tuning the model.
 
@@ -63,7 +63,7 @@ Before starting label generation:
 - [x] Metadata CSV complete (source, game, stage, split)
 - [x] All train and test saves parse successfully
 - [x] Parse failures recorded in metadata CSV (`parser_status` column)
-- [ ] Generated label counts match the table above
+- [x] Generated label counts match the table above
 
 ---
 
@@ -121,7 +121,7 @@ The values above are only an illustration. IDs are the slugs the parsers return 
 
 ## Baseline Model: kNN
 
-Simple ranking by similar player states, trained and evaluated per game:
+Simple ranking by similar player states, trained and evaluated per game. Build steps are in `docs/ml-handoff.md`:
 
 ```python
 from collections import Counter
