@@ -9,8 +9,8 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 
-from ml.baselines import days_since_april_1, evaluate_all_baselines 
-from ml.data import GAMES, load_compendia, load_labels
+from ml.baselines import days_since_april_1, evaluate_all_baselines
+from ml.data import GAMES, candidate_pool, load_compendia, load_labels, valid_targets 
 from ml.evaluate import eval_pairs, print_results
 
 SEED = 42
@@ -20,7 +20,7 @@ FEATURE_NAMES = [
     "persona_level", # Persona base level
     "link_rank", # Confidant rank for persona's arcana
     "arcana_registered", # Num of personas registered in a arcana
-    "is_special" #1.0 if special, else 0.0
+    "is_special", #1.0 if special, else 0.0
     "days_since_apr1",
     "compendium_share", # Fraction of compendium already registered
 ]
@@ -65,3 +65,64 @@ def candidate_features(player_state: dict, pool: list[str], compendium: dict[str
             ]
         )
     return np.array(rows, dtype=float)
+
+
+
+def build_ranking_dataset(
+        pairs: list[dict], compendium: dict[str, dict]
+)   ->  tuple[np.ndarray, np.ndarray, list[int]]:
+
+    X_parts = []
+    y_parts = []
+    groups = []
+
+    for pair in pairs:
+        pool = candidate_pool(pair["playerState"], compendium)
+        targets = set(valid_targets(pair, compendium))
+        X_parts.append(candidate_features(pair["playerState"], pool, compendium))
+
+        y_parts.append(np.array([1 if pid in targets else 0 for pid in pool], dtype=int))
+
+        groups.append(len(pool))
+    return np.vstack(X_parts), np.concatenate(y_parts), groups
+
+
+def fit_ranker(pairs: list[dict], compendium: dict[str, dict], params: dict) -> lgb.LGBMRanker:
+    X, y, groups = build_ranking_dataset(pairs, compendium)
+    model = lgb.LGBMRanker(
+        objective = "lambdarank",
+        random_state = SEED,
+        deterministic = True,
+        force_col_wise = True,
+        n_jobs = 1,
+        verbosity = -1,
+        **params,
+    )
+    model.fit(X,y, group=groups)
+    return model
+
+#Score all personas in candidate pool with LightGBM model
+def rank_lightgbm(
+        player_state: dict,
+        pool: list[str],
+        compendium: dict[str, dict],
+        model: lgb.LGBMRanker,
+)   ->  list[str]:
+    X = candidate_features(player_state, pool, compendium)
+    scores = model.predict(X)
+    #Sort indices from highest score to lowest (mergesort for deterministic ties)
+    order = np.argsort(-scores, kind="mergesort")
+    return [pool[i] for i in order]
+
+def select_best_params_cv(train_pairs: list[dict], compendium: dict[str, dict]) -> tuple[dict, dict]:
+    return None
+
+
+
+def main() -> None:
+    return None
+
+
+
+
+
