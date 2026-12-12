@@ -32,5 +32,65 @@ def state_features(state: dict) -> np.ndarray:
 def rank_highest_level(player_state: dict, pool: list[str], compendium: dict[str, dict]) -> list[str]:
     return sorted(pool, key=lambda pid: compendium[pid]["level"], reverse=True)
 
+#Rank personas by voting across k most similar training save states.
+def rank_knn(
+        player_state: dict,
+        pool: list[str] | None,
+        compendium: dict[str, dict],
+        training_examples: list[dict],
+        n_neighbors: int = 3,
+)   ->  list[str]:
+    #Training feature matrix and standardize each column to unit variance
+    X_train = np.array([state_features(e["playerState"]) for e in training_examples])
+    std = X_train.std(axis=0)
+    std[std==0] = 1.0
+
+    #Euclidean distance from current player state to every training pair
+    distances = np.linalg.norm((X_train - state_features(player_state)) / std, axis=1)
+
+    #Pick indices of the k closest training save pairs
+    nearest = np.argsort(distances)[:n_neighbors]
+    registered = set(player_state["compendium"])
+    pool_set = set(pool) if pool is not None else None
+
+    #count votes from k nearest neighbors' recommended personas
+    votes = Counter()
+    for i in nearest:
+        for persona in training_examples[i]["recommendedPersonas"]:
+            if pool_set is None:
+                if persona not in registered:
+                    votes[persona] += 1
+            elif persona in pool_set:
+                votes[persona] += 1
+    return [persona for persona, _ in votes.most_common()]
 
 
+#Rank randomly shuffled copy of candidate pool (floor)
+def rank_random(
+        player_state: dict,
+        pool: list[str],
+        compendium: dict[str, dict],
+        rng: np.random.Generator,
+)   ->  list[str]:
+    shuffled = list(pool)
+    rng.shuffle(shuffled)
+    return shuffled
+
+def evaluate_random_baseline(
+        pairs:list[dict], compendium: dict[str, dict], n_seeds: int = 1000, k: int = 5
+)   ->  dict[str, float | int]:
+
+    total_hit = 0.0
+    total_ndcg = 0.0
+
+    for seed in range(n_seeds):
+        rng = np.random.default_rng(seed)
+        metrics = eval_pairs(rank_random, pairs, compendium, k=k, use_pool = True, rng=rng)
+        total_hit += metrics["hit_rate"]
+        total_ndcg += metrics["ndcg"]
+    return {
+        "hit_rate": total_hit / n_seeds,
+        "ndcg": total_ndcg / n_seeds,
+        "n_pairs": len(pairs),
+    }
+    
