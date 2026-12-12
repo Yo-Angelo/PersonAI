@@ -137,7 +137,6 @@ export const SaveUpload: React.FC<SaveUploadProps> = ({
         <input
           ref={fileInputRef}
           type="file"
-          accept=".sav,.dat,.DAT"
           onChange={handleFileInputChange}
           style={{ display: 'none' }}
         />
