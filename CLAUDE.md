@@ -28,10 +28,11 @@ Web app that recommends Velvet Room persona fusions for Persona 3 Reload (incl. 
 - Cross-check source for P5R: `chinhodado/persona5_calculator` (Apache-2.0).
 
 ## Save parsing (PC only; consoles not practical)
-- **P3R**: port `Luckyseer/p3r-save-editor` (MIT, browser JS). UE4 GVAS; Steam saves XOR + bit-swap obfuscated. SaveGameVersion 2 shifts indices by +4. Episode Aigis uses a different save class.
+- **P3R**: port `Luckyseer/p3r-save-editor` (MIT, browser JS). UE4 GVAS; Steam saves XOR + bit-swap obfuscated. Some saves shift all indices by +4, but the version field reads 2 either way: detect the shift from the compendium records (ID equals slot). Level and date come from the `SaveDataHeadder` struct. Episode Aigis uses a different save class and stock base (18718).
 - **P4G**: unencrypted, fixed size 0x34D3D. Offsets from `fendevel/P4G-Save-Tool` (MIT, 2016). Compendium at 0x25D8 (249 × 48 bytes). **Offsets unverified on post-Jan-2023 PC saves — test first.**
-- **P5R**: AES-256-CBC (public key, zero padding → use `@noble/ciphers` or `aes-js`, not WebCrypto) then zlib (`DecompressionStream("deflate")`). Offsets from `j0nnyDiGITAL/change-of-heart` (MIT; young, AI-assisted, several offset fixes) — verify. Compendium flags 0x09973, records 0x04270 (mirrors at 0x21E83 / 0x1C780 — use as sanity check). Reject version 0x2D (PS4-converted) saves.
+- **P5R**: AES-256-CBC (public key, no PKCS#7 padding → append an encrypted padding block so WebCrypto accepts it; needs HTTPS or localhost) then zlib (`DecompressionStream("deflate")`). Offsets from `Luckyseer/p3r-save-editor` `p5r/` (MIT) and `j0nnyDiGITAL/change-of-heart` (MIT). Compendium: records at 0x04270 (ID equals slot + 1, flag bit 0). Confidants are matched by ID, not position; romanced ones switch to IDs 23–31 / 37. Epilogue saves (3/20) have no confidant ranks or usable stock. Reject version 0x2D (PS4-converted) saves.
 - **Game Pass**: files have GUID names in `%LOCALAPPDATA%\Packages\...\SystemAppData\wgs\`. Detect by content (magic bytes / exact size), not filename.
+- Parsers: `frontend/src/parsers/`. Check with `npm test` in `frontend/` (needs the gitignored `Save Files/` folder).
 - Always: validate magic/version, sanity-check values, fall back to the manual checklist on failure.
 - Full details: `docs/research-notes/p3r_save_files.md`, `p4g_save_files.md`, `p5r_save_files.md`.
 

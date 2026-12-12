@@ -28,6 +28,10 @@
   pointer-events: none;
 }
 
+.dropContent .button {
+  pointer-events: auto;
+}
+
 .icon {
   font-size: 3rem;
   margin-bottom: 1rem;
