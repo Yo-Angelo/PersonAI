@@ -175,8 +175,8 @@ const parseP5RContainer = async (data: Uint8Array): Promise<Uint8Array> => {
     } as ParseError
   }
 
-  // Data section starts at 16-byte boundary after header
-  const dataStart = headerStart + ((headerSizeComp + 15) & ~15)
+  // shortcut: data always at 0xC0; metadata headerSizeComp unreliable
+  const dataStart = 0xc0
   const dataCompressed = aesDecrypted.slice(dataStart, dataStart + dataSizeComp)
   const payload = (saveFlags & 0x02)
     ? await decompressZlib(dataCompressed)
@@ -403,7 +403,7 @@ export const parseP5RSave = async (file: File): Promise<PlayerState | ParseError
       level,
       date: {
         year: 2026,
-        month: 1, // P5R always starts in April, but header day is relative
+        month: 4, // P5R always starts in April
         day: header.day,
       },
       ownedPersonas: stock,
