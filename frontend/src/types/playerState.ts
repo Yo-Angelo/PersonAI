@@ -48,7 +48,7 @@ export interface PlayerState {
    * P3R stores up to 99 of each; P5R similarly.
    */
   skillCards?: { [skillId: string]: number }
-  /** Money/yen in wallet. P5R only. */
+  /** Money/yen in wallet. */
   money?: number
   /** Whether the save has DLC personas registered. */
   dlcOwned?: boolean

@@ -101,7 +101,7 @@ Yes. The save stores both a registration bitmask and a full 48-byte "Velvet Room
 ## 4. Can it be parsed entirely in-browser, and what are the pitfalls?
 
 ### Takeaway
-Yes. Everything needed (AES-256-CBC, zlib inflate, CRC-32, little-endian struct reads on about 194 KB) runs client-side in JS/WASM, with no upload. The one real pitfall is that the save uses zero padding, so WebCrypto's AES-CBC (which strips and enforces PKCS#7) will probably reject it. Use a pure-JS AES library or a padding workaround.
+Yes. Everything needed (AES-256-CBC, zlib inflate, CRC-32, little-endian struct reads on about 194 KB) runs client-side in JS/WASM, with no upload. The one real pitfall is that the save uses zero padding, so WebCrypto's AES-CBC (which strips and enforces PKCS#7) will probably reject it. Use a pure-JS AES library or a padding workaround. **Update (2026-12-11):** the workaround works: append one encrypted PKCS#7 block before decrypting (see `frontend/src/parsers/p5r.ts`).
 
 ### Cited Findings
 - `DecompressionStream("deflate")` handles the zlib format (header and trailing checksum) and has been Baseline across browsers since May 2023; it's also available in Web Workers. — [MDN DecompressionStream](https://developer.mozilla.org/en-US/docs/Web/API/DecompressionStream/DecompressionStream)
@@ -112,7 +112,7 @@ Yes. Everything needed (AES-256-CBC, zlib inflate, CRC-32, little-endian struct 
 - change-of-heart's history shows offset fragility: inventory offset shifts, category BLANK-row shifts, the skill-ID +2 shift, and a mistaken "0x20000 compendium" theory from PS4 docs. — [change-of-heart README/FAQ/MEMORY](https://github.com/j0nnyDiGITAL/change-of-heart)
 
 ### Inferences
-- Implementation: read the file with `File.arrayBuffer()`; check the `"DATA"` magic and the outer CRC; decrypt with `@noble/ciphers` or `aes-js` (AES-256-CBC, no padding); check the save flags; inflate with `DecompressionStream`; verify the inner CRC; then branch on version. A practical path for the WebCrypto padding problem is to decrypt the blocks with a JS AES library. My claim that WebCrypto enforces PKCS#7 and throws `OperationError` comes from my knowledge of the Web Crypto spec; I couldn't fetch the spec section.
+- Implementation: read the file with `File.arrayBuffer()`; check the `"DATA"` magic and the outer CRC; decrypt with WebCrypto plus an appended padding block (AES-256-CBC); check the save flags; inflate with `DecompressionStream`; verify the inner CRC; then branch on version. My claim that WebCrypto enforces PKCS#7 and throws `OperationError` comes from my knowledge of the Web Crypto spec; I couldn't fetch the spec section.
 - Read-only parsing never needs re-encryption or CRC writing, which avoids every save-corruption risk.
 - Version and patch risk: offsets are verified only on Steam saves from 2024–2026 game builds. A future game patch could shift the layout. Show a "format unrecognized" fallback, sanity-check reads (IDs in range, levels ≤ 99, mirror equality), and use mirror equality as an integrity signal.
 - Users must close the game first: if it is running, Steam Cloud can change the save while the user is copying it.
