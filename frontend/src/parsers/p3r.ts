@@ -205,6 +205,7 @@ export const parseP3RSave = async (file: File): Promise<PlayerState | ParseError
       compendium,
       // Episode Aigis has no social links
       linkRanks: isEpisodeAigis ? undefined : extractSocialLinks(saveData, shift),
+      money: saveData.get(P3R_OFFSETS_V1.money + shift) ?? 0,
       dlcOwned: dlcIds.some((id) => compendium.has(id) || stock.some((p) => p.id === id)),
     }
 

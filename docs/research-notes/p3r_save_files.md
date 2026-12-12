@@ -31,7 +31,7 @@ Steam saves are `SaveDataNNN.sav` in `%APPDATA%\SEGA\P3R\Steam\<SteamID64>\`. Th
 - **Magic bytes:** an encrypted Steam save starts with `15 00 65 0B` (uint32 LE 0x0B650015). A decrypted save starts with `GVAS` (0x53415647). Tools auto-detect on this — [illusionyy main.c](https://github.com/illusionyy/P3R-Save-EnDecryptor/blob/main/main.c); [Luckyseer js/constants.js](https://github.com/Luckyseer/p3r-save-editor)
 - **No compression, no checksum (confirmed indirectly):** every tool maps the whole file byte for byte, so output size equals input size. No tool computes or patches any hash or CRC, and edited saves reportedly load in game — [illusionyy main.c](https://github.com/illusionyy/P3R-Save-EnDecryptor/blob/main/main.c); [Luckyseer js/steam-crypto.js](https://github.com/Luckyseer/p3r-save-editor)
 - **GVAS header:** UE 4.27.2, branch `++UE4+Release-4.27`, package version 522, SaveGame class `/Script/xrd777.XRD777SaveGame`. The test fixture uses save_game_version 2 — [HonestDh tests/test_codec.py & README](https://github.com/HonestDh/p3r-save-editor)
-- **Two save layout versions:** `SaveGameVersion` 1 and 2. In version 2, all gameplay indices are shifted by +4. Luckyseer handles this with `VERSION_INDEX_OFFSET = {1:0, 2:4}`. RealDarkCraft warns "recent saves seem to have +4 for each id". Hertzeil auto-handles the offset based on Steam build 17964130 — [Luckyseer js/constants.js](https://github.com/Luckyseer/p3r-save-editor); [RealDarkCraft README](https://github.com/RealDarkCraft/persona-3-reload-save-editor); [Hertzeil README](https://github.com/Hertzeil/p3rse)
+- **Two save layouts:** some saves shift all gameplay indices by +4. **Correction (2026-12-11, tested on 86 real saves):** `SaveGameVersion` does not tell them apart. It reads 2 in every save; our Episode Aigis saves are shifted and our main-game saves are not. Detect the shift from the compendium records (ID equals slot) instead. The tools tie it to the version: Luckyseer handles this with `VERSION_INDEX_OFFSET = {1:0, 2:4}`. RealDarkCraft warns "recent saves seem to have +4 for each id". Hertzeil auto-handles the offset based on Steam build 17964130 — [Luckyseer js/constants.js](https://github.com/Luckyseer/p3r-save-editor); [RealDarkCraft README](https://github.com/RealDarkCraft/persona-3-reload-save-editor); [Hertzeil README](https://github.com/Hertzeil/p3rse)
 
 ### Inferences
 - Decrypting is roughly 10 lines of JS and takes milliseconds in a browser.
@@ -110,7 +110,7 @@ Theurgy gauge is not mapped by any tool found.
   - Source: [Luckyseer js/gvas-save.js](https://github.com/Luckyseer/p3r-save-editor/blob/main/js/gvas-save.js). Corroborated by HonestDh: "`SaveDataArea` is a sparse `UInt32Property` array with numeric indices… All gameplay values are stored in this single array" — [HonestDh README](https://github.com/HonestDh/p3r-save-editor)
 - **Compendium (confirmed):**
   - Block 10053_1 is "an array of 464 FDatUnitPersonaEntry records. Each record is 0x30 bytes (12 words), and the Persona ID is its array slot".
-  - `COMPENDIUM_BASE = 7261` (version 1 index; +4 for version 2).
+  - `COMPENDIUM_BASE = 7261` (+4 in shifted saves; see the correction above).
   - An entry is registered iff `entry.id === personaId && (flags & 0x0001)`. The registered entry also stores the registered level, EXP, stats, and skills. This is what the in-game summon menu uses.
   - Source: [Luckyseer js/constants.js & js/compendium.js](https://github.com/Luckyseer/p3r-save-editor). The struct matches rirurin's `Personas[464]; // 10053_1` — [Xrd777.cs](https://github.com/rirurin/p3rpc.nativetypes/blob/master/p3rpc.nativetypes.Interfaces/Xrd777.cs)
 - **Persona record layout (confirmed, 12 uint32 words):**
@@ -131,7 +131,7 @@ Theurgy gauge is not mapped by any tool found.
 - **Social Links:** 22 links at indices 5300–5342 (step 2), Fool (SEES) through Aeon (Aigis). Rank = `word & 0xFF` — [Luckyseer js/constants.js, js/core-values.js](https://github.com/Luckyseer/p3r-save-editor). Hertzeil's table matches — [p3rpaddings.py](https://github.com/Hertzeil/p3rse)
 - **Money:** index 7257. Play time: index 12832 — [Luckyseer js/constants.js](https://github.com/Luckyseer/p3r-save-editor)
 - **Inventory / skill cards (confirmed):**
-  - ItemBag base index is 5368 (v1) / 5372 (v2). Quantities are 1 byte per item, and the max editable quantity is 99.
+  - ItemBag base index is 5368, or 5372 in shifted saves. Quantities are 1 byte per item, and the max editable quantity is 99.
   - Item ID = (category << 12) | localId. Category 7 = Skill Cards, at byte offset 0x1700, size 1024. Example: Agi skill card is item 28673 (0x7001).
   - `items.json` contains 285 non-unused skill-card items.
   - Source: [Luckyseer js/inventory.js, js/constants.js, data/items.json](https://github.com/Luckyseer/p3r-save-editor)
@@ -146,7 +146,7 @@ Theurgy gauge is not mapped by any tool found.
   - Source: [Luckyseer data/ & js/constants.js](https://github.com/Luckyseer/p3r-save-editor)
 
 ### Inferences
-- **For (a) compendium:** iterate the 194 known persona IDs, read 12 words at `7261 + ver_offset + id*12`, and check the id match and flag bit 0. The registered level, stats, and skills are useful for summon cost and inherited skill display.
+- **For (a) compendium:** iterate the 194 known persona IDs, read 12 words at `7261 + shift + id*12`, and check the id match and flag bit 0. The registered level, stats, and skills are useful for summon cost and inherited skill display.
 - **For (b):** level, social stats, social links, money, date, stock (with skills), and skill-card counts are all directly readable.
 - A recommender could also infer Theurgy-relevant facts (e.g., which personas are held) but not the gauge value.
 - The `megaten-fusion-tool` repo (aqiu384) is the natural companion for fusion recipes, because the save editor's IDs/names were sourced from its sibling database. That helps keep names consistent.
@@ -165,7 +165,7 @@ Theurgy gauge is not mapped by any tool found.
 Yes. This is proven by an existing working static site (Luckyseer P3R Save Lab) that does decrypt + parse + edit entirely client-side in vanilla JS with `Uint8Array`/`DataView`. No WASM is needed.
 
 The main pitfalls:
-- the two save versions (+4 index shift)
+- the two save layouts (+4 index shift, not indicated by the version field)
 - Episode Aigis using a different SaveGame class and its own persona base levels and stock location
 - DLC personas
 - hard-coded index offsets that could shift again with future patches
@@ -194,7 +194,7 @@ The main pitfalls:
 - For future-proofing, track Luckyseer/HonestDh updates. Both were active in Sept–Oct 2026.
 
 ### Gaps
-- No public information on whether game patches since 2024 have changed indices again beyond the v1→v2 +4 shift.
+- No public information on whether game patches since 2024 have changed indices again beyond the +4 shift.
 - No data on whether the Game Pass build writes SaveGameVersion 2 identically to Steam. It's likely, given that cross-transfers work, but unconfirmed.
 
 ## Console saves — accessible to normal users?
