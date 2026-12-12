@@ -2,28 +2,51 @@
  * Persona 5 Royal (PC) save parser.
  * Handles Steam and Game Pass saves.
  * Payload version 0x31 (PC-native flat struct).
- * References: change-of-heart (j0nnyDiGITAL) and fiber-saveutil.
+ * References: Luckyseer/p3r-save-editor p5r/ (MIT), change-of-heart (j0nnyDiGITAL) and fiber-saveutil.
  */
 
 import {
   P5R_AES_KEY_B64,
-  P5R_DATA_MAGIC,
   P5R_OFFSETS,
-  P5R_PERSONA_RECORD,
 } from './constants'
 import {
-  readMagic,
   readMagicString,
   readU16LE,
   readU32LE,
-  readByte,
-  readCString,
   crc32,
+  alignTo,
   decodeP5RPersona,
   decodeP5RHeader,
 } from './util'
+// Numeric save ID → slug, from Luckyseer/p3r-save-editor p5r/data/*.json (MIT, see gvas-luckyseer.ts)
+import saveIds from './p5r-ids.json'
+import { LINK_NAMES } from '../types/playerState'
 import type { PlayerState, ParseError, PersonaInStock } from '../types/playerState'
 import { loadCompendium } from '../data/games'
+
+const PERSONA_IDS: { [id: number]: string } = saveIds.personas
+const SKILL_IDS: { [id: number]: string | undefined } = saveIds.skills
+
+const P5R_HEADER_SIZE = 0x190
+
+// IDs 1-21 follow LINK_NAMES.p5r. A romanced confidant's record switches to its
+// own ID (23-31, 37), found by comparing consecutive real saves.
+const CONFIDANT_IDS: { [id: number]: string | undefined } = {
+  ...Object.fromEntries(LINK_NAMES.p5r.slice(0, 21).map((name, i) => [i + 1, name])),
+  23: 'Priestess',
+  24: 'Empress',
+  25: 'Lovers',
+  26: 'Hermit',
+  27: 'Fortune',
+  28: 'Death',
+  29: 'Temperance',
+  30: 'Devil',
+  31: 'Star',
+  33: 'Faith',
+  35: 'Councillor',
+  36: 'Faith',
+  37: 'Faith',
+}
 
 /**
  * Decode P5R AES key from base64.
@@ -62,7 +85,6 @@ const decryptP5RContainer = async (data: Uint8Array): Promise<Uint8Array> => {
     return data.slice(0x20)
   }
 
-  // Extract IV and ciphertext
   const iv = data.slice(0x10, 0x20)
   const ciphertext = data.slice(0x20)
 
@@ -91,14 +113,21 @@ const decryptP5RContainer = async (data: Uint8Array): Promise<Uint8Array> => {
     getP5RAESKey(),
     { name: 'AES-CBC' },
     false,
-    ['decrypt'],
+    ['encrypt', 'decrypt'],
   )
 
-  const decrypted = await cryptoAPI.subtle.decrypt(
-    { name: 'AES-CBC', iv },
+  // Web Crypto insists on PKCS#7 padding but the save has none, so append an
+  // encrypted padding block: E(padding XOR last ciphertext block).
+  const paddingBlock = await cryptoAPI.subtle.encrypt(
+    { name: 'AES-CBC', iv: ciphertext.slice(-16) },
     key,
-    ciphertext,
+    new Uint8Array(16).fill(16),
   )
+  const padded = new Uint8Array(ciphertext.length + 16)
+  padded.set(ciphertext)
+  padded.set(new Uint8Array(paddingBlock, 0, 16), ciphertext.length)
+
+  const decrypted = await cryptoAPI.subtle.decrypt({ name: 'AES-CBC', iv }, key, padded)
 
   return new Uint8Array(decrypted)
 }
@@ -115,37 +144,24 @@ const decompressZlib = async (data: Uint8Array): Promise<Uint8Array> => {
     } as ParseError
   }
 
-  const stream = new (globalThis as any).DecompressionStream('deflate')
-  const writer = stream.writable.getWriter()
-
-  writer.write(data)
-  writer.close()
-
-  const reader = stream.readable.getReader()
-  const chunks: Uint8Array[] = []
-
-  while (true) {
-    const { done, value } = await reader.read()
-    if (done) break
-    chunks.push(new Uint8Array(value))
+  try {
+    const stream = new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate'))
+    return new Uint8Array(await new Response(stream).arrayBuffer())
+  } catch {
+    throw {
+      code: 'CORRUPT_DATA',
+      message: 'Compressed save data is damaged',
+      recoverable: true,
+    } as ParseError
   }
-
-  // Concatenate chunks
-  const totalLength = chunks.reduce((acc, chunk) => acc + chunk.length, 0)
-  const result = new Uint8Array(totalLength)
-  let offset = 0
-  for (const chunk of chunks) {
-    result.set(chunk, offset)
-    offset += chunk.length
-  }
-
-  return result
 }
 
 /**
  * Parse P5R DATA container: decrypt AES, decompress, validate CRC, extract payload.
  */
-const parseP5RContainer = async (data: Uint8Array): Promise<Uint8Array> => {
+const parseP5RContainer = async (
+  data: Uint8Array,
+): Promise<{ header: Uint8Array; payload: Uint8Array }> => {
   // Decrypt AES-256-CBC
   const aesDecrypted = await decryptP5RContainer(data)
 
@@ -157,30 +173,29 @@ const parseP5RContainer = async (data: Uint8Array): Promise<Uint8Array> => {
   const saveFlags = readU32LE(aesDecrypted, 12)
   const dataCRC = readU32LE(aesDecrypted, 16)
 
-  // Extract header and data sections
-  const headerStart = 0x20
-  const headerCompressed = aesDecrypted.slice(
-    headerStart,
-    headerStart + headerSizeComp,
-  )
-  const header = (saveFlags & 0x01)
-    ? await decompressZlib(headerCompressed)
-    : headerCompressed
+  // Header sizes count from the start of the file: 0x20 outer header + 0x20 sizes block
+  const headerCompressed = (saveFlags & 0x01) !== 0
+  const headerEnd = (headerCompressed ? headerSizeComp : headerSize) - 0x20
+  const headerBytes = aesDecrypted.slice(0x20, headerEnd)
+  const header = headerCompressed ? await decompressZlib(headerBytes) : headerBytes
 
-  if (header.length !== headerSize) {
+  // SYSTEM.DAT uses the same container with a different header
+  if (header.length !== P5R_HEADER_SIZE) {
     throw {
       code: 'CORRUPT_DATA',
-      message: `Header size mismatch: expected ${headerSize}, got ${header.length}`,
+      message: 'Not a game save slot (SYSTEM.DAT holds settings only)',
       recoverable: true,
     } as ParseError
   }
 
-  // shortcut: data always at 0xC0; metadata headerSizeComp unreliable
-  const dataStart = 0xc0
-  const dataCompressed = aesDecrypted.slice(dataStart, dataStart + dataSizeComp)
-  const payload = (saveFlags & 0x02)
-    ? await decompressZlib(dataCompressed)
-    : dataCompressed
+  // Data starts at the next 16-byte boundary
+  const dataStart = alignTo(headerEnd, 16)
+  const dataCompressed = (saveFlags & 0x02) !== 0
+  const dataBytes = aesDecrypted.slice(
+    dataStart,
+    dataStart + (dataCompressed ? dataSizeComp : dataSize),
+  )
+  const payload = dataCompressed ? await decompressZlib(dataBytes) : dataBytes
 
   if (payload.length !== dataSize) {
     throw {
@@ -201,92 +216,43 @@ const parseP5RContainer = async (data: Uint8Array): Promise<Uint8Array> => {
   }
 
   // Return header and payload together for further parsing
-  return { header, payload } as any
+  return { header, payload }
 }
 
 /**
- * Extract compendium registration status from P5R save.
- * Uses bitmask (232 bits = 29 bytes) and verifies with Velvet Room records.
+ * Extract registered personas. Record n holds persona ID n + 1, so a record only
+ * counts if its ID matches its position and flag bit 0 is set.
  */
-const extractCompendium = async (payload: Uint8Array): Promise<Set<string>> => {
+const extractCompendium = (payload: Uint8Array): Set<string> => {
   const compendium = new Set<string>()
-  const personas = await loadCompendium('p5r')
-
-  // Read compendium bitmask (232 bits = 29 bytes)
-  const maskOffset = P5R_OFFSETS.compendiumMask
-  const maskBytes = payload.slice(maskOffset, maskOffset + P5R_OFFSETS.compendiumMaskSize)
-
-  // Iterate through 232 personas (IDs 1–232)
-  for (let i = 0; i < 232; i++) {
-    const byteIndex = Math.floor(i / 8)
-    const bitIndex = i % 8
-    const byte = maskBytes[byteIndex] || 0
-    const isRegistered = ((byte >> bitIndex) & 1) !== 0
-
-    if (isRegistered) {
-      // Find persona with this save ID
-      const persona = personas.find((p) => parseInt(p.id.split('-')[1] || p.id) === i + 1)
-      if (persona) {
-        compendium.add(persona.id)
-      }
+  for (const [saveId, slug] of Object.entries(PERSONA_IDS)) {
+    const id = Number(saveId)
+    const offset = P5R_OFFSETS.velvetRoomBase + (id - 1) * P5R_OFFSETS.velvetRoomStride
+    if (readU16LE(payload, offset + 2) === id && readU16LE(payload, offset) & 1) {
+      compendium.add(slug)
     }
   }
-
   return compendium
 }
 
 /**
  * Extract protagonist's persona stock (12 slots).
  */
-const extractPersonaStock = async (
-  payload: Uint8Array,
-): Promise<PersonaInStock[]> => {
+const extractPersonaStock = (payload: Uint8Array): PersonaInStock[] => {
   const stock: PersonaInStock[] = []
-  const personas = await loadCompendium('p5r')
-  const skillsData = await (import('@data/p5r/skills.json') as Promise<
-    { default: Array<{ id: string; name: string }> }
-  >).then((m) => m.default)
+  const base = P5R_OFFSETS.partyBase + P5R_OFFSETS.personaStockOffset
 
-  // Joker's party entry at partyBase (0x2C)
-  const jokerPartyOffset = P5R_OFFSETS.partyBase
-  const jokerStockBase =
-    jokerPartyOffset + P5R_OFFSETS.personaStockOffset
+  for (let slot = 0; slot < P5R_OFFSETS.personaStockCount; slot++) {
+    const decoded = decodeP5RPersona(payload, base + slot * P5R_OFFSETS.personaStockStride)
 
-  // Read 12 persona slots × 0x30 bytes each
-  for (let slotIdx = 0; slotIdx < P5R_OFFSETS.personaStockCount; slotIdx++) {
-    const slotOffset = jokerStockBase + slotIdx * P5R_OFFSETS.personaStockStride
-
-    if (slotOffset + P5R_PERSONA_RECORD.byteSize > payload.length) {
-      break
-    }
-
-    const decoded = decodeP5RPersona(payload, slotOffset)
-
-    // Skip empty records
-    if (decoded.personaId === 0 || decoded.level === 0) {
-      continue
-    }
-
-    // Find persona by ID
-    const persona = personas.find((p) => parseInt(p.id.split('-')[1] || p.id) === decoded.personaId)
-    if (!persona) {
-      continue
-    }
-
-    // Map skill IDs to canonical slugs
-    const skillIds: string[] = []
-    for (const skillId of decoded.skills) {
-      if (skillId === 0) continue
-      const skill = skillsData.find((s) => s.id === skillId)
-      if (skill) {
-        skillIds.push(skill.id)
-      }
-    }
+    // ID 200, the only persona carried in the epilogue, is not in the compendium: skip it
+    const id = PERSONA_IDS[decoded.personaId]
+    if (!id) continue
 
     stock.push({
-      id: persona.id,
+      id,
       level: decoded.level,
-      skills: skillIds,
+      skills: (decoded.skills as number[]).flatMap((s) => SKILL_IDS[s] ?? []),
     })
   }
 
@@ -294,59 +260,21 @@ const extractPersonaStock = async (
 }
 
 /**
- * Extract confidant ranks.
+ * Extract confidant ranks. Records are in no fixed order and hold their own
+ * confidant ID; confidants not met yet have no record and stay at rank 0.
  */
 const extractConfidants = (payload: Uint8Array): { [name: string]: number } => {
-  const confidants: { [name: string]: number } = {}
-  const confidantNames = [
-    'Fool',
-    'Magician',
-    'Priestess',
-    'Empress',
-    'Emperor',
-    'Hierophant',
-    'Lovers',
-    'Chariot',
-    'Strength',
-    'Hermit',
-    'Fortune',
-    'Wheel',
-    'Justice',
-    'Hanged Man',
-    'Death',
-    'Temperance',
-    'Devil',
-    'Tower',
-    'Star',
-    'Moon',
-    'Sun',
-    'Judgement',
-    'World',
-  ]
+  const confidants: { [name: string]: number } = Object.fromEntries(
+    LINK_NAMES.p5r.map((name) => [name, 0]),
+  )
 
-  // 23 confidants × 16 bytes each
   for (let i = 0; i < P5R_OFFSETS.confidantsCount; i++) {
-    const offset =
-      P5R_OFFSETS.confidantsBase + i * P5R_OFFSETS.confidantsStride
-
-    if (offset + 16 > payload.length) {
-      break
-    }
-
-    const rank = readU16LE(payload, offset + 8)
-    confidants[confidantNames[i] || `Confidant${i}`] = rank & 0xff
+    const offset = P5R_OFFSETS.confidantsBase + i * P5R_OFFSETS.confidantsStride
+    const name = CONFIDANT_IDS[readU16LE(payload, offset + 6)]
+    if (name) confidants[name] = readU16LE(payload, offset + 8)
   }
 
   return confidants
-}
-
-/**
- * Extract player level.
- */
-const extractLevel = (payload: Uint8Array): number => {
-  // Level is at partyBase + jokerLevelOffset
-  const offset = P5R_OFFSETS.partyBase + P5R_OFFSETS.jokerLevelOffset
-  return readByte(payload, offset, 1)
 }
 
 /**
@@ -391,35 +319,42 @@ export const parseP5RSave = async (file: File): Promise<PlayerState | ParseError
       }
     }
 
+    // Party records start with Joker, whose member ID is 1
+    if (readU16LE(payload, P5R_OFFSETS.partyBase + 0x14) !== 1) {
+      return {
+        code: 'CORRUPT_DATA',
+        message: 'Save data is not in the expected layout',
+        recoverable: true,
+      }
+    }
+
     // Extract game state
-    const level = extractLevel(payload)
-    const compendium = await extractCompendium(payload)
-    const stock = await extractPersonaStock(payload)
-    const confidants = extractConfidants(payload)
-    const money = extractMoney(payload)
+    const compendium = extractCompendium(payload)
+    const stock = extractPersonaStock(payload)
+    const dlcIds = (await loadCompendium('p5r')).filter((p) => p.dlc).map((p) => p.id)
+    // Header day 0 is 1 April 2016
+    const date = new Date(Date.UTC(2016, 3, 1 + header.day))
 
     const playerState: PlayerState = {
       game: 'p5r',
-      level,
+      // Epilogue saves hold a story-fixed level in the party record, so use the header's
+      level: header.level,
       date: {
-        year: 2026,
-        month: 4, // P5R always starts in April
-        day: header.day,
+        year: date.getUTCFullYear(),
+        month: date.getUTCMonth() + 1,
+        day: date.getUTCDate(),
       },
       ownedPersonas: stock,
       compendium,
-      linkRanks: confidants,
-      money,
-      dlcOwned: stock.some((p) => {
-        // DLC personas include Orpheus, Izanagi, Raoul, etc.
-        // Rough check: high level in early game
-        return level < 50 && p.level > 50
-      }),
+      linkRanks: extractConfidants(payload),
+      money: extractMoney(payload),
+      dlcOwned: dlcIds.some((id) => compendium.has(id) || stock.some((p) => p.id === id)),
     }
 
     return playerState
   } catch (err) {
-    if (typeof err === 'object' && err !== null && 'code' in err) {
+    // DOMException has a `code` too, so rule out real errors first
+    if (!(err instanceof Error) && typeof err === 'object' && err !== null && 'code' in err) {
       return err as ParseError
     }
     return {

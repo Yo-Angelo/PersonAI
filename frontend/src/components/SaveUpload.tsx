@@ -3,7 +3,7 @@
  * Handles both drag-drop and file input.
  */
 
-import React, { useRef, useState } from 'react'
+import React, { useEffect, useRef, useState } from 'react'
 import { useSaveParser, getErrorMessage, isRecoverableError } from '../hooks/useSaveParser'
 import type { PlayerState } from '../types/playerState'
 import styles from './SaveUpload.module.css'
@@ -21,6 +21,14 @@ export const SaveUpload: React.FC<SaveUploadProps> = ({
   const [dragActive, setDragActive] = useState(false)
   const { playerState, error, loading, fileName, handleSaveFile, reset } =
     useSaveParser()
+
+  useEffect(() => {
+    if (playerState) onPlayerStateLoaded?.(playerState)
+  }, [playerState, onPlayerStateLoaded])
+
+  useEffect(() => {
+    if (error) onError?.(getErrorMessage(error))
+  }, [error, onError])
 
   // Handle file selection
   const handleFileSelect = async (file: File) => {
@@ -129,7 +137,6 @@ export const SaveUpload: React.FC<SaveUploadProps> = ({
         <input
           ref={fileInputRef}
           type="file"
-          accept=".sav,.dat,.DAT"
           onChange={handleFileInputChange}
           style={{ display: 'none' }}
         />

@@ -256,18 +256,18 @@ export const decodeP5RHeader = (
   const dv = new DataView(data.buffer, data.byteOffset + offset)
 
   const playtime = dv.getUint32(0x00, true)
-  const day = data[offset + 0x04]
-  const timeOfDay = data[offset + 0x05]
-  const playthrough = data[offset + 0x06]
-  const difficulty = data[offset + 0x07]
-  const level = data[offset + 0x08]
-  const clear = data[offset + 0x09]
+  const day = dv.getUint16(0x04, true)
+  const timeOfDay = data[offset + 0x06]
+  const playthrough = data[offset + 0x07]
+  const difficulty = data[offset + 0x08]
+  const level = data[offset + 0x09]
+  const clear = data[offset + 0x0a]
 
   // Names are Int8Property in GVAS, but stored as ASCII bytes here
   // 64 bytes each (last name, first name)
-  const lastName = readCString(data, offset + 0x40, 64)
-  const firstName = readCString(data, offset + 0x80, 64)
-  const description = readCString(data, offset + 0xC0, 256)
+  const lastName = readCString(data, offset + 0x10, 64)
+  const firstName = readCString(data, offset + 0x50, 64)
+  const description = readCString(data, offset + 0x90, 256)
 
   return {
     playtime,

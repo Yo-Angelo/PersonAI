@@ -7,7 +7,7 @@ import type { PlayerState } from '../types/playerState'
 /**
  * Check if a persona ID is valid for the game.
  */
-export const isValidPersonaId = (id: string, game: 'p3r' | 'p5r'): boolean => {
+export const isValidPersonaId = (id: string): boolean => {
   // IDs should be lowercase slugs like 'orpheus', 'arsene', etc.
   return /^[a-z0-9\-]+$/.test(id)
 }
@@ -47,10 +47,6 @@ export const hasValidDate = (state: PlayerState): boolean => {
   const { month, day } = state.date
   if (month < 1 || month > 12) return false
   if (day < 1 || day > 31) return false
-  // Additional check: P3R starts in April (4)
-  if (state.game === 'p3r' || state.game === 'p3r-aigis') {
-    return month >= 4
-  }
   return true
 }
 
@@ -85,7 +81,7 @@ export const validatePlayerStateDetailed = (
   }
 
   for (const persona of state.ownedPersonas) {
-    if (!isValidPersonaId(persona.id, state.game)) {
+    if (!isValidPersonaId(persona.id)) {
       errors.push(`Invalid persona ID: ${persona.id}`)
     }
     if (persona.level < 1 || persona.level > 99) {
@@ -100,7 +96,7 @@ export const validatePlayerStateDetailed = (
 
   // Check compendium
   for (const personaId of state.compendium) {
-    if (!isValidPersonaId(personaId, state.game)) {
+    if (!isValidPersonaId(personaId)) {
       errors.push(`Invalid persona ID in compendium: ${personaId}`)
     }
   }
