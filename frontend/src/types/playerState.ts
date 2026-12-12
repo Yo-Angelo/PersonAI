@@ -93,23 +93,20 @@ export const isPlayerState = (result: ParseResult): result is PlayerState => {
  * Confidence/Confidant ranks and social link names by game.
  */
 export const LINK_NAMES = {
+  // Save-file order, spelled like the compendium's arcana
   p3r: [
     'Fool', 'Magician', 'Priestess', 'Empress', 'Emperor', 'Hierophant',
-    'Lovers', 'Chariot', 'Strength', 'Hermit', 'Fortune', 'Wheel of Fortune',
-    'Justice', 'Hanged Man', 'Death', 'Temperance', 'Devil', 'Tower',
-    'Star', 'Moon', 'Sun', 'Aeon',
+    'Lovers', 'Chariot', 'Justice', 'Hermit', 'Fortune', 'Strength',
+    'Hanged', 'Death', 'Temperance', 'Devil', 'Tower', 'Star',
+    'Moon', 'Sun', 'Judgement', 'Aeon',
   ],
-  'p3r-aigis': [
-    'Fool', 'Magician', 'Priestess', 'Empress', 'Emperor', 'Hierophant',
-    'Lovers', 'Chariot', 'Strength', 'Hermit', 'Fortune', 'Wheel of Fortune',
-    'Justice', 'Hanged Man', 'Death', 'Temperance', 'Devil', 'Tower',
-    'Star', 'Moon', 'Sun', 'Aeon',
-  ],
+  'p3r-aigis': [],
+  // Confidant ID order (1-21), then the two Royal confidants
   p5r: [
     'Fool', 'Magician', 'Priestess', 'Empress', 'Emperor', 'Hierophant',
-    'Lovers', 'Chariot', 'Strength', 'Hermit', 'Fortune', 'Wheel',
-    'Justice', 'Hanged Man', 'Death', 'Temperance', 'Devil', 'Tower',
-    'Star', 'Moon', 'Sun', 'Judgement', 'World', 'Councillor',
+    'Lovers', 'Chariot', 'Justice', 'Hermit', 'Fortune', 'Strength',
+    'Hanged', 'Death', 'Temperance', 'Devil', 'Tower', 'Star',
+    'Moon', 'Sun', 'Judgement', 'Faith', 'Councillor',
   ],
 }
 
@@ -144,7 +141,7 @@ export const validatePlayerState = (state: PlayerState): string | null => {
   if (state.ownedPersonas.some((p) => p.level < 1 || p.level > 99)) {
     return 'Some persona has invalid level'
   }
-  const linkNames = LINK_NAMES[state.game] || []
+  const linkNames: string[] = LINK_NAMES[state.game]
   if (state.linkRanks) {
     for (const [name, rank] of Object.entries(state.linkRanks)) {
       if (!linkNames.includes(name)) {

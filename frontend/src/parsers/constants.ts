@@ -23,14 +23,17 @@ export const CRC32_POLY = 0x04c11db7
 
 /**
  * P3R SaveDataArea offsets (index values, not byte offsets).
- * Base offsets for SaveGameVersion 1; add +4 for version 2.
+ * Some saves shift all of these by +4; p3r.ts detects that from the data.
  */
 export const P3R_OFFSETS_V1 = {
   // Compendium: 464 persona entries × 12 uint32 words
   compendiumBase: 7261,
+  compendiumCount: 464,
 
   // Protagonist persona stock: 12 personas × 12 uint32 words
   personaStockBase: 13086,
+  // Episode Aigis: Aigis's stock, same record layout
+  aigisStockBase: 18718,
 
   // Protagonist stats
   playerLevel: 13074,
