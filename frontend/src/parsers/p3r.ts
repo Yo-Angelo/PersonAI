@@ -22,6 +22,7 @@ import {
   decodeP3RPersona,
   validatePersonaSlot,
 } from './util'
+import { parseLuckyseerGVAS } from './gvas-luckyseer'
 import type { PlayerState, ParseError, PersonaInStock } from '../types/playerState'
 import { loadCompendium } from '../data/games'
 
@@ -140,90 +141,32 @@ const parseGVASHeader = (
 }
 
 /**
- * Scan GVAS data for sparse SaveDataArea UInt32 array.
- * Returns a Map of index -> value from the SaveDataArea.
+ * Extract SaveDataArea from GVAS using proper UE4 property parser.
+ * Ported from Luckyseer/p3r-save-editor (MIT license).
  */
 const extractSaveDataArea = (data: Uint8Array): Map<number, number> => {
-  const saveData = new Map<number, number>()
+  try {
+    const saveDataArea = parseLuckyseerGVAS(data)
 
-  // SaveDataArea is a sparse array stored as individual property entries
-  // Pattern: property tag with name "SaveDataArea", followed by entries with numeric array indices
-  // Each entry: FString name, FString type, uint32 size=4, uint32 ArrayIndex, 00, uint32 value
-
-  // Look for "SaveDataArea" string as marker
-  let startOffset = -1
-  for (let i = 0; i < Math.min(data.length, 100000); i++) {
-    if (readCString(data, i, 11) === 'SaveDataArea') {
-      startOffset = i
-      break
+    if (saveDataArea.size < 100) {
+      throw {
+        code: 'CORRUPT_DATA',
+        message: `SaveDataArea has suspiciously few entries: ${saveDataArea.size}`,
+        recoverable: true,
+      } as ParseError
     }
-  }
 
-  if (startOffset < 0) {
+    return saveDataArea
+  } catch (err) {
+    if (typeof err === 'object' && err !== null && 'code' in err) {
+      throw err
+    }
     throw {
       code: 'CORRUPT_DATA',
-      message: 'SaveDataArea not found in GVAS',
+      message: `GVAS parsing failed: ${err instanceof Error ? err.message : String(err)}`,
       recoverable: true,
     } as ParseError
   }
-
-  // Scan forward from SaveDataArea marker for property entries
-  // Each property is prefixed with length-prefixed name string
-  // Look for numeric indices: [0x05][0xnn] = length 5, name pattern for index
-
-  let scanOffset = startOffset + 20 // Skip past "SaveDataArea" marker
-  let entryCount = 0
-  const maxEntries = 500 // Sanity limit
-
-  while (
-    scanOffset < data.length - 20 &&
-    entryCount < maxEntries
-  ) {
-    // Look for property pattern: name length (u16 LE), then name string
-    const nameLen = readU16LE(data, scanOffset)
-    if (nameLen < 1 || nameLen > 100) {
-      scanOffset += 4
-      continue
-    }
-
-    const nameStart = scanOffset + 2
-    const nameEnd = nameStart + nameLen
-    if (nameEnd > data.length) break
-
-    // Try to extract index from property name
-    const name = readCString(data, nameStart, nameLen)
-    const indexMatch = name.match(/^\d+$/) // Numeric index like "7261"
-    if (indexMatch) {
-      const index = parseInt(indexMatch[0], 10)
-
-      // After name, skip type string and metadata to find the value
-      // Property: [nameLen:2][name:nameLen][typeLen:2][type:typeLen][size:4][index:4][00][value:4]
-      let offset = nameEnd
-      const typeLen = readU16LE(data, offset)
-      offset += 2 + typeLen // Skip type string
-      offset += 4 // Skip size field (should be 4 for UInt32)
-      offset += 4 // Skip array index field
-      offset += 1 // Skip null byte
-
-      if (offset + 4 <= data.length) {
-        const value = readU32LE(data, offset)
-        saveData.set(index, value)
-        entryCount++
-      }
-    }
-
-    scanOffset += 2 + nameLen + 10
-  }
-
-  if (entryCount < 100) {
-    throw {
-      code: 'CORRUPT_DATA',
-      message: `SaveDataArea has suspiciously few entries: ${entryCount}`,
-      recoverable: true,
-    } as ParseError
-  }
-
-  return saveData
 }
 
 /**
