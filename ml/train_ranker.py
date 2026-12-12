@@ -34,3 +34,34 @@ PARAM_GRID = [
     for lr in (0.05, 0.1)
 ]
 
+def candidate_features(player_state: dict, pool: list[str], compendium: dict[str, dict]) -> np.ndarray:
+    player_level = player_state["level"]
+    days = days_since_april_1(player_state["date"])
+    link_ranks = player_state.get("linkRanks", {})
+    registered = player_state["compendium"]
+    compendium_share = len(registered) / len(compendium)
+
+    arcana_counts: dict[str, int] = {}
+    for pid in registered:
+        if pid in compendium:
+            arc = compendium[pid]["arcana"]
+            arcana_counts[arc] = arcana_counts.get(arc, 0) + 1
+
+
+    rows = []
+    for pid in pool:
+        persona = compendium[pid]
+        arcana = persona["arcana"]
+        link_rank = float(link_ranks[arcana]) if arcana in link_ranks else np.nan
+        rows.append(
+            [
+                float(player_level - persona["level"]),
+                float(persona["level"]),
+                link_rank,
+                float(arcana_counts.get(arcana,0)),
+                1.0 if persona.get("fusion") == "special" else 0.0,
+                float(days),
+                float(compendium_share),
+            ]
+        )
+    return np.array(rows, dtype=float)
