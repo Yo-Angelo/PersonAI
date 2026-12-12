@@ -93,4 +93,22 @@ def evaluate_random_baseline(
         "ndcg": total_ndcg / n_seeds,
         "n_pairs": len(pairs),
     }
-    
+
+
+def evaluate_all_baselines(
+        data: dict, compendia: dict, split: str = "test", n_seeds: int = 1000
+) ->    list[tuple[str, str, dict]]:
+    rows = []
+    for game in GAMES:
+        comp = compendia[game]
+        train_pairs = data[game]["train"]
+        eval_pairs = data[game][split]
+
+        #Random baseline
+        rows.append((game, "Random (1000 seed)", evaluate_random_baseline(eval_pairs, comp, n_seeds)))
+        #Highest level baseline
+        rows.append((game, "Highest level", eval_pairs(rank_highest_level, eval_pairs, comp)))
+        #kNN (k=3) baseline
+        rows.append((game, "kNN (k=3)", eval_pairs(rank_knn, eval_pairs, comp, training_examples=train_pairs, n_neighbors=3)))
+
+    return rows
