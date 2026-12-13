@@ -123,7 +123,5 @@ export const fusable = (state: PlayerState, data: FusionData): Recommendation[] 
 }
 
 /** Highest base level first, cheaper first on ties. Ranks like rank_highest_level in ml/baselines.py. */
-export const recommend = (state: PlayerState, data: FusionData, count = 5): Recommendation[] =>
-  fusable(state, data)
-    .sort((a, b) => b.persona.level - a.persona.level || a.cost - b.cost)
-    .slice(0, count)
+export const rankByLevel = (options: Recommendation[]): Recommendation[] =>
+  [...options].sort((a, b) => b.persona.level - a.persona.level || a.cost - b.cost)

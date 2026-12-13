@@ -1,0 +1,170 @@
+[
+ {
+  "game": "p5r",
+  "slot_pair": [
+   2,
+   3
+  ],
+  "top5": [
+   "shiki-ouji",
+   "ippon-datara",
+   "matador",
+   "high-pixie",
+   "ame-no-uzume"
+  ]
+ },
+ {
+  "game": "p5r",
+  "slot_pair": [
+   5,
+   6
+  ],
+  "top5": [
+   "fuu-ki",
+   "sui-ki",
+   "jikokuten",
+   "nigi-mitama",
+   "naga"
+  ]
+ },
+ {
+  "game": "p5r",
+  "slot_pair": [
+   6,
+   7
+  ],
+  "top5": [
+   "belphegor",
+   "kaiwan",
+   "unicorn",
+   "hariti",
+   "thunderbird"
+  ]
+ },
+ {
+  "game": "p5r",
+  "slot_pair": [
+   7,
+   8
+  ],
+  "top5": [
+   "hariti",
+   "power",
+   "lilim",
+   "belphegor",
+   "girimehkala"
+  ]
+ },
+ {
+  "game": "p5r",
+  "slot_pair": [
+   8,
+   9
+  ],
+  "top5": [
+   "lilith",
+   "atavaka",
+   "okuninushi",
+   "black-rider",
+   "kali"
+  ]
+ },
+ {
+  "game": "p5r",
+  "slot_pair": [
+   9,
+   10
+  ],
+  "top5": [
+   "seiryu",
+   "lilith",
+   "yatagarasu",
+   "black-rider",
+   "mara"
+  ]
+ },
+ {
+  "game": "p5r",
+  "slot_pair": [
+   11,
+   12
+  ],
+  "top5": [
+   "yatagarasu",
+   "seiryu",
+   "black-rider",
+   "baphomet",
+   "okuninushi"
+  ]
+ },
+ {
+  "game": "p5r",
+  "slot_pair": [
+   13,
+   14
+  ],
+  "top5": [
+   "yatagarasu",
+   "seiryu",
+   "black-rider",
+   "baphomet",
+   "okuninushi"
+  ]
+ },
+ {
+  "game": "p5r",
+  "slot_pair": [
+   14,
+   15
+  ],
+  "top5": [
+   "black-rider",
+   "baphomet",
+   "garuda",
+   "okuninushi",
+   "pazuzu"
+  ]
+ },
+ {
+  "game": "p5r",
+  "slot_pair": [
+   15,
+   16
+  ],
+  "top5": [
+   "black-rider",
+   "garuda",
+   "norn",
+   "raphael",
+   "cerberus"
+  ]
+ },
+ {
+  "game": "p3r",
+  "slot_pair": [
+   10,
+   11
+  ],
+  "top5": [
+   "incubus",
+   "dominion",
+   "orobas",
+   "loa",
+   "vasuki"
+  ]
+ },
+ {
+  "game": "p3r",
+  "slot_pair": [
+   11,
+   12
+  ],
+  "top5": [
+   "loa",
+   "saki-mitama",
+   "kaiwan",
+   "succubus",
+   "ganesha"
+  ]
+ }
+]
