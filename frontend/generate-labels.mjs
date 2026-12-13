@@ -57,11 +57,12 @@ try {
         return !p.dlc && p.fusion !== 'treasure' && (ignoresLevel || p.level <= after.state.level)
       })
       if (recommendedPersonas.length === 0) continue
+      const { registered: _, ...playerState } = before.state // only the app uses it
       examples.push({
         source,
         slot_pair: [before.slot, after.slot],
         split,
-        playerState: { ...before.state, compendium: [...before.state.compendium] },
+        playerState: { ...playerState, compendium: [...playerState.compendium] },
         recommendedPersonas,
       })
       pairs++

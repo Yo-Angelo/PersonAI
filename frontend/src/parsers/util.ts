@@ -215,6 +215,10 @@ export const decodeP5RPersona = (data: Uint8Array, offset = 0): any => {
   return { flags, personaId, level, trait, exp, skills, stats }
 }
 
+/** Total of a decoded persona's five stats. */
+export const sumStats = (stats: { [stat: string]: number }): number =>
+  Object.values(stats).reduce((total, value) => total + value, 0)
+
 /**
  * Extract persona ID and confirm it matches the slot (sanity check).
  */
