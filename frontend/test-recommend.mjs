@@ -10,7 +10,7 @@ const server = await createServer({
 })
 
 try {
-  const { fusable, recommend } = await server.ssrLoadModule('/src/data/recommend.ts')
+  const { fusable, rankByLevel } = await server.ssrLoadModule('/src/data/recommend.ts')
   const { loadFusionData } = await server.ssrLoadModule('/src/data/games.ts')
 
   // Two ingredients, Fool 10 + Magician 12 → Priestess at 12 or above
@@ -78,7 +78,7 @@ try {
     const { playerState } = JSON.parse(line)
     const state = { ...playerState, compendium: new Set(playerState.compendium) }
     const stock = new Set(state.ownedPersonas.map((p) => p.id))
-    const picks = recommend(state, await loadFusionData(state.game))
+    const picks = rankByLevel(fusable(state, await loadFusionData(state.game))).slice(0, 5)
     assert.ok(picks.length > 0)
     for (const { persona: p, ingredients, cost } of picks) {
       assert.ok(!state.compendium.has(p.id) && !p.dlc && p.fusion !== 'treasure', p.id)

@@ -1,3 +1,4 @@
+import json
 import sys
 from pathlib import Path
 import lightgbm as lgb #Gradient-Boosted tree ranker
@@ -14,6 +15,7 @@ from ml.data import GAMES, candidate_pool, load_compendia, load_labels, valid_ta
 from ml.evaluate import eval_pairs, print_results
 
 SEED = 42
+FRONTEND = ROOT / "frontend"
 
 FEATURE_NAMES = [
     "level_gap", # Player lvl minus persona base level
@@ -143,6 +145,23 @@ def select_best_params_cv(train_pairs: list[dict], compendium: dict[str, dict]) 
     return best_params, best_cv
 
 
+#Write the trained trees for the app to score, plus Python's top 5 per test pair for npm test to compare
+def export_models(models_by_game: dict[str, lgb.LGBMRanker], data: dict, compendia: dict) -> None:
+    expected = []
+    for game, model in models_by_game.items():
+        dump = model.booster_.dump_model()
+        trees = [tree["tree_structure"] for tree in dump["tree_info"]]
+        out = FRONTEND / "src" / "data" / "models" / f"{game}.json"
+        out.parent.mkdir(exist_ok=True)
+        out.write_text(json.dumps({"features": FEATURE_NAMES, "trees": trees}) + "\n", encoding="utf-8")
+
+        for pair in data[game]["test"]:
+            state = pair["playerState"]
+            ranked = rank_lightgbm(state, candidate_pool(state, compendia[game]), compendia[game], model)
+            expected.append({"game": game, "slot_pair": pair["slot_pair"], "top5": ranked[:5]})
+    (FRONTEND / "test-ranker-expected.json").write_text(json.dumps(expected, indent=1) + "\n", encoding="utf-8")
+
+
 #Tune on training pairs via CV, eval all models with test, print tables and save charts
 def main() -> None:
     compendia = load_compendia()
@@ -182,7 +201,9 @@ def main() -> None:
     print("\nSave slide charts:")
     for path in saved:
         print(f"  {path.relative_to(ROOT)}")
-    
+
+    export_models(models_by_game, data, compendia)
+    print("Exported the models to frontend/src/data/models")
 
 if __name__ == "__main__":
     main()
