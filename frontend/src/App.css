@@ -83,6 +83,20 @@ html, body {
   margin-bottom: 1.5rem;
 }
 
+/* Recommendations */
+.recommendations {
+  padding-left: 1.5rem;
+}
+
+.recommendations li {
+  padding: 0.5rem 0;
+}
+
+.recommendations small {
+  display: block;
+  color: var(--text-light);
+}
+
 /* Placeholder */
 .placeholder {
   background-color: var(--bg-light);

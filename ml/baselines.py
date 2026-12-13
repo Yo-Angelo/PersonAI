@@ -10,7 +10,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from ml.data import GAMES, load_compendia, load_labels
-from ml.evaluate import eval_pairs, print_results
+from ml.evaluate import eval_pairs
 
 def days_since_april_1(d: dict) -> int: #Persona games start in April and end March next year typically
     year = 2017 if d["month"] < 4 else 2016 #For Persona 5 and placeholder for P3R
@@ -92,6 +92,7 @@ def evaluate_random_baseline(
         "hit_rate": total_hit / n_seeds,
         "ndcg": total_ndcg / n_seeds,
         "n_pairs": len(pairs),
+        "k": k,
     }
 
 
@@ -102,13 +103,24 @@ def evaluate_all_baselines(
     for game in GAMES:
         comp = compendia[game]
         train_pairs = data[game]["train"]
-        eval_pairs = data[game][split]
+        split_pairs = data[game][split]
 
         #Random baseline
-        rows.append((game, "Random (1000 seed)", evaluate_random_baseline(eval_pairs, comp, n_seeds)))
+        rows.append((game, "Random (1000 seed)", evaluate_random_baseline(split_pairs, comp, n_seeds)))
         #Highest level baseline
-        rows.append((game, "Highest level", eval_pairs(rank_highest_level, eval_pairs, comp)))
+        rows.append((game, "Highest level", eval_pairs(rank_highest_level, split_pairs, comp)))
         #kNN (k=3) baseline
-        rows.append((game, "kNN (k=3)", eval_pairs(rank_knn, eval_pairs, comp, training_examples=train_pairs, n_neighbors=3)))
+        rows.append((game, "kNN (k=3)", eval_pairs(rank_knn, split_pairs, comp, training_examples=train_pairs, n_neighbors=3)))
 
     return rows
+
+
+#Self-check against docs/ml-handoff.md step 5: python ml/baselines.py
+if __name__ == "__main__":
+    data = load_labels()
+    raw = eval_pairs(
+        rank_knn, data["p5r"]["test"], load_compendia()["p5r"],
+        use_pool=False, training_examples=data["p5r"]["train"],
+    )
+    assert raw["hit_rate"] == 0.5 and round(raw["ndcg"], 3) == 0.171, raw
+    print("kNN check passed")

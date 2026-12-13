@@ -41,6 +41,7 @@ def eval_pairs(
         compendium: dict[str, dict],
         k: int = 5,
         use_pool: bool = True,
+        **ranker_args, # Extra inputs for the ranker (model, rng, training_examples...)
 ) ->    dict[str, float | int]:
         
         hits = []
@@ -57,7 +58,7 @@ def eval_pairs(
                 pool = None
                 targets = pair["recommendedPersonas"]
             #order candidates for player state
-            ranked = ranker(state, pool)
+            ranked = ranker(state, pool, compendium, **ranker_args)
             #Score the pair and record metrics
             hits.append(hit_rate_at_k(ranked, targets, k = k))
             ndcgs.append(ndcg_at_k(ranked, targets, k = k))

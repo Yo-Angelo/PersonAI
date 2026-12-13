@@ -9,12 +9,13 @@ import type { PlayerState } from '../types/playerState'
 import styles from './SaveUpload.module.css'
 
 export interface SaveUploadProps {
-  onPlayerStateLoaded?: (state: PlayerState) => void
+  /** Called with null when the save is cleared or fails to parse. */
+  onPlayerStateChange?: (state: PlayerState | null) => void
   onError?: (message: string) => void
 }
 
 export const SaveUpload: React.FC<SaveUploadProps> = ({
-  onPlayerStateLoaded,
+  onPlayerStateChange,
   onError,
 }) => {
   const fileInputRef = useRef<HTMLInputElement>(null)
@@ -23,8 +24,8 @@ export const SaveUpload: React.FC<SaveUploadProps> = ({
     useSaveParser()
 
   useEffect(() => {
-    if (playerState) onPlayerStateLoaded?.(playerState)
-  }, [playerState, onPlayerStateLoaded])
+    onPlayerStateChange?.(playerState)
+  }, [playerState, onPlayerStateChange])
 
   useEffect(() => {
     if (error) onError?.(getErrorMessage(error))

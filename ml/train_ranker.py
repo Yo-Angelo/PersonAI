@@ -115,12 +115,78 @@ def rank_lightgbm(
     return [pool[i] for i in order]
 
 def select_best_params_cv(train_pairs: list[dict], compendium: dict[str, dict]) -> tuple[dict, dict]:
-    return None
+    indices = np.arange(len(train_pairs))
+    splitter = GroupKFold(n_splits=len(train_pairs))
+
+    best_params = PARAM_GRID[0]
+    best_cv = {"hit_rate": -1.0, "ndcg": -1.0, "n_pairs": len(train_pairs)}
+
+    for params in PARAM_GRID:
+        fold_hits = []
+        fold_ndcgs = []
+        for train_index, val_index in splitter.split(indices, groups=indices):
+            fold_train = [train_pairs[i] for i in train_index]
+            fold_val = [train_pairs[i] for i in val_index]
+
+            model = fit_ranker(fold_train, compendium, params)
+            metrics = eval_pairs(rank_lightgbm, fold_val, compendium, model = model)
+            fold_hits.append(metrics["hit_rate"])
+            fold_ndcgs.append(metrics["ndcg"])
+
+        mean_hit = float(np.mean(fold_hits))
+        mean_ndcg = float(np.mean(fold_ndcgs))
+
+        #pick config with highest CV NDCG@5
+        if (mean_ndcg, mean_hit) > (best_cv["ndcg"], best_cv["hit_rate"]):
+            best_params = params
+            best_cv = {"hit_rate": mean_hit, "ndcg": mean_ndcg, "n_pairs": len(train_pairs)}
+    return best_params, best_cv
 
 
-
+#Tune on training pairs via CV, eval all models with test, print tables and save charts
 def main() -> None:
-    return None
+    compendia = load_compendia()
+    data = load_labels()
+
+    #LightGBM hyperparameters select w/ training pairs only
+    print("Cross-validation on training pairs only")
+    models_by_game = {}
+    for game in GAMES:
+        comp = compendia[game]
+        train_pairs = data[game]["train"]
+        best_params, best_cv = select_best_params_cv(train_pairs, comp)
+        print(
+            f"  {game.upper()} (n={best_cv['n_pairs']} train pairs): "
+            f"best CV Hit Rate@5 = {best_cv['hit_rate']*100:.1f}%, "
+            f"NDCG@5 = {best_cv['ndcg']:.3f} | params = {best_params}"
+        )
+        #Fit model on all training apirs using CV settings
+        models_by_game[game] = fit_ranker(train_pairs, comp, best_params)
+
+    #Eval all baselines and LightGBM ONCE on the test set held out
+    baseline_rows = evaluate_all_baselines(data, compendia, split="test", n_seeds = 1000)
+    all_rows = []
+    for game in GAMES:
+        #Add three baselines first in games then lightGBM
+        all_rows.extend(row for row in baseline_rows if row[0] == game)
+        lgb_metrics = eval_pairs(
+            rank_lightgbm,
+            data[game]["test"],
+            compendia[game],
+            model=models_by_game[game],
+        )
+        all_rows.sppend((game, "LightGBM LambdaRank", lgb_metrics))
+
+    #Save a bar chart PNG for presentation!
+    saved = print_results(all_rows)
+    print("\nSave slide charts:")
+    for path in saved:
+        print(f"  {path.relative_to(ROOT)}")
+    
+
+if __name__ == "__main__":
+    main()
+    
 
 
 
