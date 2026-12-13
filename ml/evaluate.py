@@ -53,6 +53,8 @@ def eval_pairs(
                   #Ranking the same candidate pool. Targets outside it are dropped
                 pool = candidate_pool(state, compendium)
                 targets = valid_targets(pair, compendium)
+                if not targets: # No correct answer in the pool, so no model could score
+                    continue
             else:
             #Raw-labels
                 pool = None
@@ -62,7 +64,7 @@ def eval_pairs(
             #Score the pair and record metrics
             hits.append(hit_rate_at_k(ranked, targets, k = k))
             ndcgs.append(ndcg_at_k(ranked, targets, k = k))
-        n_pairs = len(pairs)
+        n_pairs = len(hits)
 
         return { # Average hit rate acorss all eval save pairs
             "hit_rate": sum(hits) / n_pairs if n_pairs else 0.0,

@@ -175,7 +175,7 @@ def main() -> None:
             compendia[game],
             model=models_by_game[game],
         )
-        all_rows.sppend((game, "LightGBM LambdaRank", lgb_metrics))
+        all_rows.append((game, "LightGBM LambdaRank", lgb_metrics))
 
     #Save a bar chart PNG for presentation!
     saved = print_results(all_rows)

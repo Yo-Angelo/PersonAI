@@ -91,7 +91,7 @@ def evaluate_random_baseline(
     return {
         "hit_rate": total_hit / n_seeds,
         "ndcg": total_ndcg / n_seeds,
-        "n_pairs": len(pairs),
+        "n_pairs": metrics["n_pairs"],
         "k": k,
     }
 
