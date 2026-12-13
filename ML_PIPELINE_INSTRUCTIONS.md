@@ -109,13 +109,14 @@ Save N → Save N+1 = one training example
       {"id": "arsene", "level": 15, "skills": ["eiha", "cleave"]}
     ],
     "money": 45000,
-    "linkRanks": {"Fool": 4, "Magician": 3}
+    "linkRanks": {"Fool": 4, "Magician": 3},
+    "fusable": ["onmoraki", "agathion"]
   },
   "recommendedPersonas": ["onmoraki"]
 }
 ```
 
-The values above are only an illustration. IDs are the slugs the parsers return (`arsene`, not `Arsene`). `compendium` is a `Set` in TypeScript, so convert it to an array before writing JSON.
+The values above are only an illustration. IDs are the slugs the parsers return (`arsene`, not `Arsene`). `compendium` is a `Set` in TypeScript, so convert it to an array before writing JSON. `fusable` is the candidate pool: every new persona the app's fusion rules allow in save N, cheapest first.
 
 ---
 
