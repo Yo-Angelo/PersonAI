@@ -83,6 +83,28 @@ html, body {
   margin-bottom: 1.5rem;
 }
 
+/* Recommendations */
+.recommendations {
+  padding-left: 1.5rem;
+}
+
+.recommendations li {
+  padding: 0.5rem 0;
+}
+
+.ranking {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  border: 0;
+  margin-bottom: 1rem;
+}
+
+.recommendations small {
+  display: block;
+  color: var(--text-light);
+}
+
 /* Placeholder */
 .placeholder {
   background-color: var(--bg-light);

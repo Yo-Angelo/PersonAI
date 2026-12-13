@@ -1,3 +1,5 @@
 .claude/
 graphify-out/
 Save Files/
+.venv/
+__pycache__/

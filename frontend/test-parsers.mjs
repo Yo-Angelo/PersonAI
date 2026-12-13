@@ -29,6 +29,7 @@ try {
   assert.equal(main.linkRanks.Chariot, 5)
   assert.equal(main.linkRanks.Judgement, 0)
   assert.equal(main.dlcOwned, false)
+  assert.equal(main.money, 5103358)
 
   // Episode Aigis, indices shifted by 4
   const aigis = await parse('episode_aigis_saves/Episode Aigis Saves/SaveData1002.sav')

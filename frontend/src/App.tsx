@@ -1,15 +1,11 @@
 import { useState } from 'react'
+import { Recommendations } from './components/Recommendations'
 import { SaveUpload } from './components/SaveUpload'
 import type { PlayerState } from './types/playerState'
 import './App.css'
 
 function App() {
   const [playerState, setPlayerState] = useState<PlayerState | null>(null)
-
-  const handlePlayerStateLoaded = (state: PlayerState) => {
-    setPlayerState(state)
-    // TODO: Pass to recommendations engine
-  }
 
   return (
     <>
@@ -25,20 +21,13 @@ function App() {
             Upload your Persona 3 Reload or Persona 5 Royal save file to get personalized
             fusion recommendations.
           </p>
-          <SaveUpload onPlayerStateLoaded={handlePlayerStateLoaded} />
+          <SaveUpload onPlayerStateChange={setPlayerState} />
         </section>
 
         {playerState && (
           <section className="section">
             <h2>Fusion Recommendations</h2>
-            <p>
-              Based on your Level {playerState.level} save, here are the top personas to fuse
-              next.
-            </p>
-            {/* TODO: Add recommendations engine component */}
-            <div className="placeholder">
-              Recommendations coming soon...
-            </div>
+            <Recommendations state={playerState} />
           </section>
         )}
 

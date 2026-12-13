@@ -35,6 +35,8 @@ export interface PlayerState {
    * Set of canonical persona IDs.
    */
   compendium: Set<string>
+  /** Registered level and total stats per persona, which set its summon price. */
+  registered?: { [id: string]: { level: number; statTotal: number } }
   /**
    * Social Link ranks (P3R) or Confidant ranks (P5R).
    * Map of link/confidant name to rank 0–10.
@@ -48,7 +50,7 @@ export interface PlayerState {
    * P3R stores up to 99 of each; P5R similarly.
    */
   skillCards?: { [skillId: string]: number }
-  /** Money/yen in wallet. P5R only. */
+  /** Money/yen in wallet. */
   money?: number
   /** Whether the save has DLC personas registered. */
   dlcOwned?: boolean

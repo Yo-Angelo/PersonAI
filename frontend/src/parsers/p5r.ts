@@ -17,6 +17,7 @@ import {
   alignTo,
   decodeP5RPersona,
   decodeP5RHeader,
+  sumStats,
 } from './util'
 // Numeric save ID → slug, from Luckyseer/p3r-save-editor p5r/data/*.json (MIT, see gvas-luckyseer.ts)
 import saveIds from './p5r-ids.json'
@@ -223,16 +224,17 @@ const parseP5RContainer = async (
  * Extract registered personas. Record n holds persona ID n + 1, so a record only
  * counts if its ID matches its position and flag bit 0 is set.
  */
-const extractCompendium = (payload: Uint8Array): Set<string> => {
-  const compendium = new Set<string>()
+const extractCompendium = (payload: Uint8Array): NonNullable<PlayerState['registered']> => {
+  const registered: NonNullable<PlayerState['registered']> = {}
   for (const [saveId, slug] of Object.entries(PERSONA_IDS)) {
     const id = Number(saveId)
     const offset = P5R_OFFSETS.velvetRoomBase + (id - 1) * P5R_OFFSETS.velvetRoomStride
     if (readU16LE(payload, offset + 2) === id && readU16LE(payload, offset) & 1) {
-      compendium.add(slug)
+      const { level, stats } = decodeP5RPersona(payload, offset)
+      registered[slug] = { level, statTotal: sumStats(stats) }
     }
   }
-  return compendium
+  return registered
 }
 
 /**
@@ -329,7 +331,8 @@ export const parseP5RSave = async (file: File): Promise<PlayerState | ParseError
     }
 
     // Extract game state
-    const compendium = extractCompendium(payload)
+    const registered = extractCompendium(payload)
+    const compendium = new Set(Object.keys(registered))
     const stock = extractPersonaStock(payload)
     const dlcIds = (await loadCompendium('p5r')).filter((p) => p.dlc).map((p) => p.id)
     // Header day 0 is 1 April 2016
@@ -346,6 +349,7 @@ export const parseP5RSave = async (file: File): Promise<PlayerState | ParseError
       },
       ownedPersonas: stock,
       compendium,
+      registered,
       linkRanks: extractConfidants(payload),
       money: extractMoney(payload),
       dlcOwned: dlcIds.some((id) => compendium.has(id) || stock.some((p) => p.id === id)),

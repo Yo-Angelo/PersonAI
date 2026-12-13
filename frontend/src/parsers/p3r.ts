@@ -12,7 +12,7 @@ import {
   P3R_OFFSETS_V1,
   P3R_PERSONA_RECORD,
 } from './constants'
-import { readMagic, decodeP3RPersona } from './util'
+import { readMagic, decodeP3RPersona, sumStats } from './util'
 import { readUint32Property } from './gvas-luckyseer'
 // Numeric save ID → slug, from Luckyseer/p3r-save-editor data/*.json (MIT, see gvas-luckyseer.ts)
 import saveIds from './p3r-ids.json'
@@ -97,6 +97,14 @@ const detectShift = (saveData: Map<number, number>): 0 | 4 => {
   return shifted > unshifted ? 4 : 0
 }
 
+const readPersona = (saveData: Map<number, number>, start: number) =>
+  decodeP3RPersona(
+    Uint32Array.from(
+      { length: P3R_PERSONA_RECORD.wordSize },
+      (_, w) => saveData.get(start + w) ?? 0,
+    ),
+  )
+
 /**
  * Extract the 12-slot persona stock (the protagonist's, or Aigis's in Episode Aigis).
  */
@@ -107,13 +115,7 @@ const extractPersonaStock = (
   const stock: PersonaInStock[] = []
 
   for (let slot = 0; slot < 12; slot++) {
-    const start = base + slot * P3R_PERSONA_RECORD.wordSize
-    const decoded = decodeP3RPersona(
-      Uint32Array.from(
-        { length: P3R_PERSONA_RECORD.wordSize },
-        (_, w) => saveData.get(start + w) ?? 0,
-      ),
-    )
+    const decoded = readPersona(saveData, base + slot * P3R_PERSONA_RECORD.wordSize)
 
     // Aigis's own persona (ID 12) is not fusable, so it has no entry and is skipped
     const id = PERSONA_IDS[decoded.id]
@@ -184,9 +186,15 @@ export const parseP3RSave = async (file: File): Promise<PlayerState | ParseError
       .includes('/Script/xrd777.AstreaSaveGame')
     const game = isEpisodeAigis ? 'p3r-aigis' : 'p3r'
 
-    const compendium = new Set(
-      registeredIds(saveData, shift).flatMap((id) => PERSONA_IDS[id] ?? []),
-    )
+    const registered: NonNullable<PlayerState['registered']> = {}
+    for (const id of registeredIds(saveData, shift)) {
+      const slug = PERSONA_IDS[id]
+      if (!slug) continue
+      const start = P3R_OFFSETS_V1.compendiumBase + shift + id * P3R_PERSONA_RECORD.wordSize
+      const { level, stats } = readPersona(saveData, start)
+      registered[slug] = { level, statTotal: sumStats(stats) }
+    }
+    const compendium = new Set(Object.keys(registered))
     const stockBase = isEpisodeAigis
       ? P3R_OFFSETS_V1.aigisStockBase
       : P3R_OFFSETS_V1.personaStockBase
@@ -203,8 +211,10 @@ export const parseP3RSave = async (file: File): Promise<PlayerState | ParseError
       },
       ownedPersonas: stock,
       compendium,
+      registered,
       // Episode Aigis has no social links
       linkRanks: isEpisodeAigis ? undefined : extractSocialLinks(saveData, shift),
+      money: saveData.get(P3R_OFFSETS_V1.money + shift) ?? 0,
       dlcOwned: dlcIds.some((id) => compendium.has(id) || stock.some((p) => p.id === id)),
     }
 
