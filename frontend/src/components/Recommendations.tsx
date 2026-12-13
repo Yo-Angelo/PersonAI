@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { loadFusionData, type Persona } from '../data/games'
-import { loadRanker, rankByModel, type RankerModel } from '../data/ranker'
+import { loadRanker, rankByModel, type ModelPick, type RankerModel } from '../data/ranker'
 import { fusable, rankByLevel, type Recommendation } from '../data/recommend'
 import type { PlayerState } from '../types/playerState'
 
@@ -39,7 +39,7 @@ export const Recommendations = ({ state }: { state: PlayerState }) => {
     return <p>No new persona can be fused from the personas and yen in this save.</p>
   }
 
-  const ranked =
+  const ranked: (Recommendation & Partial<ModelPick>)[] =
     useModel && model ? rankByModel(options, state, compendium, model) : rankByLevel(options)
 
   return (
@@ -62,7 +62,7 @@ export const Recommendations = ({ state }: { state: PlayerState }) => {
         </fieldset>
       )}
       <ol className="recommendations">
-        {ranked.slice(0, 5).map(({ persona, ingredients, overLevelFee, cost }) => (
+        {ranked.slice(0, 5).map(({ persona, ingredients, overLevelFee, cost, why }) => (
           <li key={persona.id}>
             <strong>{persona.name}</strong> Lv {persona.level} · {persona.arcana} ·{' '}
             {cost ? `about ${yen(cost)}` : 'free'}
@@ -72,6 +72,7 @@ export const Recommendations = ({ state }: { state: PlayerState }) => {
                 .join(' + ')}
               {overLevelFee > 0 && ` + over-level fee (about ${yen(overLevelFee)})`}
             </small>
+            {why && <small>{why}</small>}
           </li>
         ))}
       </ol>
