@@ -30,12 +30,14 @@ const server = await createServer({
 try {
   const { parseP3RSave } = await server.ssrLoadModule('/src/parsers/p3r.ts')
   const { parseP5RSave } = await server.ssrLoadModule('/src/parsers/p5r.ts')
-  const { loadCompendium } = await server.ssrLoadModule('/src/data/games.ts')
+  const { loadFusionData } = await server.ssrLoadModule('/src/data/games.ts')
+  const { fusable } = await server.ssrLoadModule('/src/data/recommend.ts')
 
   const examples = []
   for (const [name, rows] of Object.entries(playthroughs)) {
     const { game, split, source_collection: source } = rows[0]
-    const personas = new Map((await loadCompendium(game)).map((p) => [p.id, p]))
+    const fusionData = await loadFusionData(game)
+    const personas = new Map(fusionData.compendium.map((p) => [p.id, p]))
     const parse = game === 'p5r' ? parseP5RSave : parseP3RSave
     const states = []
     for (const row of rows.sort((a, b) => a.slot - b.slot)) {
@@ -62,7 +64,14 @@ try {
         source,
         slot_pair: [before.slot, after.slot],
         split,
-        playerState: { ...playerState, compendium: [...playerState.compendium] },
+        playerState: {
+          ...playerState,
+          compendium: [...playerState.compendium],
+          // What the app could recommend, cheapest first so ml/ breaks level ties like the app
+          fusable: fusable(before.state, fusionData)
+            .sort((a, b) => a.cost - b.cost)
+            .map((r) => r.persona.id),
+        },
         recommendedPersonas,
       })
       pairs++
