@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "test": "node test-parsers.mjs",
+    "test": "node test-recommend.mjs && node test-parsers.mjs",
     "labels": "node generate-labels.mjs",
     "preview": "vite preview"
   },
