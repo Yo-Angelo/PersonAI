@@ -1,18 +1,20 @@
 import { useEffect, useState } from 'react'
-import { loadCompendium, type Persona } from '../data/games'
-import { recommend } from '../data/recommend'
+import { loadFusionData } from '../data/games'
+import { recommend, type Recommendation } from '../data/recommend'
 import type { PlayerState } from '../types/playerState'
 
+const yen = (amount: number) => `¥${amount.toLocaleString()}`
+
 export const Recommendations = ({ state }: { state: PlayerState }) => {
-  const [picks, setPicks] = useState<Persona[] | null>(null)
+  const [picks, setPicks] = useState<Recommendation[] | null>(null)
   const [failed, setFailed] = useState(false)
 
   useEffect(() => {
     let current = true
     setPicks(null)
     setFailed(false)
-    loadCompendium(state.game)
-      .then((compendium) => current && setPicks(recommend(state, compendium)))
+    loadFusionData(state.game)
+      .then((data) => current && setPicks(recommend(state, data)))
       .catch(() => current && setFailed(true))
     return () => {
       current = false
@@ -21,20 +23,27 @@ export const Recommendations = ({ state }: { state: PlayerState }) => {
 
   if (failed) return <p role="alert">Could not load the persona data. Reload the page to try again.</p>
   if (!picks) return <p>Loading recommendations...</p>
-  if (picks.length === 0) return <p>You have already registered every persona available at your level.</p>
+  if (picks.length === 0) {
+    return <p>No new persona can be fused from the personas and yen in this save.</p>
+  }
 
   return (
     <>
       <p>
-        The highest-level personas you haven't registered yet that your level allows. This doesn't
-        check whether you have the ingredients or have met the listed requirements.
+        The highest-level new personas you can fuse from the personas and yen in this save. Prices
+        are estimates. Personas with an unlock the save can't confirm are left out.
       </p>
       <ol className="recommendations">
-        {picks.map((p) => (
-          <li key={p.id}>
-            <strong>{p.name}</strong> Lv {p.level} · {p.arcana}
-            {p.fusion === 'special' && ' · Special fusion'}
-            {p.unlock && <small>Requires: {p.unlock.condition}</small>}
+        {picks.map(({ persona, ingredients, overLevelFee, cost }) => (
+          <li key={persona.id}>
+            <strong>{persona.name}</strong> Lv {persona.level} · {persona.arcana} ·{' '}
+            {cost ? `about ${yen(cost)}` : 'free'}
+            <small>
+              {ingredients
+                .map((i) => i.persona.name + (i.cost ? ` (summon, about ${yen(i.cost)})` : ''))
+                .join(' + ')}
+              {overLevelFee > 0 && ` + over-level fee (about ${yen(overLevelFee)})`}
+            </small>
           </li>
         ))}
       </ol>
