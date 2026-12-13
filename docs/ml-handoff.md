@@ -112,19 +112,13 @@ Use Python 3.13. Skip the `venv` line if `.venv` already exists.
 
 ## Step 3: Build the candidate pool (`ml/data.py`)
 
-For one player state, the candidates are every persona in that game's `compendium.json` that:
+The candidates are the personas the player could fuse right then, as the app computes them in `frontend/src/data/recommend.ts`: new to the player, unlocked, made from personas they carry or can summon, and affordable with their yen. `npm run labels` writes the list into each row as `playerState.fusable`, cheapest first, and `candidate_pool` returns it.
 
-- is not in the player's `compendium`
-- has `dlc` false and `fusion` other than `treasure`
-- has a base `level` at or below the player's current `level` (P5R with `linkRanks.Strength` at 10 ignores this rule)
+Every model ranks this same pool. After changing the app's fusion rules, rerun `npm run labels`.
 
-Every model ranks this same pool.
+**Expect to lose some labels.** Some labelled personas took several fusions, a level-up or a confidant rank, or were captured. The pool keeps 98 of 149 P5R train labels, 61 of 81 P5R test, 13 of 30 P3R train and 5 of 18 P3R test. Drop the lost labels from the correct answers, for training and scoring alike, and state this in the write-up.
 
-**Expect to lose some labels.** The player levels up between saves, so some labelled personas were still too high-level at the first save. Without the Strength exception, the level rule keeps 91 of 149 P5R train labels, 77 of 81 P5R test, 22 of 30 P3R train and 7 of 18 P3R test. Drop the lost labels from the correct answers, for training and scoring alike, and state this in the write-up.
-
-This pool does not check whether the player owns the right ingredients or has unlocked the persona. The rule engine will add that (step 8).
-
-**Check:** your counts are at least those above, and every pair still has at least one correct answer.
+**Check:** your counts match those above. P5R test slots 15-16 has no correct answer left, so scoring skips it (9 test pairs).
 
 ## Step 4: Write the metrics (`ml/evaluate.py`)
 
