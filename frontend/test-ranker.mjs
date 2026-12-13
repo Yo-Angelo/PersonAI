@@ -34,6 +34,28 @@ try {
     assert.deepEqual(ranked.slice(0, 5).map((r) => r.persona.id), top5, `${game} ${slot_pair}`)
   }
   assert.equal(await loadRanker('p3r-aigis'), null)
+
+  // Explanations: one tree that prefers a high link rank, then a level close to the player's
+  const leaf = (leaf_value) => ({ leaf_value })
+  const split = (split_feature, threshold, internal_value, left_child, right_child) => ({
+    split_feature, threshold, internal_value, left_child, right_child,
+    default_left: true, missing_type: 'None',
+  })
+  const model = {
+    features: ['level_gap', 'link_rank'],
+    trees: [split(1, 5, 0, leaf(-3), split(0, 2, 3, leaf(5), leaf(1)))],
+  }
+  const option = (id, arcana, level) => ({ persona: { id, arcana, level, fusion: 'normal' }, cost: 0 })
+  const state = { level: 10, date: { month: 4, day: 1 }, compendium: new Set(), linkRanks: { Sun: 9, Moon: 1 } }
+  const why = (options) => rankByModel(options, state, [{}], model).map((p) => `${p.persona.id}: ${p.why}`)
+  assert.deepEqual(why([option('far', 'Sun', 1), option('low', 'Moon', 9), option('near', 'Sun', 9)]), [
+    'near: Ranked higher mainly for its level (1 below yours), then your Sun rank (9).',
+    'far: Ranked higher mainly for your Sun rank (9).',
+    'low: Nothing made it stand out from your other options.',
+  ])
+  assert.deepEqual(why([option('only', 'Sun', 10)]), [
+    'only: Nothing made it stand out from your other options.',
+  ])
   console.log(`Ranker matches Python (${expected.length} test pairs)`)
 } finally {
   await server.close()
